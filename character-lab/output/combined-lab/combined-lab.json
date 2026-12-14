@@ -1,0 +1,102 @@
+{
+  "sha256": "9d8f226f2ca1d58e7090a3de92973d8e765596da39883c0b2d6a72ddbeeb6804",
+  "sources": {
+    "output\\body-lab\\body-lab.blend": "12c4615c444705031857bcff10cc105992924bb9ba6012f44b57dd9a0016512a",
+    "output\\articulation\\articulation.blend": "463662872ca2894356fbbbbf2be9af39fc03b5ad4a45a944269b19c89243841b",
+    "output\\appearance\\short01.blend": "234497c81e9df47bed291621b4c1db9156c9b42b96a2d14cc15fe17d94b8e31e"
+  },
+  "offsetMeters": 1.178100070953369,
+  "bodyCutMeters": 1.493100070953369,
+  "faceCutMeters": 0.315,
+  "bodyRingVertices": 56,
+  "faceRingVertices": 104,
+  "maximumNeckFitMeters": 0.001438904227540705,
+  "faceShapes": [
+    "Basis",
+    "LipSeal_0",
+    "LipSealSmile_0",
+    "LipSeal_1",
+    "LipSealSmile_1",
+    "LipSeal_2",
+    "LipSealSmile_2",
+    "LipPucker",
+    "LipPucker_1",
+    "LipPucker_2",
+    "LipStretch",
+    "UpperLipRaise",
+    "LowerLipDepress",
+    "Smile",
+    "Blink_1",
+    "Blink_2",
+    "Blink_3",
+    "Blink_4",
+    "BrowRaise",
+    "BrowInnerUp",
+    "BrowLower"
+  ],
+  "neckFitBandMeters": 0.025,
+  "neckFitMethod": "tapered-boundary-displacement",
+  "skin": {
+    "bodyUVLoops": 37272,
+    "maximumSourceProjectionDistanceMeters": 0.0022234944626688957,
+    "neckShadingVertices": {
+      "Body_Mannequin": 214,
+      "Aster_Bust": 585
+    },
+    "shadingBandMeters": 0.025
+  },
+  "weld": {
+    "seamEdges": 156,
+    "nonManifoldSeamEdges": 0,
+    "sharedSkeletonBones": 51
+  },
+  "expressions": {
+    "Aster_Bust": {
+      "BrowRaise": {
+        "vertices": 1458,
+        "maximumDisplacementMeters": 0.0033966537645373587
+      },
+      "BrowInnerUp": {
+        "vertices": 1458,
+        "maximumDisplacementMeters": 0.001874901210168753
+      },
+      "BrowLower": {
+        "vertices": 1458,
+        "maximumDisplacementMeters": 0.0011645669652980877
+      }
+    },
+    "Eyebrows": {
+      "BrowRaise": {
+        "vertices": 112,
+        "maximumDisplacementMeters": 0.003302330153481685
+      },
+      "BrowInnerUp": {
+        "vertices": 112,
+        "maximumDisplacementMeters": 0.001686496991748035
+      },
+      "BrowLower": {
+        "vertices": 112,
+        "maximumDisplacementMeters": 0.0011322274660707614
+      }
+    }
+  },
+  "handWebWeights": {
+    "modifiedVertices": 358,
+    "method": "proximal-cross-finger-boundary-diffusion",
+    "iterations": 1,
+    "distalWeightsUntouched": true
+  },
+  "handJointWeights": {
+    "modifiedVertices": 1764,
+    "method": "within-finger-joint-smoothing",
+    "neighborBlend": 0.5,
+    "singleBoneVerticesPreserved": true,
+    "fingerOwnershipPreserved": true
+  },
+  "limitations": [
+    "Welded neck still requires deformation and contact validation",
+    "Shared skin atlas and blended neck normals are not visual approval",
+    "Not covered by original face/body contact reports",
+    "Static hair, no cloth physics"
+  ]
+}

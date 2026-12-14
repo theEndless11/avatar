@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automatic rig preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121c23;color:#e6f0f0;font:15px system-ui}main{display:grid;grid-template-columns:minmax(0,1fr) 335px}#view{height:100svh;background:radial-gradient(ellipse at 50% 40%,#445359,#17232c)}canvas{display:block}aside{padding:24px;max-height:100svh;overflow:auto}h1{font:30px Georgia}label{display:block;margin:14px 0}button,select,a#save{font:inherit;cursor:pointer;background:#253843;color:#e2eeef;border:1px solid #506571;border-radius:7px;padding:8px;margin:3px 0}a{color:#9ce0d0}a#save{display:block;text-align:center;text-decoration:none;background:#abe4d5;color:#142329}a#save[hidden]{display:none}p,small{line-height:1.5;color:#b7cacc}#status{color:#d5eee8}input,select,audio{width:100%}input[type=checkbox]{width:auto}#actions{display:flex;gap:4px;flex-wrap:wrap}fieldset{border:0;padding:0;margin:0;min-width:0}@media(max-width:740px){main{display:block}#view{height:55svh}aside{max-height:none}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<main><section id="view"></section><aside>
+<a href="acting-review.html" target="_top">Performance library</a>
+<h1>Automatic rig</h1>
+<p id="status" role="status">Loading example…</p>
+<label>Static GLB <input id="file" type="file" accept=".glb"></label>
+<label>Shape <select id="mode"><option value="auto">Detect bust or body</option><option value="bust">Head and shoulders</option><option value="full">Full body · A-pose</option></select></label>
+<details><summary>Adjust facial landmarks</summary>
+<p>Offsets are percentages of model height. Start from the detected positions.</p>
+<label>Center shift <input type="range" id="dx" min="-6" max="6" step=".1" value="0"></label>
+<label>Eye height <input type="range" id="dy" min="-6" max="6" step=".1" value="0"></label>
+<label>Mouth height <input type="range" id="my" min="-6" max="6" step=".1" value="0"></label>
+<label>Eye spacing <input type="range" id="spacing" min=".7" max="1.3" step=".01" value="1"></label>
+<button id="rebind">Rebuild rig</button></details>
+<fieldset id="tools" disabled>
+<button id="reset">Frame character</button> <button id="face">Face</button>
+<label><input type="checkbox" id="bones"> Show skeleton</label>
+<label>Expression <select id="mood"></select></label>
+<div id="actions"></div>
+<details><summary>Use a voice clip</summary>
+<label>Optional timing JSON first <input id="voice-timing" type="file" accept=".json"></label>
+<label>Audio up to 3 minutes <input id="voice-file" type="file" accept="audio/*" disabled></label>
+<button id="restore-sample" disabled>Restore sample</button>
+<small id="voice-info"></small></details>
+<label>Speech <audio id="audio" controls preload="none" src="../output/speech-sample.wav"></audio></label>
+</fieldset>
+<a id="save" download="bound.glb" hidden>Download rigged GLB</a>
+<p>Use an upright, front-facing character (+Y up, +Z forward) with no existing rig, animations or morphs. Keep arms away from the torso. Requires embedded assets and uncompressed triangles, up to 500,000 vertices.</p>
+<small>Approximate skin weights and facial movements. The export includes the skeleton and base face shapes. Runtime expressions and physics stay in the viewer. Merged teeth, lips, hair and clothing remain connected.</small>
+</aside></main><script type="module" src="./auto-rig-viewer.js"></script></html>

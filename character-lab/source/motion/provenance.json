@@ -1,0 +1,18 @@
+{
+  "18_08.bvh": {
+    "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/018/18_08.bvh",
+    "descriptionSource": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/cmu-mocap-index-text.txt",
+    "conversionNotes": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/READMEFIRST.txt",
+    "calibration": "Frame 0 is the converter's added T-pose, excluded from playback; motion begins at frame 1",
+    "description": "Conversation: explaining with hand gestures, subject A",
+    "purpose": "Upper-body conversational motion retargeting study; no paired audio",
+    "sha256": "b57e6ba15cf2bde4e6e4233da53425dde6d91952fb2bff17a89c5fce18a1a0ce"
+  },
+  "pirouette.bvh": {
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/models/bvh/pirouette.bvh",
+    "example": "https://github.com/mrdoob/three.js/blob/r180/examples/webgl_loader_bvh.html",
+    "attribution": "Three.js example identifies the animation source as CMU Motion Capture Database",
+    "purpose": "Upper-body retargeting stress test, not conversational motion",
+    "sha256": "bed46806d1c1e03d5165f9bfecadff0a57409522d5d3096b863484b5aef15eaa"
+  }
+}

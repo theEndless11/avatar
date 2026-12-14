@@ -1,0 +1,42 @@
+{
+  "asset": "body-lab.glb",
+  "sha256": "7f4fe917d4e3a3d72125ee76457493c71d7dba6c150a88b6aaeceb7a516ac82c",
+  "vertices": 13566,
+  "bones": 49,
+  "fingerBones": 30,
+  "unweightedVertices": 0,
+  "clips": [
+    "Idle",
+    "Listening",
+    "Explain",
+    "Wave",
+    "HandOpenClose"
+  ],
+  "isolatedDistalFingerVertices": 282,
+  "outfit": [
+    {
+      "name": "TrainingTop",
+      "vertices": 3538,
+      "faces": 3542,
+      "offsetMeters": 0.003,
+      "maximumOffsetMeters": 0.008,
+      "thicknessMeters": 0.001,
+      "maximumHandInfluence": 0
+    },
+    {
+      "name": "TrainingShorts",
+      "vertices": 1562,
+      "faces": 1564,
+      "offsetMeters": 0.003,
+      "maximumOffsetMeters": 0.008,
+      "thicknessMeters": 0.001,
+      "maximumHandInfluence": 0
+    }
+  ],
+  "limitations": [
+    "Automatic weights need deformation review",
+    "Finger curl axes need hand-pose review",
+    "No IK, contact correction, cloth simulation or facial integration",
+    "Procedural diagnostic clips, not learned motion or motion capture"
+  ]
+}

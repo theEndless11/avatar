@@ -1,0 +1,106 @@
+{
+  "source": "more/motion1.bvh",
+  "sourceSha256": "04961909b1fcbda7f21f5b95925e36108e0b2e754f6765f7563b57571563d683",
+  "targetSha256": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d",
+  "outputSha256": "f6d7eeebab2058af0275a74c0a19ba8529e88b91466d127444ce813b8f53e18d",
+  "fullBody": false,
+  "initialHeadingCorrectionDegrees": null,
+  "footJointBounds": null,
+  "frames": 260,
+  "duration": 8.633333333247,
+  "mappings": {
+    "spine04": "Spine1",
+    "spine01": "Spine3",
+    "neck01": "Neck",
+    "head": "Head",
+    "clavicle.L": "LeftCollar",
+    "upperarm01.L": "LeftShoulder",
+    "lowerarm01.L": "LeftElbow",
+    "wrist.L": "LeftWrist",
+    "clavicle.R": "RightCollar",
+    "upperarm01.R": "RightShoulder",
+    "lowerarm01.R": "RightElbow",
+    "wrist.R": "RightWrist"
+  },
+  "tracks": [
+    {
+      "target": "spine04",
+      "maximumStepDegrees": 1.0724478182912902
+    },
+    {
+      "target": "spine01",
+      "maximumStepDegrees": 0.480291495985937
+    },
+    {
+      "target": "neck01",
+      "maximumStepDegrees": 1.013029873025542
+    },
+    {
+      "target": "head",
+      "maximumStepDegrees": 0.5863174492409955
+    },
+    {
+      "target": "clavicle.L",
+      "maximumStepDegrees": 0.642938649271719
+    },
+    {
+      "target": "upperarm01.L",
+      "maximumStepDegrees": 1.3599281376162444
+    },
+    {
+      "target": "lowerarm01.L",
+      "maximumStepDegrees": 0.9709116466204022
+    },
+    {
+      "target": "wrist.L",
+      "maximumStepDegrees": 0.9191977381943756
+    },
+    {
+      "target": "clavicle.R",
+      "maximumStepDegrees": 0.7071565370099677
+    },
+    {
+      "target": "upperarm01.R",
+      "maximumStepDegrees": 1.541345461324986
+    },
+    {
+      "target": "lowerarm01.R",
+      "maximumStepDegrees": 1.9359324726994909
+    },
+    {
+      "target": "wrist.R",
+      "maximumStepDegrees": 1.1398206305917122
+    },
+    {
+      "target": "upperarm02.L",
+      "maximumStepDegrees": 0.17292418403589555
+    },
+    {
+      "target": "lowerarm02.L",
+      "maximumStepDegrees": 0.24624598802067105
+    },
+    {
+      "target": "upperarm02.R",
+      "maximumStepDegrees": 0.27713971908913987
+    },
+    {
+      "target": "lowerarm02.R",
+      "maximumStepDegrees": 0.2791602510479312
+    }
+  ],
+  "twistDistribution": {
+    "firstSegmentShare": 0.5,
+    "maximumTransferredDegrees": 28.01838566705851,
+    "maximumWristPositionErrorMetres": 7.647594041276594e-8,
+    "maximumWristAngleErrorDegrees": 0.000021933842111273415,
+    "maximumFootPositionErrorMetres": 0,
+    "maximumFootAngleErrorDegrees": 0
+  },
+  "status": "Experimental upper-body retarget; requires pose and collision review",
+  "policy": "World rotation transfer through the split-bone hierarchy; wrist inherits forearm rest alignment. Local Y twist is shared equally between limb segments while preserving distal world rotations. Unmapped bones retain their local rest pose.",
+  "limitations": [
+    "No finger reconstruction, anatomical joint limits or contacts; equal twist split is a heuristic, not muscle simulation",
+    "Pelvis and legs remain at rest; no root travel",
+    "Not speech-conditioned or synchronized to the sample audio"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "referenceJoint": "Pelvis",
+  "fullBody": true,
+  "sourceToTarget": [0, 0, 0, 1],
+  "fps": 30,
+  "smoothingSeconds": 0,
+  "maximumAngularSpeedDegrees": 1440,
+  "directionPairs": {
+    "UpperArm_l": "Forearm_l",
+    "Forearm_l": "Hand_l",
+    "UpperArm_r": "Forearm_r",
+    "Forearm_r": "Hand_r",
+    "Thigh_l": "Shin_l",
+    "Shin_l": "Foot_l",
+    "Thigh_r": "Shin_r",
+    "Shin_r": "Foot_r"
+  },
+  "inheritRestAlignment": {
+    "Hand_l": "Forearm_l",
+    "Hand_r": "Forearm_r",
+    "Foot_l": "Shin_l",
+    "Foot_r": "Shin_r"
+  },
+  "bones": {
+    "Hips": "Pelvis",
+    "Spine": "Spine1",
+    "Chest": "Spine3",
+    "Neck": "Neck",
+    "Head": "Head",
+    "Clavicle_l": "LeftCollar",
+    "UpperArm_l": "LeftShoulder",
+    "Forearm_l": "LeftElbow",
+    "Hand_l": "LeftWrist",
+    "Clavicle_r": "RightCollar",
+    "UpperArm_r": "RightShoulder",
+    "Forearm_r": "RightElbow",
+    "Hand_r": "RightWrist",
+    "Thigh_l": "LeftHip",
+    "Shin_l": "LeftKnee",
+    "Foot_l": "LeftAnkle",
+    "Thigh_r": "RightHip",
+    "Shin_r": "RightKnee",
+    "Foot_r": "RightAnkle"
+  }
+}

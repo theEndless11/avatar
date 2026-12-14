@@ -1,0 +1,10 @@
+{
+  "nodes": {
+    "Skull": "head",
+    "ChestRoot": "spine01",
+    "HairCap": "Female_Hair",
+    "BodySurface": "Female_Surface"
+  },
+  "materials": { "Complexion": "Female skin" },
+  "targets": { "Happy": "Smile", "LidCloseLeft": "BlinkL", "LidCloseRight": "BlinkR" }
+}

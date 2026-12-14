@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { extractSpeechEnergy } from './preview/speech-energy.js';
+import { planSpeechGestures, sampleGestures } from './preview/body-gestures.js';
+
+const rate = 1000;
+const centers = [.8, 2.4, 4.1];
+const channel = Float32Array.from({ length: 5000 }, (_, index) => {
+  const time = index / rate;
+  const envelope = Math.max(...centers.map(center => Math.max(0, 1 - Math.abs(time - center) / .16)));
+  return envelope * .7 * Math.sin(2 * Math.PI * 100 * time);
+});
+const peaks = extractSpeechEnergy([channel], rate);
+assert.equal(peaks.length, centers.length);
+peaks.forEach((peak, index) => assert.ok(Math.abs(peak.time - centers[index]) < .04));
+assert.deepEqual(extractSpeechEnergy([channel, channel.map(value => -value)], rate), peaks);
+assert.deepEqual(extractSpeechEnergy([new Float32Array(1000)], rate), []);
+assert.deepEqual(extractSpeechEnergy([new Float32Array(1000).fill(.001)], rate), []);
+assert.throws(() => extractSpeechEnergy([], rate));
+assert.throws(() => extractSpeechEnergy([channel], 0));
+assert.throws(() => extractSpeechEnergy([Float32Array.of(NaN)], rate));
+const windows = [{ start: .1, end: 4.7 }];
+const events = planSpeechGestures(windows, peaks);
+assert.equal(events.filter(event => event.kind !== 'nod').length, 3);
+events.filter(event => event.kind !== 'nod').forEach((event, index) => assert.equal(event.peak, peaks[index].time));
+assert.deepEqual(planSpeechGestures(windows, []), [{ kind: 'nod', peak: 4.58 }]);
+assert.throws(() => planSpeechGestures(windows, [{ time: 1, strength: NaN }]));
+const crowded = planSpeechGestures(windows, [{ time: 1, strength: .4 }, { time: 1.2, strength: .9 }, { time: 7, strength: 1 }]);
+assert.equal(crowded.filter(event => event.kind !== 'nod').length, 1);
+assert.equal(crowded[0].peak, 1.2);
+assert.deepEqual(sampleGestures(events, .8), sampleGestures(planSpeechGestures(windows, peaks), .8));
+const report = JSON.parse(fs.readFileSync(new URL('./output/speech-energy.json', import.meta.url)));
+const audio = fs.readFileSync(new URL('./output/speech-sample.wav', import.meta.url));
+assert.equal(report.sha256, crypto.createHash('sha256').update(audio).digest('hex'));
+assert.ok(report.peaks.length > 0);
+assert.ok(report.peaks.every(peak => peak.time >= 0 && peak.time <= report.duration && peak.strength > 0 && peak.strength <= 1));
+console.log('Speech energy: peak alignment, stereo phase, silence, validation, spacing, strength selection and audio hash pass.');

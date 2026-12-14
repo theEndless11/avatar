@@ -1,0 +1,21 @@
+{
+  "referenceJoint": "hip",
+  "sourceToTarget": [0, 0, 0, 1],
+  "fps": 30,
+  "smoothingSeconds": 0.1,
+  "maximumAngularSpeedDegrees": 240,
+  "bones": {
+    "Spine": "abdomen",
+    "Chest": "chest",
+    "Neck": "neck",
+    "Head": "head",
+    "Clavicle_l": "lCollar",
+    "UpperArm_l": "lShldr",
+    "Forearm_l": "lForeArm",
+    "Hand_l": "lHand",
+    "Clavicle_r": "rCollar",
+    "UpperArm_r": "rShldr",
+    "Forearm_r": "rForeArm",
+    "Hand_r": "rHand"
+  }
+}

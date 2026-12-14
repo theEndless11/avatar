@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Articulation lab</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#202329;color:#eee;font:14px/1.5 system-ui}main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:100svh}#stage{height:100svh;position:sticky;top:0;min-width:0;overflow:hidden}canvas{display:block}aside{padding:24px;background:#17191e}h1{font-size:21px}h2{font-size:16px}p{color:#bbc5ce}button{font:inherit;background:#303b45;color:white;border:1px solid #63717d;border-radius:4px;padding:8px;margin:3px;cursor:pointer}button:disabled{opacity:.4}label{display:flex;justify-content:space-between;gap:8px;margin:14px 0}input[type=range]{width:135px}a,#status{color:#8ce0ff}button:focus-visible,input:focus-visible{outline:2px solid #8ce0ff}#pose-label{font-weight:600}small{display:block;color:#c5b483}@media(max-width:760px){main{display:block}#stage{height:62svh;position:relative}}
+select{max-width:160px;background:#303b45;color:#eee;border:1px solid #63717d;border-radius:4px;padding:5px;font:inherit}select:focus-visible{outline:2px solid #8ce0ff}
+</style><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body><main><section id="stage" aria-label="Jaw, lip and experimental speech diagnostic"></section><aside>
+<h1>Articulation lab</h1>
+<p><a href="body-lab.html">Open experimental full-body / hands lab</a></p>
+<p>Technical rig prototype, not approved anatomy. Existing Aster topology is the test fixture—not the generated HY3D identity.</p>
+<small>Seeded lip shapes still need sculpting and contact review. No muscle simulation or automatic collision correction. Playback below is experimental, not visual approval.</small>
+<p id="status" role="status">Loading...</p>
+<p id="contact-status">Contact validation pending.</p>
+<h2>Inspect</h2><button id="front">Front</button><button id="portrait">Portrait</button><button id="side">Side</button><button id="close">Mouth close-up</button>
+<label>Expose dental anatomy <input id="anatomy" type="checkbox"></label>
+<label>Portrait lighting <input id="portrait-lighting" type="checkbox" checked></label>
+<label>Studio reflections <input id="studio-reflections" type="checkbox" checked></label>
+<label>Hairstyle <select id="hair-style" disabled><option value="short01">Textured crop</option><option value="short02">Soft swept</option><option value="short03">Side part</option><option value="short04">Swept back</option><option value="none">No hair</option></select></label>
+<p id="appearance-status" role="status">Loading locally fitted hair...</p>
+<label>Eyes follow pointer <input id="gaze" type="checkbox" checked></label>
+<small>Eye tracking is restrained and optional. Turn it off for fixed-pose inspection. Blinks are experimental surface-fitted shapes, not anatomical approval.</small>
+<label>Automatic blinking <input id="auto-blink" type="checkbox"></label>
+<label>Eyelid closure <input id="blink-amount" type="range" min="0" max="1" step=".01" value="0"></label>
+<button id="blink-once">Blink once</button>
+<h2>Independent controls</h2><div id="controls"></div>
+<h2>Diagnostic poses</h2><div id="poses"></div>
+<button id="sequence" disabled>Play silent test</button><button id="stop" disabled>Stop / neutral</button><p id="pose-label">Neutral</p>
+<h2>Experimental speaking sample</h2>
+<p>Existing local Microsoft David recording, not Chatterbox or live conversation. Approximate lip timing; tongue phonemes and F/V contact are not validated.</p>
+<audio id="art-speech-audio" controls preload="metadata" src="../output/speech-sample.wav" style="width:100%" hidden></audio>
+<button id="art-speech-stop" disabled>Stop speech / restore controls</button>
+<p id="art-speech-state" role="status">Loading experimental sample...</p>
+<details><summary>Transcript</summary><p id="art-speech-transcript"></p></details>
+<p>Check lip thickness, corners, cheek volume, tooth contact and clipping from the side as well as the front. Lip seal must not stop the jaw bone.</p>
+<p><a href="../output/articulation/articulation.blend" download>Editable Blender rig</a><br><a href="../output/articulation/articulation.glb" download>Portable skinned GLB</a><br><a href="./review.html">Source head review</a></p>
+</aside></main><script type="module" src="./articulation.js"></script></body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aster at home</title><link rel="icon" href="data:,">
+<style>
+body{margin:0;background:#151e28;color:#e7edf4;font:15px system-ui}main{display:grid;grid-template-columns:1fr 340px}#stage{height:100svh;min-width:0}canvas{display:block}aside{padding:24px;overflow:auto;max-height:calc(100svh - 48px)}h1{font-size:25px}p{line-height:1.5;color:#bccbd8}label{display:block;margin:16px 0}button,select{padding:9px;background:#293e50;color:white;border:1px solid #718999;border-radius:5px;max-width:100%;margin:4px 0}input[type=range]{width:100%}a{color:#8ed9f4}small{color:#a9becb}@media(max-width:700px){main{display:block}#stage{height:65svh}aside{max-height:none}}
+</style><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body><style>
+#acting h2{font-size:17px;margin:12px 0}#acting label{margin:9px 0}#acting select{float:right;margin:0;width:61%;padding:5px}#acting label{display:flow-root}#action-buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}#action-buttons button{margin:0;padding:8px 2px}#action-buttons button:hover,#action-buttons button[aria-pressed=true]{background:#acddcf;color:#132b33}
+#stage{position:relative}#presentation{position:absolute;top:16px;left:16px;z-index:1;background:#223139dd}.presentation main{grid-template-columns:1fr}.presentation aside{display:none}.presentation #stage{height:100svh}button:focus-visible{outline:3px solid #8ed9f4}
+</style><main><section id="stage" aria-label="Female avatar interactive rig inspection"><button id="presentation" aria-pressed="false">Hide controls</button></section><aside>
+<h1>Aster at home</h1><p id="status" role="status">Loading…</p>
+<a href="fit.html">Fit a face from a photo</a> · <a href="?fit=reference">Play fitted reference</a>
+<button id="speak-now" disabled>Play reply</button>
+<a href="?chat">Conversation mode</a>
+<a href="?chat&world">Walk around the apartment</a>
+<a href="?chat&world&seated">Sofa conversation</a>
+<section id="acting"><h2>Performance</h2>
+<label>Expression <select id="mood" disabled></select></label>
+<label>Strength <input id="expression-strength" type="range" min="0" max="1" step="0.01" value="1" disabled></label>
+<div id="action-buttons" aria-label="Gestures"></div>
+<details id="reply-library"><summary>Reply gestures · 36 motions</summary>
+<label>Preview <select id="reply-gesture"></select></label>
+<small id="gesture-description"></small><br>
+<button id="preview-gesture" disabled>Play gesture</button>
+<button id="export-track" disabled>Save timed labels</button>
+<p id="gesture-status"></p>
+<a href="../output/gesture-library.json" download>Download all motion paths</a>
+<br><a href="../output/gesture-sequences.jsonl" download>Download sampled gestures · 30 fps</a>
+<p>For custom speech, add a gestures array to the optional timing JSON. Times are in seconds.</p>
+</details>
+<label><input id="hold-action" type="checkbox"> Hold gesture at peak</label>
+<label>Hair <select id="hair-style" disabled></select></label>
+<label>Clothing <select id="outfit-style" disabled></select></label>
+<label>Trousers &amp; boots <select id="legwear-style" disabled></select></label>
+<small id="fit-report"></small></section>
+<a href="acting-review.html">Compare presets</a> · <a href="body-lab.html?combined=1">Male rig</a>
+<label><input id="follow" type="checkbox" checked> Shoulder and wrist follow-through</label>
+<label>Body responsiveness <input id="body-drive" type="range" min="0" max="1.5" step=".05" value="1"></label>
+<label>Speech skin movement <input id="skin-drive" type="range" min="0" max="1" step=".05" value="1"></label>
+<label><input id="eye-contact" type="checkbox" checked> Camera eye contact and glances</label>
+<details><summary>Use a voice recording</summary>
+<p>Choose a local voice clip up to 3 minutes. Optionally select a matching JSON timing file first. Audio stays on this device.</p>
+<label>Timing JSON (optional) <input id="voice-timing" type="file" accept=".json"></label>
+<label>Voice clip <input id="voice-file" type="file" accept="audio/*" disabled></label>
+<button id="restore-sample" disabled>Restore sample</button>
+<p id="voice-info" aria-live="polite"></p></details>
+<label>Delivery speed <select id="pace"><option value="1">Original</option><option value="1.2" selected>Brisk · 1.2×</option><option value="1.4">Fast · 1.4×</option></select></label>
+<label><input id="adaptive" type="checkbox" checked> Adapt resolution for speed</label>
+<small id="rate"></small>
+<label><input id="skeleton" type="checkbox"> Show skeleton through mesh</label>
+<button id="body-view">Full body</button> <button id="face-view">Face close-up</button>
+<button id="portrait-view">Conversation framing</button>
+<button id="reference-view">Reference framing</button>
+<button id="match-smile">Reference smile</button>
+<button id="mouth-view">Mouth detail</button>
+<label><input id="grid" type="checkbox"> Inspection grid</label>
+<p>Drag to orbit. Press Escape to restore hidden controls. <a href="?studio">Original studio</a> · <a href="?">Living room</a></p>
+<h2>Body movement</h2>
+<label><input id="support" type="checkbox"> Experimental support stabilization</label>
+<p id="support-status">Whole-body captures only. Uses low, slow ankles to estimate support and reduce shared drift with at most 8 cm of horizontal correction. Does not lock both feet independently or fix leg poses.</p>
+<label><input id="grounding" type="checkbox" checked> Prevent foot-floor penetration</label>
+<p id="grounding-status">Measures skinned foot vertices and lifts the avatar only when needed. This is not foot locking, leg IK or collision correction for other body parts.</p>
+<label>Captured source <select id="capture-source" disabled><option value="motion3">motion3 — stationary gestures</option><option value="motion1">motion1 — shorter movement</option></select></label>
+<label>Capture mode <select id="capture-mode" disabled><option value="upper">Upper body</option><option value="whole">Whole body — in place / experimental</option></select></label>
+<button id="capture" disabled>Play captured body motion</button>
+<p id="capture-status">Upper-body mode keeps legs at rest. Whole-body mode includes pelvis/leg rotations but no foot locking or root travel; feet can slide. Neither mode is synchronized to speech.</p>
+<label>Motion / diagnostic <select id="clip" disabled></select></label>
+<button id="play" disabled>Play</button> <button id="reset" disabled>Reset all joints</button>
+<label>Clip time <input id="time" type="range" min="0" max="3" step="0.01" value="0" disabled></label>
+<p>Captures blend in over 0.25 seconds, play once, and hold their final pose. Replay restarts with a blend; Reset restores rest. Facial controls also work on paused captures.</p>
+<h2>Face / speech</h2>
+<label><input id="skin-diffuse" type="checkbox" checked> Softer skin diffuse lighting</label>
+<p>Lightweight diffuse-wrap approximation for skin only, not a subsurface-scattering simulation. Toggle to inspect the original shading; teeth, eyes and specular lighting are unchanged.</p>
+<label>Identity <select id="identity"><option value="default">Aster / original</option><option value="variant">Template variant / geometry test</option></select></label>
+<label><input id="full-performance" type="checkbox" checked> Coordinate expression, gaze and body with speech</label>
+<p>Speech pauses guide gaze and blinking. Strong syllables drive nods and arm gestures. Captured clips retain control of the arms. Choose a speaking style above or turn coordination off for mouth-only playback.</p>
+<label>Articulation check <select id="mouth-check" disabled><option value="rest">Rest</option><option value="closed">M / B / P closure</option><option value="open">Open vowel</option><option value="round">Rounded vowel</option><option value="wide">Wide vowel</option><option value="tongue">Tongue-tip lift</option><option value="labiodental">F / V lower-lip roll</option></select></label>
+<p>These isolated poses expose lip, tooth and tongue problems; they are not a phoneme-accuracy guarantee. Speech takes priority over manual mouth settings while playing.</p>
+<select id="expression" aria-label="Legacy expression" hidden disabled><option>Neutral</option><option>Friendly</option><option>Curious</option><option>Concerned</option></select>
+<label><input id="auto-blink" type="checkbox" disabled> Automatic blinking</label>
+<label>Jaw <input id="jaw-open" type="range" min="0" max="1" step="0.01" value="0" disabled></label>
+<label>Lip pucker <input id="pucker" type="range" min="0" max="1" step="0.01" value="0" disabled></label>
+<label>Blink <input id="blink" type="range" min="0" max="1" step="0.01" value="0" disabled></label>
+<audio id="speech" style="width:100%" controls preload="auto" src="../output/speech-sample.wav"></audio>
+<p id="speech-status" role="status">Verifying sample timing. Face controls stop diagnostic playback; audio uses approximate visemes when verified, otherwise jaw loudness only.</p>
+<h2>Direct joint control</h2><label>Joint <select id="bone" disabled></select></label>
+<small>Local-axis offsets from rest. These ±45° inspection ranges are NOT anatomical limits. Editing stops playback; reset before switching tests.</small>
+<label>X <output id="x-value">0°</output><input id="x" type="range" min="-45" max="45" value="0" step="1" disabled></label>
+<label>Y <output id="y-value">0°</output><input id="y" type="range" min="-45" max="45" value="0" step="1" disabled></label>
+<label>Z <output id="z-value">0°</output><input id="z" type="range" min="-45" max="45" value="0" step="1" disabled></label>
+<p>Drag to orbit; scroll to zoom. Eye, jaw, lip, finger, toe and split limb joints are selectable. Some joints target optional geometry not yet attached.</p>
+<p>The portrait uses a generated living room backdrop, procedural facial shapes and prerecorded speech.</p>
+<a href="../output/female-lab/rig-report.json">Rig report</a> · <a href="body-lab.html?combined=1">Male prototype</a>
+</aside></main><script type="module" src="./female-lab.js"></script></body></html>

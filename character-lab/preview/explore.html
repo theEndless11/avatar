@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore · Character Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1017;color:#f1f5fc;font:16px/1.5 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:6vh 4vw}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font:normal clamp(40px,6vw,74px) Georgia,serif;letter-spacing:-.045em}h2{font:normal 30px Georgia,serif;margin:.4em 0}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;margin:36px 0}article{background:#131d28;overflow:hidden;border:1px solid #253440;border-radius:16px}img{display:block;width:100%;aspect-ratio:1.3;object-fit:cover}article div{padding:22px}
+small{letter-spacing:.17em;text-transform:uppercase;color:#96dace;font-size:11px;font-weight:650}p,label,footer{color:#b0bfce;font-size:14px}nav{margin-top:24px}a{color:#b7eee0}nav a{text-decoration:none;color:#e1effb;background:#253546;flex:1;text-align:center;border-radius:7px;padding:10px}nav a:first-child{background:#a9e4d7;color:#132733}a:hover{filter:brightness(1.18)}input{accent-color:#a9e4d7}
+</style>
+<main>
+<small>Character lab &nbsp; / &nbsp; Environments</small>
+<header><h1>Explore</h1><label><input id="quality" type="checkbox"> Full resolution</label></header>
+<section>
+<article><img src="vista-harbor.png" alt="Blue hour over a futuristic waterfront"><div><small>01 &nbsp; Riverfront</small><h2>Meridian Quay</h2><p>Light rain and an electric ferry at dusk.</p><nav data-scene="harbor"></nav></div></article>
+<article><img src="vista-summit.png" alt="Golden light over an alpine lake"><div><small>02 &nbsp; Alpine pier</small><h2>Larch Lake</h2><p>Drifting leaves and a sailboat at sunrise.</p><nav data-scene="summit"></nav></div></article>
+<article><img src="vista-orbit.png" alt="Blue atmospheric rim of a planet"><div><small>03 &nbsp; Observatory</small><h2>Kepler Station</h2><p>A passing satellite above the planet.</p><nav data-scene="orbit"></nav></div></article>
+</section>
+<footer><span>Walk with WASD or click the deck. Drag to orbit. Choose Conversation for a closer view.</span><a href="female-lab.html?chat&world">Return to apartment</a></footer>
+</main>
+<script>
+function links(){
+  for(const nav of document.querySelectorAll('nav')){
+    nav.replaceChildren();
+    for(const [label,url] of [['Female','female-lab.html?chat&world'],['Male','body-lab.html?combined=1&world']]){
+      const a=document.createElement('a');
+      a.href=url+'&location='+nav.dataset.scene+(document.getElementById('quality').checked?'&smooth':'');
+      a.textContent=label;
+      nav.append(a);
+    }
+  }
+}
+document.getElementById('quality').onchange=links;
+links();
+</script>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Body and hand rig lab</title><link rel="icon" href="data:,">
+<style>body{margin:0;background:#202329;color:#eee;font:15px system-ui}main{display:grid;grid-template-columns:1fr 320px}#stage{height:100svh;min-width:0}canvas{display:block}aside{padding:22px}button,select{padding:10px;background:#35434e;color:white;border:1px solid #83939f;margin:5px}label{display:block;margin:16px 0}p{line-height:1.5}a{color:#8ce0ff}@media(max-width:700px){main{display:block}#stage{height:65svh}}</style>
+<style>aside{min-width:0;overflow-wrap:anywhere}select{max-width:calc(100% - 10px);box-sizing:border-box}input[type=file]{max-width:100%}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body><main><section id="stage" aria-label="Full-body rig diagnostic"></section><aside>
+<a href="?combined=1&world">Walk around the apartment</a>
+<h1>Body / hands lab</h1><p id="intro">Separate full-body mannequin. This is a rigging diagnostic, not the finished character or a realism upgrade.</p>
+<section id="combined-styles" hidden>
+<label>Expression <select id="combined-face"></select></label>
+<div id="combined-actions"></div>
+<label>Hair <select id="combined-hair"><option>Original</option><option>Side sweep</option><option>Quiff</option></select></label>
+<label>Wardrobe <select id="combined-kit"><option>Training</option><option>Alpine</option><option>Berry</option></select></label>
+<a href="female-lab.html?chat">Open female rig</a></section>
+<p><a href="body-lab.html?combined=1">Experimental combined character</a> · <a href="body-lab.html">Original body diagnostic</a></p>
+<p id="status" role="status">Loading…</p>
+<h2>Conversation behavior</h2>
+<label><input id="conversation-enabled" type="checkbox" disabled> Coordinate conversation states</label>
+<button id="conversation-idle" disabled>Idle</button><button id="conversation-listening" disabled>Listen</button>
+<button id="conversation-thinking" disabled>Think</button><button id="conversation-interrupt" disabled>Interrupt / listen</button>
+<p id="conversation-status" role="status">Manual controls active.</p>
+<p>Combined character only. Enable to coordinate body and expression. Play the audio below to speak; finishing returns to listening. Interrupt stops audio and closes the mouth. No microphone, LLM or live TTS is connected.</p>
+<label>Motion <select id="motion" disabled></select></label>
+<h2>Your captured motions</h2>
+<label>Capture <select id="capture-library" disabled>
+<option value="motion3">motion3 — 15.8s — stationary gesture candidate</option>
+<option value="motion1">motion1 — 8.7s — smooth arms / vertical movement</option>
+<option value="motion5">motion5 — 7.3s — travelling source</option>
+<option value="motion6">motion6 — 20.7s — travelling source</option>
+<option value="motion7">motion7 — 10.8s — travelling source</option>
+<option value="motion">motion — 49.8s — review fast arms near 9.8s</option>
+<option value="motion4">motion4 — 70.2s — review root jump near 5.63s</option>
+</select></label>
+<button id="play-capture" disabled>Play selected capture</button>
+<label>Retarget comparison <select id="capture-mode" disabled>
+<option value="calibrated">Corrected wrist alignment — upper body</option>
+<option value="whole">Corrected alignment + pelvis/legs — in place</option>
+<option value="baseline">Original upper-body transfer</option>
+</select></label>
+<p>Change mode, then Play to compare. Whole-body mode includes leg rotations, but not root travel or foot locking; feet may slide or penetrate the ground. Fingers and facial capture are not added.</p>
+<p id="capture-status" role="status">Combined character only. Loads on demand; plays once. These transfers include upper-body rotations only, not source legs, travel, fingers or paired speech. Use Pause and Restart to inspect.</p>
+<label>Local motion GLB <input id="motion-file" type="file" accept=".glb" disabled></label>
+<button id="load-conversation-motion" disabled>Load captured conversation study</button>
+<label><input id="speech-captured-motion" type="checkbox" disabled> Use captured gestures during speech</label>
+<p>Load the study first. Change this option while audio is paused. Uses the audio clock, not word meanings; preserves idle leg motion and replaces procedural arm beats.</p>
+<p>Combined character only: adds a 17-second upper-body gesture recording to Motion. No paired speech, walking, finger animation or automatic conversation takeover.</p>
+<p id="motion-import-status" role="status">Compatible rest pose and bone names required. Rotation-only, linear-keyframe clips; 20 MiB maximum. Files stay local. Imported clips play once, then hold; Restart replays. Use only motion you have permission to use.</p>
+<h2>Scene actions</h2>
+<label>Target <select id="action-target"><option value="listener">Listener (blue)</option><option value="left">Left marker</option><option value="right">Right marker</option><option value="custom">Custom marker</option></select></label>
+<label>Target X (meters) <input id="target-x" type="number" min="-100" max="100" step="any" style="width:90px"></label>
+<label>Target Y / height <input id="target-y" type="number" min="-100" max="100" step="any" style="width:90px"></label>
+<label>Target Z / forward <input id="target-z" type="number" min="-100" max="100" step="any" style="width:90px"></label>
+<button id="target-apply" disabled>Update target</button><button id="target-reset" disabled>Reset target</button>
+<p id="target-status" role="status">World-space target coordinates. Not all locations are reachable.</p>
+<label>Reaching arm <select id="action-side"><option value="l">Left</option><option value="r">Right</option></select></label>
+<label><input id="action-targets" type="checkbox"> Show target markers</label>
+<button id="action-look" disabled>Look toward</button><button id="action-reach" disabled>Reach</button>
+<button id="action-coordinated" disabled>Look and reach together</button>
+<button id="action-sequence" disabled>Look then reach</button><button id="action-stop" disabled>Cancel / return</button>
+<p id="action-status" role="status">No action queued.</p>
+<p>Bounded head/torso turns and arm target solving. Feet stay under the base animation. No walking, grasping or collision solver yet. Actions pause with playback; audio seeking cancels them. Head turns are approximate, not eye fixation.</p>
+<button id="pause">Pause</button><button id="reset">Restart clip</button>
+<label><input id="skeleton" type="checkbox"> Show skeleton</label>
+<label><input id="outfit" type="checkbox" disabled> Show outfit</label>
+<label><input id="outfit-top" type="checkbox" disabled> Top only / layer</label>
+<label><input id="outfit-shorts" type="checkbox" disabled> Shorts only / layer</label>
+<p>Experimental top and shorts with thin fabric shells, skinned to the body rig. Covered body faces are hidden while worn. Sampled clipping checks are not cloth physics or a collision guarantee.</p>
+<button id="full">Full body</button><button id="hands">Hands close-up</button>
+<button id="face-close">Head close-up</button>
+<button id="left-close">Left hand detail</button><button id="right-close">Right hand detail</button>
+<h2>Independent hands</h2>
+<label>Left hand <select id="left-hand" disabled></select></label>
+<label>Right hand <select id="right-hand" disabled></select></label>
+<p>Hand presets override finger animation only. Curl is a limited diagnostic—not a contact-correct fist or grasp.</p>
+<h2>Speech timing</h2>
+<h3>Facial presence</h3>
+<label>Expression <select id="expression" disabled><option value="neutral">Neutral</option><option value="warm">Warm smile</option><option value="bright">Brighter smile</option><option value="curious">Curious / brows raised</option><option value="thoughtful">Thoughtful / inner brows</option><option value="focused">Focused / brows lowered</option></select></label>
+<label><input id="face-presence" type="checkbox" disabled> Natural blinks and small gaze shifts</label>
+<p>Combined character only. Localized brow and smile studies, not a complete emotion rig.</p>
+<p>Expressions blend during playback. Pause to inspect a preset immediately; seeking replays expression changes from this speech session.</p>
+<p id="gesture-timing" role="status">Loading gesture timing source...</p>
+<label>Speech gesture detail <select id="gesture-strength"><option value="1">Beats, presenting and offering</option><option value="0.4">Subtle</option><option value="0">Quiet arms (no accents)</option></select></label>
+<label><input id="face-study" type="checkbox" disabled> Synchronized face inset</label>
+<p id="face-study-status" role="status">Separate face/body rigs; geometry is not joined.</p>
+<audio id="speech" controls preload="metadata" src="../output/speech-sample.wav" hidden style="width:100%"></audio>
+<button id="stop-speech" disabled>Stop speech / restore pose</button>
+<p id="speech-status" role="status">Loading timing cues…</p>
+<p id="speech-note">Microsoft David recording, not live Chatterbox. Arm activity follows speech intervals; it does not understand the words. The optional face inset uses the same audio clock, but is not an integrated head.</p>
+<p>Drag to orbit; scroll to zoom. Inspect shoulders, elbows, wrists and all fingers, especially from the side.</p>
+<p>Automatic skin weights and procedural clips need review. No foot/hand contact solver, loose-cloth simulation or trained gesture model yet.</p>
+<a href="articulation.html">Back to face / hair lab</a>
+</aside></main><script type="module" src="body-lab.js"></script></body></html>

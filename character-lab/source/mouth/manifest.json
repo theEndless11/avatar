@@ -1,0 +1,46 @@
+{
+  "source": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+  "license": "CC0; see ../LICENSE.ASSETS.md",
+  "files": [
+    {
+      "path": "teeth_base\\teeth_base.obj",
+      "archive_path": "teeth/teeth_base/teeth_base.obj",
+      "sha256": "f55198069e55d360c4b4cc7ecb1cc292b2c7665753ab8b65eabf46a8783f2875"
+    },
+    {
+      "path": "teeth_base\\teeth_base.mhclo",
+      "archive_path": "teeth/teeth_base/teeth_base.mhclo",
+      "sha256": "9edc3deff3bb97a95c791878064dd069a74a38f95ea6d9707a9ba68d888b3b5c"
+    },
+    {
+      "path": "teeth_base\\teeth.mhmat",
+      "archive_path": "teeth/teeth_base/teeth.mhmat",
+      "sha256": "3baeff72d9eb06ca16c3cff7ca2ab304216717dee247e0d88f1dc33037c8320e"
+    },
+    {
+      "path": "teeth_base\\teeth.png",
+      "archive_path": "teeth/teeth_base/teeth.png",
+      "sha256": "d0afb57869c6fbb56b98f5efc4aec629ee7593e70d8dd2bfb9de923acfb65f43"
+    },
+    {
+      "path": "tongue01\\tongue01.obj",
+      "archive_path": "tongue/tongue01/tongue01.obj",
+      "sha256": "12f4a6a9f85abae2ce3b4aa42d8119e1f679a437e0e89cb928ec68b29a7a1587"
+    },
+    {
+      "path": "tongue01\\tongue01.mhmat",
+      "archive_path": "tongue/tongue01/tongue01.mhmat",
+      "sha256": "7769df66c69b8c09a0ec713d70d8381abbb08ac82207369f5413970495cd4340"
+    },
+    {
+      "path": "tongue01\\tongue01_diffuse.png",
+      "archive_path": "tongue/tongue01/tongue01_diffuse.png",
+      "sha256": "3150be398e48e8ba1feac164c3143c16c0b2e959d9ffb6155f0171f59cfb4ea9"
+    },
+    {
+      "path": "tongue01\\tongue01.mhclo",
+      "archive_path": "tongue/tongue01/tongue01.mhclo",
+      "sha256": "61d825899cd78ff3146fa1324118060cb44b095fae1427d408c199ade74e3c9e"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aster — character study</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#0b1016;color:#e6edf4;font:15px/1.5 system-ui,sans-serif}main{min-height:100svh;display:grid;grid-template-columns:1fr 310px}#stage{position:relative;min-height:640px;background:radial-gradient(ellipse at 50% 42%,#26343e,#101820 60%,#0b1016)}canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:none}.caption{position:absolute;top:32px;left:36px;pointer-events:none}.caption span{font-size:11px;letter-spacing:.22em;color:#94b3c5}h1{font-size:38px;font-weight:450;letter-spacing:-.05em;margin:6px 0}.hint{position:absolute;bottom:24px;left:36px;color:#a0b5c3;font-size:12px;pointer-events:none}aside{padding:40px 26px;border-left:1px solid #26313c;display:flex;flex-direction:column;gap:26px}h2{font-size:13px;font-weight:500;color:#93a8b6;margin:0 0 10px}p{color:#a4b6c2;font-size:13px;margin:0}button,a.download{font:inherit;color:inherit;border:1px solid #3d505f;border-radius:6px;background:#192630;padding:10px 15px;cursor:pointer;text-decoration:none;text-align:center}button:hover,a.download:hover{background:#263e4b}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #72d7ff;outline-offset:4px}.switches{display:flex;gap:8px}.switches button{flex:1}button[aria-pressed=true]{background:#b9e9f4;color:#10232c;border-color:#b9e9f4}label{display:flex;align-items:center;justify-content:space-between;margin:12px 0;font-size:13px}input[type=color]{width:38px;height:28px;border:0;background:none}input[type=range]{width:120px;accent-color:#87d3ee}input[type=checkbox]{accent-color:#87d3ee;width:17px;height:17px}.downloads{display:flex;flex-direction:column;gap:9px;margin-top:auto}#status{color:#8ad6ee;font-size:12px;min-height:36px}footer{font-size:11px;color:#8294a2}footer a{color:#a4c2d2}@media(max-width:760px){main{display:block}#stage{height:68svh;min-height:450px}aside{border-left:0;border-top:1px solid #26313c;padding:24px;gap:20px}.caption{left:24px;top:24px}.hint{left:24px}h1{font-size:30px}}
+    #stage{height:100svh;position:sticky;top:0}#face-poses{display:flex;flex-wrap:wrap;gap:6px}#face-poses button{padding:6px 9px;font-size:12px}button:disabled{opacity:.45;cursor:wait}#face-controls label{gap:8px}#face-controls input{flex-shrink:0}.pose-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}@media(max-width:760px){#stage{height:68svh;position:relative}}
+  </style>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<main>
+  <section id="stage" aria-label="Interactive 3D character preview">
+    <div class="caption"><span>CHARACTER STUDY / 001</span><h1>Aster</h1></div>
+    <div class="hint">Drag to orbit · Scroll to zoom · Move your pointer to guide the eyes</div>
+  </section>
+  <aside>
+    <div><h2>Appearance</h2><div class="switches"><button id="android" aria-pressed="true">Android</button><button id="human" aria-pressed="false">Human</button></div></div>
+    <div><h2>Character</h2><label>Signal color <input id="signal" aria-label="Signal color" type="color" value="#28caff"></label><label>Breathing & blinking <input id="motion" type="checkbox" checked></label><label>Follow pointer <input id="follow" type="checkbox" checked></label><label>Turntable <input id="turntable" type="checkbox"></label></div>
+    <section aria-labelledby="speech-heading"><h2 id="speech-heading">Speaking sample</h2><p>Local system voice, not Chatterbox. Approximate lip shapes; facial sculpt and tongue articulation are still prototypes.</p><audio id="speech-audio" controls preload="auto" style="width:100%;margin-top:12px" src="../output/speech-sample.wav" hidden></audio><div class="pose-actions"><button id="speech-start" disabled>Play speaking sample</button><button id="speech-stop" disabled>Stop</button></div><p id="speech-state" role="status">Loading speech sample...</p><details><summary>Transcript</summary><p id="speech-transcript"></p></details></section>
+    <section aria-labelledby="face-heading"><h2 id="face-heading">Face pose lab</h2><p>Procedural jaw and dental study with gums and a resting tongue. Manual edits stop speech playback. Final facial sculpt is still pending.</p><div id="face-poses"></div><div id="face-controls"></div><div class="pose-actions"><button id="face-front">Face close-up</button><button id="save-pose" disabled>Save pose JSON</button></div></section>
+    <div><h2>Studio</h2><label>Exposure <input id="exposure" type="range" min="0.5" max="2" step="0.05" value="1.1"></label><button id="reset">Reset view</button></div>
+    <p>A first anatomical study with a textured human base, synthetic seams, and a cyan status light. Bald by design; facial and surface refinement can continue in the Blender master.</p>
+    <div id="status" role="status" aria-live="polite">Loading character…</div>
+    <div class="downloads"><a class="download" href="../output/aster-android.glb" download>Download android · GLB</a><a class="download" href="../output/aster-human.glb" download>Download human · GLB</a><a class="download" href="../output/aster-master.blend" download>Download Blender master</a></div>
+    <footer>Human base and textures: <a href="https://www.makehumancommunity.org/">MakeHuman Community</a> · CC0. Viewer: Three.js · MIT.</footer>
+  </aside>
+</main>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

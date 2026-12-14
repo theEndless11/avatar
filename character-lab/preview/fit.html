@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portrait fit · Character Lab</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f4;color:#182f35;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1140px,94%);margin:32px auto}
+header,.row,footer,.actions,.tabs,label{display:flex;align-items:center;gap:10px}
+header,.row,footer{justify-content:space-between}
+header{margin-bottom:22px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(30px,4vw,44px);letter-spacing:-.05em;line-height:1.25}
+h2{font-size:17px;letter-spacing:-.02em}
+small,p,label,#count{font-size:13px;color:#516871}
+small{font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#12685d}
+.local{background:#ddede7;color:#165f53;padding:6px 12px;border-radius:30px;white-space:nowrap;font-weight:600}
+.local:before{content:"";display:inline-block;width:7px;height:7px;background:#138571;border-radius:50%;margin-right:7px}
+.panels{display:grid;grid-template-columns:2fr 3fr;gap:18px}
+section,footer{background:white;border:1px solid #dbe2e2;border-radius:20px;padding:18px;box-shadow:0 4px 14px #213f4906;min-width:0}
+section{display:flex;flex-direction:column;gap:14px}
+.row{min-height:38px;flex-wrap:wrap}
+.frame{position:relative;height:clamp(320px,49vh,580px);border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#e4e9ea,#b1bec5)}
+#photo{background:#233138}
+canvas{display:block;width:100%;height:100%}
+#portrait{object-fit:contain}
+.actions{flex-wrap:wrap}
+button,.upload{position:relative;font:600 14px system-ui;color:#243f47;background:white;border:1px solid #ced9da;border-radius:10px;padding:11px 14px;cursor:pointer;text-align:center}
+.upload{display:block;overflow:hidden}
+.upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+button:hover,.upload:hover,button[aria-pressed=true]{background:#e2f3ef;color:#115c53;border-color:#83b9ae}
+button:focus-visible,.upload:focus-within{outline:3px solid #29b6a0;outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.primary,.tabs button[aria-pressed=true]{background:#13695f;color:white;border-color:transparent}
+.primary:hover{background:#104f49;color:white}
+.tabs{padding:3px;border-radius:11px;background:#edf1f1;gap:2px}
+.tabs button{background:transparent;border:none;padding:7px 14px;border-radius:8px}
+.source>*{flex:auto}
+#points{accent-color:#13695f;width:16px;height:16px;margin:0}
+#count{margin-left:auto}
+footer{margin-top:18px;flex-wrap:wrap;gap:16px}
+#status{font-weight:600;overflow-wrap:anywhere}
+#status.error{color:#a43822}
+footer>div:first-child{flex:1 1 260px}
+.note{margin:16px 4px}
+@media(max-width:800px){.panels{grid-template-columns:1fr}main{margin:18px auto}section,footer{padding:13px}.frame{height:42svh;min-height:270px}.actions>*{flex:auto}.tabs button{padding:7px 10px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><small>Character Lab</small><h1>Portrait fit</h1></div>
+    <p class="local">Runs locally</p>
+  </header>
+  <div class="panels">
+    <section>
+      <div class="row">
+        <h2>Source portrait</h2>
+        <label><input type="checkbox" id="points">Landmarks</label>
+        <span id="count"></span>
+      </div>
+      <div class="frame" id="photo"><canvas id="portrait" aria-label="Source image with optional landmark overlay"></canvas></div>
+      <div class="actions source">
+        <label class="upload">Choose photo<input type="file" id="portrait-file" accept="image/*"></label>
+        <button id="reference" aria-pressed="true">Supplied reference</button>
+      </div>
+      <label><input type="checkbox" id="texture" checked> Transfer skin detail to the fitted GLB</label>
+      <p>Use a frontal photo in even light. Opening the viewer keeps a resized portrait in this tab’s session when transfer is on.</p>
+    </section>
+    <section>
+      <div class="row">
+        <h2>3D preview</h2>
+        <div class="tabs" role="group" aria-label="Compare geometry">
+          <button id="original" aria-pressed="false" disabled>Original</button>
+          <button id="fitted" aria-pressed="true" disabled>Fitted</button>
+        </div>
+      </div>
+      <div class="frame"><canvas id="fit-preview" aria-label="Interactive 3D face preview"></canvas></div>
+      <div class="row"><label><input id="style" type="checkbox" checked> Preview hair and smile</label><button id="front">Front view</button></div>
+      <p id="report"></p>
+    </section>
+  </div>
+  <footer>
+    <div><div id="status" role="status">Loading supplied reference…</div><p>GLB includes the fitted skin. Hair styling and the smile are preview effects.</p></div>
+    <div class="actions">
+      <button id="glb" disabled>Download GLB</button>
+      <button id="json" disabled>Download JSON</button>
+      <button id="viewer" class="primary" disabled>Open fitted in viewer ↗</button>
+    </div>
+  </footer>
+  <p class="note"><a href="../output/female-lab/portrait-player.html">Compare the supplied portrait and rendered character</a> · This fit estimates frontal proportions. Depth comes from the template. Transferred skin retains some source lighting.</p>
+</main>
+<script type="module" src="./fit-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,507 @@
+{
+  "status": "diagnostic-not-approved",
+  "jaw_pivot_blender_metres": [
+    0.0,
+    -0.07500000298023224,
+    0.4300000071525574
+  ],
+  "jaw_limit_radians": 0.18,
+  "corner_binding": {
+    "jaw_weights_before": [
+      0.9393768310546875,
+      0.9393768310546875
+    ],
+    "jaw_weights_after": [
+      0.3,
+      0.3
+    ],
+    "support_radius_m": 0.006,
+    "method": "Smooth quartic-exponential transition to the closure target jaw influence."
+  },
+  "dental_fit": {
+    "neutral_front_incisor_vertical_overlap_mm": 0.4532933235168457,
+    "upper_front_depth_blender_m": -0.15123534202575684,
+    "lower_front_depth_blender_m": -0.14644436538219452,
+    "method": "Central anterior vertices only; not a full occlusal or collision assessment.",
+    "geometry_adjustment": "Lower arch and tongue translated down 1.5 mm in the neutral fixture; tooth proportions unchanged.",
+    "lower_arch_vertical_offset_mm": -1.5
+  },
+  "dental_materials": {
+    "UpperDentalArch": {
+      "enamel_faces": 896,
+      "gingiva_faces": 926
+    },
+    "LowerDentalArch": {
+      "enamel_faces": 896,
+      "gingiva_faces": 842
+    }
+  },
+  "tongue_fit": {
+    "width_ratio": 0.96,
+    "tip_retraction_mm": 1.0,
+    "maximum_vertex_displacement_mm": 1.183376717344108,
+    "enamel_crossings_before": 96,
+    "enamel_crossings_after": 0,
+    "limitations": "Neutral triangle crossings only; not clearance, tongue articulation or gum/root contact validation."
+  },
+  "tongue_gum_fit": {
+    "additional_width_ratio": 0.88,
+    "vertical_offset_mm": 2.5,
+    "maximum_additional_displacement_mm": 3.5706172636379456,
+    "lower_arch_crossings_before": 692,
+    "lower_arch_crossings_after": 0,
+    "limitations": "Bounded neutral lower-arch fit; upper arch and animated poses need independent inspection."
+  },
+  "posterior_gum_fit": {
+    "posterior_lift_mm": 4.500000000000001,
+    "moved_vertices": 582,
+    "enamel_vertices_moved": 0,
+    "sampled_configurations": 18,
+    "intersection_pairs_before": 1330,
+    "intersection_pairs_after": 0,
+    "method": "Smooth posterior-only gingiva lift; existing topology, UVs and enamel positions retained.",
+    "limitations": "Fixture-specific surface fit, not palate anatomy or continuous collision certification."
+  },
+  "tongue_articulation": {
+    "tip_lift_limit_mm": 3.0,
+    "retraction_limit_mm": 2.0,
+    "method": "Jaw-local tongue morphs with a fixed posterior root; not phoneme or palate-contact targets."
+  },
+  "gum_attachment_constraints": {
+    "vertices": 243,
+    "maximum_corrective_displacement_mm": 6.143906154658885e-05,
+    "method": "Keep inward-facing superior/inferior vestibular tissue fixed relative to its jaw skinning during lip corrections."
+  },
+  "cavity_occlusion": {
+    "samples_per_vertex": 48,
+    "bake_jaw": 0.5,
+    "meshes": {
+      "Aster_Bust": {
+        "minimum": 0.03966737651273988,
+        "mean": 0.9177680689499552,
+        "vertices": 21288
+      },
+      "UpperDentalArch": {
+        "minimum": 0.03502200563244651,
+        "mean": 0.07740617953809127,
+        "vertices": 7599
+      },
+      "LowerDentalArch": {
+        "minimum": 0.035000025604880025,
+        "mean": 0.06364841873522514,
+        "vertices": 7263
+      },
+      "Tongue": {
+        "minimum": 0.03500903875813588,
+        "mean": 0.06361915790155395,
+        "vertices": 226
+      }
+    },
+    "limitation": "Static occlusion at a reference opening; not dynamic contact or lighting."
+  },
+  "contact_pairs": [
+    [
+      13301,
+      13301
+    ],
+    [
+      14647,
+      14647
+    ]
+  ],
+  "lip_rim_arcs": {
+    "upper": [
+      13301,
+      431,
+      14041,
+      1859,
+      8805,
+      433,
+      10713,
+      418,
+      10704,
+      419,
+      14257,
+      469,
+      9028,
+      2303,
+      10729,
+      470,
+      10730,
+      471,
+      13322,
+      472,
+      5518,
+      473,
+      8126,
+      474,
+      12049,
+      3185,
+      6833,
+      3184,
+      14669,
+      3183,
+      12048,
+      3182,
+      12046,
+      4894,
+      10299,
+      3181,
+      15562,
+      3135,
+      12023,
+      3134,
+      12031,
+      3149,
+      10072,
+      4476,
+      15363,
+      3147,
+      14647
+    ],
+    "lower": [
+      13301,
+      432,
+      6202,
+      1834,
+      6165,
+      444,
+      8101,
+      437,
+      8130,
+      475,
+      13329,
+      481,
+      8137,
+      487,
+      13401,
+      493,
+      9437,
+      3198,
+      6842,
+      3192,
+      12061,
+      3186,
+      9425,
+      3153,
+      9403,
+      3160,
+      7476,
+      4451,
+      7513,
+      3148,
+      14647
+    ]
+  },
+  "lip_surface_method": "Continuous quad rim constraints with distance-weighted displacement propagation",
+  "rounding_profile": {
+    "width_ratio": 0.52,
+    "full_jaw_width_ratio": 0.7,
+    "upper_central_projection_mm": 4.64223325252533,
+    "maximum_rim_projection_mm": 7.695004343986511,
+    "lower_aperture_larger_than_upper": true
+  },
+  "shape_names": [
+    "LipSeal_0",
+    "LipSealSmile_0",
+    "LipSeal_1",
+    "LipSealSmile_1",
+    "LipSeal_2",
+    "LipSealSmile_2",
+    "LipPucker",
+    "LipPucker_1",
+    "LipPucker_2",
+    "LipStretch",
+    "UpperLipRaise",
+    "LowerLipDepress",
+    "Smile",
+    "Blink_1",
+    "Blink_2",
+    "Blink_3",
+    "Blink_4"
+  ],
+  "meshes": {
+    "Aster_Bust": 21288,
+    "UpperDentalArch": 7599,
+    "LowerDentalArch": 7263,
+    "Tongue": 226
+  },
+  "limitations": [
+    "Not the HY3D identity; existing topology is a diagnostic fixture.",
+    "No muscle simulation or collision solver.",
+    "Lip shapes are seeded corrections requiring artist review.",
+    "No validated speech, eyelid or expression performance."
+  ],
+  "contact_checks": [
+    {
+      "maximum_edge_gap_mm": 0.03901916221311861,
+      "mean_edge_gap_mm": 0.01789468243184954,
+      "samples": 200,
+      "jaw_radians": 0,
+      "maximum_sampled_gap_mm": 0.03901916221311861
+    },
+    {
+      "maximum_edge_gap_mm": 0.060096041331280076,
+      "mean_edge_gap_mm": 0.034122464681484645,
+      "samples": 200,
+      "jaw_radians": 0.0225,
+      "maximum_sampled_gap_mm": 0.060096041331280076
+    },
+    {
+      "maximum_edge_gap_mm": 0.06839775829859766,
+      "mean_edge_gap_mm": 0.040305673257617025,
+      "samples": 200,
+      "jaw_radians": 0.045,
+      "maximum_sampled_gap_mm": 0.06839775829859766
+    },
+    {
+      "maximum_edge_gap_mm": 0.059696196124539795,
+      "mean_edge_gap_mm": 0.033993552581396955,
+      "samples": 200,
+      "jaw_radians": 0.0675,
+      "maximum_sampled_gap_mm": 0.059696196124539795
+    },
+    {
+      "maximum_edge_gap_mm": 0.038985322283525047,
+      "mean_edge_gap_mm": 0.01788158985485657,
+      "samples": 200,
+      "jaw_radians": 0.09,
+      "maximum_sampled_gap_mm": 0.038985322283525047
+    },
+    {
+      "maximum_edge_gap_mm": 0.061553637947542136,
+      "mean_edge_gap_mm": 0.03455627392903301,
+      "samples": 200,
+      "jaw_radians": 0.1125,
+      "maximum_sampled_gap_mm": 0.061553637947542136
+    },
+    {
+      "maximum_edge_gap_mm": 0.06960578509503992,
+      "mean_edge_gap_mm": 0.04085175539262775,
+      "samples": 200,
+      "jaw_radians": 0.135,
+      "maximum_sampled_gap_mm": 0.06960578509503992
+    },
+    {
+      "maximum_edge_gap_mm": 0.06107696414267585,
+      "mean_edge_gap_mm": 0.03441738356773645,
+      "samples": 200,
+      "jaw_radians": 0.1575,
+      "maximum_sampled_gap_mm": 0.06107696414267585
+    },
+    {
+      "maximum_edge_gap_mm": 0.03889975171985199,
+      "mean_edge_gap_mm": 0.017834982832366994,
+      "samples": 200,
+      "jaw_radians": 0.18,
+      "maximum_sampled_gap_mm": 0.03889975171985199
+    }
+  ],
+  "closed_smile_contact_checks": [
+    {
+      "maximum_edge_gap_mm": 0.04174084164867797,
+      "mean_edge_gap_mm": 0.01853084545409311,
+      "samples": 200,
+      "jaw_radians": 0
+    },
+    {
+      "maximum_edge_gap_mm": 0.061829909793029235,
+      "mean_edge_gap_mm": 0.03564404719951673,
+      "samples": 200,
+      "jaw_radians": 0.0225
+    },
+    {
+      "maximum_edge_gap_mm": 0.07042481112275643,
+      "mean_edge_gap_mm": 0.042130587061632224,
+      "samples": 200,
+      "jaw_radians": 0.045
+    },
+    {
+      "maximum_edge_gap_mm": 0.06164313400075188,
+      "mean_edge_gap_mm": 0.0358110415558981,
+      "samples": 200,
+      "jaw_radians": 0.0675
+    },
+    {
+      "maximum_edge_gap_mm": 0.0408464720584592,
+      "mean_edge_gap_mm": 0.018872669413776914,
+      "samples": 200,
+      "jaw_radians": 0.09
+    },
+    {
+      "maximum_edge_gap_mm": 0.06225586022654785,
+      "mean_edge_gap_mm": 0.03648804876448168,
+      "samples": 200,
+      "jaw_radians": 0.1125
+    },
+    {
+      "maximum_edge_gap_mm": 0.07109113973019875,
+      "mean_edge_gap_mm": 0.04321838942046688,
+      "samples": 200,
+      "jaw_radians": 0.135
+    },
+    {
+      "maximum_edge_gap_mm": 0.06217153932510267,
+      "mean_edge_gap_mm": 0.036873376481719275,
+      "samples": 200,
+      "jaw_radians": 0.1575
+    },
+    {
+      "maximum_edge_gap_mm": 0.041228074357607024,
+      "mean_edge_gap_mm": 0.019638267364664803,
+      "samples": 200,
+      "jaw_radians": 0.18
+    }
+  ],
+  "contact_check_note": "200 between-vertex samples on the complete upper/lower rim polylines, at nine jaw angles. Measures interpolation between constrained vertices, NOT full lip-surface intersection, thickness or anatomical quality.",
+  "sampled_contact_gate_passed": true,
+  "visual_approval": false,
+  "visual_findings": [
+    "Full-cavity occlusion removes the bright pink rear-wall panel.",
+    "Corner hooks are removed in the reviewed front-view seal. Differential rim motion reduces lower-lip rolling in the full-jaw pucker; the contour remains angular and stylized.",
+    "Static cavity occlusion is not dynamic lighting or contact validation.",
+    "Experimental prerecorded playback only; not approved for live or production speech."
+  ],
+  "eyelids": {
+    "knots": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "eyes": {
+      "Eye_L": {
+        "upper": [
+          9707,
+          3725,
+          7140,
+          3724,
+          7117,
+          3728,
+          14961,
+          3723,
+          12334,
+          3722,
+          9710,
+          3721,
+          7144,
+          3704,
+          14938,
+          3703,
+          14956,
+          3705,
+          9699,
+          3706,
+          12340,
+          3707,
+          14965,
+          3708,
+          7145,
+          3709,
+          9696,
+          3710
+        ],
+        "lower": [
+          9707,
+          3726,
+          12345,
+          3727,
+          7701,
+          3720,
+          7137,
+          4647,
+          15423,
+          3719,
+          12335,
+          3718,
+          9694,
+          3717,
+          7697,
+          3716,
+          15535,
+          3715,
+          12331,
+          3714,
+          9842,
+          3713,
+          9705,
+          4646,
+          7579,
+          3712,
+          14962,
+          3711,
+          12336,
+          3710
+        ],
+        "affected_vertices": 1800
+      },
+      "Eye_R": {
+        "upper": [
+          1062,
+          8435,
+          1061,
+          5823,
+          1060,
+          13641,
+          1059,
+          11034,
+          1058,
+          8438,
+          1057,
+          13632,
+          1055,
+          13615,
+          1056,
+          5821,
+          1073,
+          8449,
+          1074,
+          11026,
+          1075,
+          13637,
+          1080,
+          5794,
+          1076,
+          5819,
+          1077,
+          8446
+        ],
+        "lower": [
+          1062,
+          11029,
+          1063,
+          13638,
+          1064,
+          6272,
+          2042,
+          8443,
+          1065,
+          8580,
+          1066,
+          11024,
+          1067,
+          14228,
+          1068,
+          6405,
+          1069,
+          8433,
+          1070,
+          11028,
+          1071,
+          14115,
+          2043,
+          5815,
+          1072,
+          6411,
+          1079,
+          11039,
+          1078,
+          8446
+        ],
+        "affected_vertices": 1800
+      }
+    },
+    "status": "experimental-surface-fitted-blink",
+    "limitations": "Seeded closure, not validated tissue mechanics or gaze-dependent lid following."
+  }
+}

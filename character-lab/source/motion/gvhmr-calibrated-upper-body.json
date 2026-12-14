@@ -1,0 +1,19 @@
+{
+  "referenceJoint": "Pelvis",
+  "sourceToTarget": [0, 0, 0, 1],
+  "fps": 30,
+  "smoothingSeconds": 0,
+  "maximumAngularSpeedDegrees": 1440,
+  "directionPairs": {
+    "UpperArm_l": "Forearm_l",
+    "Forearm_l": "Hand_l",
+    "UpperArm_r": "Forearm_r",
+    "Forearm_r": "Hand_r"
+  },
+  "inheritRestAlignment": { "Hand_l": "Forearm_l", "Hand_r": "Forearm_r" },
+  "bones": {
+    "Spine": "Spine1", "Chest": "Spine3", "Neck": "Neck", "Head": "Head",
+    "Clavicle_l": "LeftCollar", "UpperArm_l": "LeftShoulder", "Forearm_l": "LeftElbow", "Hand_l": "LeftWrist",
+    "Clavicle_r": "RightCollar", "UpperArm_r": "RightShoulder", "Forearm_r": "RightElbow", "Hand_r": "RightWrist"
+  }
+}

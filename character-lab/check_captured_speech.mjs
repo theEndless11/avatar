@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import * as THREE from './preview/vendor/three.module.js';
+import { createBodyMotion } from './preview/body-motion.js';
+
+const model = new THREE.Group();
+for (const name of ['Spine', 'Thigh_l']) {
+  const bone = new THREE.Bone(); bone.name = name; model.add(bone);
+}
+const rotation = angle => new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), angle);
+const pose = name => model.getObjectByName(name).quaternion.clone().normalize();
+const track = (name, angle) => new THREE.QuaternionKeyframeTrack(`${name}.quaternion`, [0, 4], [...rotation(angle), ...rotation(angle)]);
+const idle = new THREE.AnimationClip('Idle', 4, [track('Spine', .1), track('Thigh_l', .2)]);
+const explain = new THREE.AnimationClip('Explain', 4, [track('Spine', -.4), track('Thigh_l', -.1)]);
+const motion = createBodyMotion(model, [idle, explain]);
+const captured = new THREE.AnimationClip('Captured', 4, [new THREE.QuaternionKeyframeTrack('Spine.quaternion',
+  [0, 2, 4], [...rotation(0), ...rotation(.8), ...rotation(0)])]);
+motion.addClip(captured);
+assert.throws(() => motion.setSpeechClip('Explain'));
+assert.throws(() => motion.setSpeechClip('missing'));
+motion.update(7);
+motion.select('Captured', true);
+motion.setSpeechClip('Captured');
+assert.equal(motion.speechClip, 'Captured');
+const windows = [{ start: .5, end: 1.5 }, { start: 2, end: 5 }];
+motion.sampleSpeech(windows, 2);
+assert.equal(motion.weights.Captured, 1);
+assert.ok(pose('Spine').angleTo(rotation(.8)) < 1e-6, 'Captured speech must use absolute audio time, not manual clip start time');
+assert.ok(pose('Thigh_l').angleTo(rotation(.2)) < 1e-6, 'Missing captured tracks must preserve full idle motion instead of falling to rest');
+assert.deepEqual(motion.speechGestures, [], 'Do not layer procedural arm beats over capture');
+const snapshot = pose('Spine');
+motion.sampleSpeech(windows, 3); motion.sampleSpeech(windows, 2);
+assert.ok(snapshot.angleTo(pose('Spine')) < 1e-6);
+motion.sampleSpeech(windows, 2);
+assert.ok(snapshot.angleTo(pose('Spine')) < 1e-6);
+motion.sampleSpeech(windows, 1.75);
+assert.equal(motion.weights.Captured, 1, 'Keep movement flowing across short within-turn speech gaps');
+motion.setGestureStrength(.5);
+motion.sampleSpeech(windows, 2);
+assert.equal(motion.weights.Captured, .5);
+assert.ok(pose('Thigh_l').angleTo(rotation(.2)) < 1e-6);
+motion.sampleSpeech(windows, 4.1);
+assert.equal(motion.weights.Idle, 1, 'Recover to idle when the recording runs out, rather than loop or hold during speech');
+motion.sampleSpeech([], 2);
+assert.equal(motion.weights.Idle, 1);
+motion.sampleSpeech([{ start: .1, end: .5 }, { start: 3.5, end: 5 }], 2);
+assert.equal(motion.weights.Idle, 1, 'Long silence should settle back to idle instead of continuing unrelated gestures');
+motion.sampleSpeech(windows, 2);
+motion.select('Explain', true);
+assert.ok(pose('Thigh_l').angleTo(rotation(-.1)) < 1e-6, 'Captured support must not leak into manual motion');
+motion.setSpeechClip(null);
+motion.sampleSpeech(windows, 2);
+assert.equal(motion.weights.Captured, 0);
+assert.ok(motion.speechGestures.length > 0);
+console.log('Captured speech: audio-clock sampling, pause/seek, continuous turn motion, idle-track preservation, intensity, recovery and overlay isolation pass.');

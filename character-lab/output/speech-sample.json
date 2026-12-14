@@ -1,0 +1,514 @@
+﻿{
+    "duration_seconds":  14.61,
+    "text":  "Hi, I\u0027m Aster. This is a first look at how my face moves while I speak. Blue skies, warm smiles, and plenty of possibilities. We can build this one piece at a time.",
+    "audio_sha256":  "dc3770d3d7437d1a5caff8da4b7eb66d6b322f289007b7c83988df7885d48652",
+    "sample_rate":  16000,
+    "audio":  "speech-sample.wav",
+    "voice":  "Microsoft David Desktop",
+    "cues":  [
+                 {
+                     "time":  0,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  0.11,
+                     "viseme":  12
+                 },
+                 {
+                     "time":  0.215,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  0.215,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  0.435,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  0.88,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  0.88,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  1.01,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  1.085,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  1.26,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  1.38,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  1.43,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  1.4949999999999999,
+                     "viseme":  13
+                 },
+                 {
+                     "time":  1.625,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  2.46,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  2.57,
+                     "viseme":  17
+                 },
+                 {
+                     "time":  2.645,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  2.715,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  2.8249999999999997,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  2.895,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  2.9749999999999996,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  3.045,
+                     "viseme":  18
+                 },
+                 {
+                     "time":  3.1599999999999997,
+                     "viseme":  5
+                 },
+                 {
+                     "time":  3.23,
+                     "viseme":  13
+                 },
+                 {
+                     "time":  3.295,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  3.385,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  3.4499999999999997,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  3.52,
+                     "viseme":  4
+                 },
+                 {
+                     "time":  3.5949999999999998,
+                     "viseme":  20
+                 },
+                 {
+                     "time":  3.67,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  3.7199999999999998,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  3.76,
+                     "viseme":  12
+                 },
+                 {
+                     "time":  3.835,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  3.835,
+                     "viseme":  4
+                 },
+                 {
+                     "time":  3.9699999999999998,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  4.045,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  4.045,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  4.16,
+                     "viseme":  18
+                 },
+                 {
+                     "time":  4.28,
+                     "viseme":  4
+                 },
+                 {
+                     "time":  4.28,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  4.415,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  4.5249999999999995,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  4.6049999999999995,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  4.75,
+                     "viseme":  18
+                 },
+                 {
+                     "time":  4.8,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  4.88,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  4.9849999999999994,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  4.9849999999999994,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  5.075,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  5.16,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  5.16,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  5.2799999999999994,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  5.4049999999999994,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  5.475,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  5.6499999999999995,
+                     "viseme":  20
+                 },
+                 {
+                     "time":  5.81,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  6.645,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  6.755,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  6.83,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  6.9099999999999993,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  6.9899999999999993,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  7.1099999999999994,
+                     "viseme":  20
+                 },
+                 {
+                     "time":  7.185,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  7.185,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  7.4049999999999994,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  7.555,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  7.685,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  7.755,
+                     "viseme":  3
+                 },
+                 {
+                     "time":  7.845,
+                     "viseme":  13
+                 },
+                 {
+                     "time":  7.92,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  7.9849999999999994,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  8.11,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  8.185,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  8.185,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  8.405,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  8.535,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  8.69,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  8.82,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  8.94,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  9.0149999999999988,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  9.1,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  9.15,
+                     "viseme":  4
+                 },
+                 {
+                     "time":  9.2199999999999989,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  9.275,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  9.34,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  9.465,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  9.555,
+                     "viseme":  18
+                 },
+                 {
+                     "time":  9.605,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  9.6849999999999987,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  9.83,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  9.94,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  9.995,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  10.049999999999999,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  10.12,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  10.195,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  10.25,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  10.315,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  10.465,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  10.665,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  11.5,
+                     "viseme":  0
+                 },
+                 {
+                     "time":  11.61,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  11.684999999999999,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  11.764999999999999,
+                     "viseme":  20
+                 },
+                 {
+                     "time":  11.84,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  11.899999999999999,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  11.975,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  12.03,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  12.11,
+                     "viseme":  14
+                 },
+                 {
+                     "time":  12.195,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  12.245,
+                     "viseme":  17
+                 },
+                 {
+                     "time":  12.28,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  12.36,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  12.459999999999999,
+                     "viseme":  7
+                 },
+                 {
+                     "time":  12.545,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  12.635,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  12.715,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  12.799999999999999,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  12.934999999999999,
+                     "viseme":  15
+                 },
+                 {
+                     "time":  13.045,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  13.174999999999999,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  13.225,
+                     "viseme":  1
+                 },
+                 {
+                     "time":  13.295,
+                     "viseme":  19
+                 },
+                 {
+                     "time":  13.395,
+                     "viseme":  2
+                 },
+                 {
+                     "time":  13.395,
+                     "viseme":  6
+                 },
+                 {
+                     "time":  13.615,
+                     "viseme":  21
+                 },
+                 {
+                     "time":  13.774999999999999,
+                     "viseme":  0
+                 }
+             ]
+}

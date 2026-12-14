@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Local head workshop</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#202329;color:#eee;font:14px/1.5 system-ui}main{display:grid;grid-template-columns:1fr 330px;min-height:100svh}#stage{height:100svh;position:sticky;top:0}canvas{display:block;width:100%;height:100%}aside{padding:24px;background:#17191e}h1{font-size:22px}h2{font-size:16px;margin-top:26px}button,input,select{font:inherit;max-width:100%}button,select{padding:8px;margin:3px;border:1px solid #63717d;background:#303b45;color:white;border-radius:4px}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8ce0ff}p{color:#c0c7ce}a{color:#8ce0ff}label{display:block;margin:12px 0}pre{white-space:pre-wrap;font-size:12px}#status{color:#8ce0ff}@media(max-width:760px){main{display:block}#stage{height:65svh;position:relative}}
+    #stage{min-width:0;overflow:hidden}main{grid-template-columns:minmax(0,1fr) 330px}
+  </style>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body><main>
+  <section id="stage" aria-label="Unanimated source character inspection"></section>
+  <aside>
+    <h1>Local head workshop</h1>
+    <p>Source-asset inspection, not a new realistic head. No procedural facial patches, speech, or idle animation.</p>
+    <div id="status" role="status">Loading source asset...</div>
+    <h2>Inspect</h2>
+    <label>Revision <select id="revision"><option value="original">Original source</option><option value="head-v2">Eye fitting revision (neutral only)</option></select></label>
+    <p><a href="../output/head-v2/aster-head-v2.blend" download>Editable revision (.blend)</a> · <a href="../output/head-v2/aster-head-v2.glb" download>Static revision (.glb)</a></p>
+    <div id="views"><button data-view="front">Front</button><button data-view="quarter">Three-quarter</button><button data-view="side">Side</button></div>
+    <button id="head">Current Aster head</button><button id="fit">Fit whole asset</button>
+    <label>Surface <select id="surface"><option value="original">Exported materials</option><option value="clay">Neutral clay</option><option value="wire">Wireframe</option></select></label>
+    <h2>Local asset</h2>
+    <label>Inspect an embedded GLB <input id="asset" type="file" accept=".glb"></label>
+    <p>Files stay in this browser. Embedded geometry and textures only; external resource URLs are blocked. Fit and orbit imported characters before judging them.</p>
+    <h2>Structural inventory</h2><pre id="inventory"></pre>
+    <button id="report" disabled>Save inspection report</button>
+    <h2>Visual acceptance checklist</h2>
+    <p>These require human review; mesh counts cannot certify realism.</p>
+    <label><input type="checkbox" data-check="anatomy"> Head proportions convincing in all three views</label>
+    <label><input type="checkbox" data-check="eyes"> Eyelids fitted to eyes; no exposed gaps</label>
+    <label><input type="checkbox" data-check="mouth"> Resting lips and mouth interior anatomically fitted</label>
+    <label><input type="checkbox" data-check="skin"> Skin and eyes credible under neutral lighting</label>
+    <p><a href="./">Return to experimental speaking rig</a></p>
+  </aside>
+</main><script type="module" src="./review.js"></script></body>
+</html>

@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import { createFaceTiming } from './preview/face-timing.js';
+import { prepareCues, sampleArticulationSpeech } from './preview/articulation-speech.js';
+
+const neutral = { jaw: 0, seal: 1, smile: .2 };
+const rig = { weights: { ...neutral }, set(pose) { this.weights = { ...pose }; } };
+const cues = [{ time: 0, viseme: 0 }, { time: .2, viseme: 2 }, { time: .5, viseme: 0 }];
+const timing = createFaceTiming(rig, cues);
+timing.sample(.3, true);
+const speaking = { ...rig.weights };
+assert.deepEqual(speaking, { ...neutral, ...sampleArticulationSpeech(prepareCues(cues), .3) });
+assert.ok(speaking.jaw > 0);
+timing.sample(.3, true);
+assert.deepEqual(rig.weights, speaking);
+timing.sample(.6, true);
+timing.sample(.3, true);
+assert.deepEqual(rig.weights, speaking);
+timing.sample(.3, false);
+assert.deepEqual(rig.weights, neutral);
+timing.sample(NaN, true);
+assert.equal(rig.weights.jaw, 0);
+assert.throws(() => createFaceTiming(rig, []));
+console.log('Face timing: shared sampler, pause, seek, neutral restoration and cue validation pass.');

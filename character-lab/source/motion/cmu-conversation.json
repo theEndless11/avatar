@@ -1,0 +1,29 @@
+{
+  "referenceJoint": "Hips",
+  "sourceRestFrame": 0,
+  "firstMotionFrame": 1,
+  "sourceToTarget": [0, 0, 0, 1],
+  "fps": 30,
+  "smoothingSeconds": 0.06,
+  "maximumAngularSpeedDegrees": 240,
+  "directionPairs": {
+    "UpperArm_l": "Forearm_l",
+    "Forearm_l": "Hand_l",
+    "UpperArm_r": "Forearm_r",
+    "Forearm_r": "Hand_r"
+  },
+  "bones": {
+    "Spine": "Spine",
+    "Chest": "Spine1",
+    "Neck": "Neck1",
+    "Head": "Head",
+    "Clavicle_l": "LeftShoulder",
+    "UpperArm_l": "LeftArm",
+    "Forearm_l": "LeftForeArm",
+    "Hand_l": "LeftHand",
+    "Clavicle_r": "RightShoulder",
+    "UpperArm_r": "RightArm",
+    "Forearm_r": "RightForeArm",
+    "Hand_r": "RightHand"
+  }
+}

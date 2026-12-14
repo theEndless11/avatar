@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Performance library</title>
+<style>
+body{margin:0 auto;max-width:1150px;padding:clamp(12px,4vw,44px);font:16px system-ui;color:#eef3f5;background:#121b21}
+header,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1,h2{font:normal 2rem Georgia}h1{font-size:clamp(28px,5vw,44px);margin:12px 0}
+a{color:#a0e4d5;text-decoration:none}a:hover{text-decoration:underline}p{color:#b4c8d1;line-height:1.55}
+main{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(185px,42%),1fr))}
+main a{background:#20313b;overflow:hidden;border-radius:14px;color:white}
+main img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+span{display:block;padding:12px 14px}select{font:inherit;color:white;background:#263943;padding:9px;border-radius:8px;border:1px solid #617479}
+</style>
+<header><h1>Performance library</h1>
+<nav><a href="female-lab.html?chat">Live female rig</a><a href="body-lab.html?combined=1">Live male rig</a></nav></header>
+<label>Compare expressions on <select id="identity"><option value="aster">Aster</option><option value="variant">Second identity</option></select></label>
+<p>These are browser captures of the rig at rest between lines. Select a face to try it with speech.</p>
+<section><p><a href="auto-rig.html">Automatically rig a static GLB</a> · Preview the imported bust or choose a character</p>
+<details><summary>Try a local character</summary>
+<p>Choose a self-contained GLB with compatible joints, facial shapes and clips. If your family uses different names, select its mapping first. The same mapping stays active for subsequent characters until cleared.</p>
+<p><label>Optional rig mapping <input type="file" id="bindings" accept=".json"></label>
+<button id="clear-map">Clear mapping</button> <a href="./example-bindings.json" download>Example JSON</a></p>
+<label>Character <input type="file" id="file" accept=".glb"></label><p id="report" role="status"></p>
+<iframe id="player" title="Local character preview" hidden style="width:100%;height:82vh;border:0"></iframe>
+</details></section>
+<main id="faces"></main>
+<h2>Hair, clothing and gestures</h2>
+<p>The examples below use the second identity. Select a look to open the live controls with the gesture held at its peak.</p>
+<main id="looks"></main>
+<script type="module">
+import {expressions} from './acting-library.js';
+import {inspectRig,readManifest,remapRig} from './rig-profile.js';
+const bindings=document.querySelector('#bindings');
+document.querySelector('#clear-map').onclick=()=>{bindings.value='';};
+const file=document.querySelector('#file'),report=document.querySelector('#report'),player=document.querySelector('#player');
+file.onchange=async()=>{
+  const selected=file.files[0];
+  if(!selected)return;
+  player.hidden=true;
+  player.src='about:blank';
+  window.actingFile=null;
+  file.disabled=true;
+  try{
+    const mapping=bindings.files[0];
+    const bytes=remapRig(await selected.arrayBuffer(),mapping ? JSON.parse(await mapping.text()) : undefined);
+    const doc=readManifest(bytes);
+    if(!doc.skins?.length||doc.asset.extras?.autoRig?.version===1){
+      window.actingFile=new Blob([bytes],{type:'model/gltf-binary'});
+      report.textContent=doc.skins?.length?'Opening saved automatic rig.':'No skeleton found. Opening automatic binding.';
+      player.src='auto-rig.html?localRig';
+      player.hidden=false;
+      return;
+    }
+    const rig=inspectRig(doc);
+    report.textContent=rig.profile+' template · '+rig.bones+' joints · '+rig.morphs+' facial controls';
+    window.actingFile=new Blob([bytes],{type:'model/gltf-binary'});
+    player.src=rig.profile==='female'?'female-lab.html?chat&localRig':'body-lab.html?combined=1&localRig';
+    player.hidden=false;
+  }catch(e){report.textContent=e.message;}
+  finally{file.disabled=false;file.value='';}
+};
+const picker=document.querySelector('#identity');
+function card(container,identity,name,label,params){
+  const link=document.createElement('a'),img=document.createElement('img'),text=document.createElement('span');
+  link.href='female-lab.html?chat&identity='+(identity==='variant'?'variant':'default')+'&'+params;
+  img.src='../output/female-lab/'+identity+'-'+name+'.png?v=2';
+  img.alt=label;
+  text.textContent=label;
+  link.append(img,text);container.append(link);
+}
+picker.onchange=()=>{
+  const faces=document.querySelector('#faces');faces.replaceChildren();
+  for(const name of Object.keys(expressions)) card(faces,picker.value,name,name,'expression='+name);
+};
+picker.onchange();
+for(const [name,label,index] of [['Wave','Wave · Coiled bun · Alpine zip',1],['Welcome','Welcome · Short ponytail · Berry stripe',2]])
+  card(document.querySelector('#looks'),'variant',name,label,'look='+index+'&gesture='+name);
+</script></html>

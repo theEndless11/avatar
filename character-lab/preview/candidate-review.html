@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Face comparison · Aster</title>
+<style>
+*{box-sizing:border-box}
+body{margin:4vh auto;width:min(96%,1280px);background:#151819;color:#f6f0e6;font:16px/1.5 system-ui}
+h1,h2{font:normal clamp(26px,4vw,42px) Georgia;margin:.45em 0}
+h2{font-size:26px}
+a{color:#bce6d8;text-underline-offset:4px}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+section:last-of-type{grid-template-columns:repeat(4,1fr)}
+figure{margin:0}
+figure div{overflow:hidden;border-radius:10px;background:#333;aspect-ratio:1}
+img{width:100%;display:block}
+figcaption{padding:6px 0}
+input{accent-color:#bce6d8}
+#zoom:checked~section:first-of-type img{transform:scale(1.55) translate(2%,17%)}
+#zoom:checked~section:first-of-type figure:nth-child(3) img{transform:scale(1.78) translate(5%,10%)}
+@media(max-width:680px){section,section:last-of-type{grid-template-columns:repeat(2,1fr)}section:first-of-type figure:last-child{grid-column:span 2;width:65%;margin:auto}}
+</style>
+<a href="../../female-lab/portrait-player.html">← Portrait study</a>
+<h1>Face comparison</h1>
+<input type="checkbox" id="zoom" checked><label for="zoom"> Enlarge faces</label>
+<section>
+<figure><figcaption>Reference</figcaption><div><img src="../../../preview/fit-reference.png" alt="Original portrait"></div></figure>
+<figure><figcaption>Current avatar</figcaption><div><img src="../../female-lab/portrait-match.png" alt="Rigged avatar smiling"></div></figure>
+<figure><figcaption>Imported GLB</figcaption><div><img src="front.png" alt="Imported geometry from the front"></div></figure>
+</section>
+<p>The crops are approximate. Camera angle, lighting and expression differ.</p>
+<h2>Imported geometry</h2>
+<p><!-- stats --> · <a href="topology.json">Mesh report</a></p>
+<section>
+<a href="front.png"><img src="front.png" alt="Front"></a>
+<a href="quarter.png"><img src="quarter.png" alt="Three-quarter"></a>
+<a href="side.png"><img src="side.png" alt="Profile"></a>
+<a href="rear.png"><img src="rear.png" alt="Rear"></a>
+</section>
+</html>

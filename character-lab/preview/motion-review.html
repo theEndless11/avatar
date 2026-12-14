@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source motion review</title>
+<style>
+  body { margin: 24px; font: 16px system-ui; color: #e7edf5; background: #131b24; }
+  label { display: block; margin: 16px 0; }
+  main { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,360px),1fr)); gap: 16px; }
+  video, canvas { width: 100%; background: #0b1119; }
+  canvas { aspect-ratio: 1; }
+  a { color: #8ed5ff; }
+</style>
+<h1>Source motion review</h1>
+<p>Compare the normalized video with reconstructed body joints before avatar retargeting. Files stay local.</p>
+<label>Normalized video <input id="video-file" type="file" accept="video/*"></label>
+<label>Exported skeleton.json <input id="skeleton-file" type="file" accept="application/json,.json"></label>
+<label>Skeleton viewing angle <input id="angle" type="range" min="-180" max="180" value="0"></label>
+<p id="status" role="status">Load both files from the same extraction run.</p>
+<main><video id="video" controls playsinline></video><canvas id="skeleton" width="800" height="800"></canvas></main>
+<p>Drag the video timeline to seek both views. Skeleton framing is fixed across the clip; no smoothing is added.
+  Raw global axes may differ from the upstream rendered camera view. Fingers and face are not reconstructed here.</p>
+<p><a href="body-lab.html?combined=1" target="_blank" rel="noopener">Open separate avatar preview</a></p>
+<script type="module" src="./motion-review.js"></script>
+</html>
