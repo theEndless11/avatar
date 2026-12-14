@@ -1,0 +1,1748 @@
+{
+  "blend": "output/female-lab/female-lab.blend",
+  "units": "Blender world coordinates; build targets 1.67 m height",
+  "axes": "X lateral, Y depth (negative is forward), Z up",
+  "method": "Rest mesh and shape-key coordinates; analytic local-X jaw rotations. No scene mutation or save.",
+  "source_mapping": {
+    "topology_matches": true,
+    "source_scale": 0.10402262842543873,
+    "max_basis_error": 0.0
+  },
+  "landmarks": {
+    "oris01": {
+      "head": [
+        0.0,
+        -0.140035257,
+        1.482031107
+      ],
+      "tail": [
+        0.0,
+        -0.146318227,
+        1.494940281
+      ],
+      "parent": "oris02",
+      "local_x_world": [
+        1.0,
+        -9e-09,
+        -2e-09
+      ],
+      "head_source": {
+        "default_position": [
+          0.0,
+          -0.14275330305099487,
+          0.6530634164810181
+        ],
+        "strategy": "VERTEX",
+        "vertex_index": 491
+      },
+      "tail_source": {
+        "default_position": [
+          0.0,
+          -0.1484699249267578,
+          0.6669166088104248
+        ],
+        "strategy": "VERTEX",
+        "vertex_index": 493
+      }
+    },
+    "oris05": {
+      "head": [
+        0.0,
+        -0.151508957,
+        1.507818341
+      ],
+      "tail": [
+        0.0,
+        -0.153318942,
+        1.501930714
+      ],
+      "parent": "oris06",
+      "local_x_world": [
+        -1.0,
+        9.3e-08,
+        -2.3e-08
+      ],
+      "head_source": {
+        "default_position": [
+          0.0,
+          -0.15000000596046448,
+          0.6822199821472168
+        ],
+        "strategy": "VERTEX",
+        "vertex_index": 5342
+      },
+      "tail_source": {
+        "default_position": [
+          0.0,
+          -0.15332335233688354,
+          0.6757766604423523
+        ],
+        "strategy": "VERTEX",
+        "vertex_index": 466
+      }
+    },
+    "jaw": {
+      "head": [
+        0.0,
+        -0.058559541,
+        1.526599646
+      ],
+      "tail": [
+        0.0,
+        -0.103044815,
+        1.454902053
+      ],
+      "parent": "head",
+      "local_x_world": [
+        1.0,
+        -9e-09,
+        -2e-09
+      ],
+      "head_source": {
+        "cube_name": "joint-mouth",
+        "default_position": [
+          0.0,
+          -0.056428298354148865,
+          0.703254222869873
+        ],
+        "strategy": "CUBE"
+      },
+      "tail_source": {
+        "default_position": [
+          0.0,
+          -0.10692666471004486,
+          0.6255499720573425
+        ],
+        "strategy": "VERTEX",
+        "vertex_index": 991
+      }
+    }
+  },
+  "shapes": {
+    "Basis": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 0,
+      "max_displacement": 0,
+      "delta_bounds": null,
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Smile": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 1604,
+      "max_displacement": 0.005941584114775178,
+      "delta_bounds": {
+        "min": [
+          -0.003612362,
+          0.0,
+          0.0
+        ],
+        "max": [
+          0.003612362,
+          0.000825688,
+          0.004644513
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          4.9637e-05,
+          1.134e-05,
+          6.3777e-05
+        ],
+        "oris01.tail": [
+          0.000145113,
+          3.317e-05,
+          0.000186563
+        ],
+        "oris05.head": [
+          0.000127598,
+          2.9162e-05,
+          0.000164032
+        ],
+        "oris05.tail": [
+          0.000157003,
+          3.5882e-05,
+          0.000201821
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LipPucker": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 967,
+      "max_displacement": 0.006911493325566564,
+      "delta_bounds": {
+        "min": [
+          -0.004943414,
+          -0.005721241,
+          -0.000679016
+        ],
+        "max": [
+          0.004943414,
+          -1.5e-08,
+          0.000574827
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          -0.001472324,
+          7.9513e-05
+        ],
+        "oris01.tail": [
+          0.0,
+          -0.005672753,
+          0.000573516
+        ],
+        "oris05.head": [
+          0.0,
+          -0.005448774,
+          -0.000514269
+        ],
+        "oris05.tail": [
+          0.0,
+          -0.005720198,
+          -0.000663042
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LipStretch": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 955,
+      "max_displacement": 0.0035212306631781667,
+      "delta_bounds": {
+        "min": [
+          -0.003295608,
+          7e-09,
+          -0.000339508
+        ],
+        "max": [
+          0.003295608,
+          0.001560345,
+          0.000287414
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.000401542,
+          3.9697e-05
+        ],
+        "oris01.tail": [
+          0.0,
+          0.001547113,
+          0.000286698
+        ],
+        "oris05.head": [
+          0.0,
+          0.001486033,
+          -0.000257134
+        ],
+        "oris05.tail": [
+          0.0,
+          0.001560047,
+          -0.000331521
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LipSeal": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 669,
+      "max_displacement": 0.005432245602854412,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          -0.003254414,
+          -0.003838301
+        ],
+        "max": [
+          0.0,
+          0.003844053,
+          0.003249526
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          -0.000449896,
+          0.000449181
+        ],
+        "oris01.tail": [
+          0.0,
+          -0.003246784,
+          0.003242016
+        ],
+        "oris05.head": [
+          0.0,
+          0.002911553,
+          -0.002907276
+        ],
+        "oris05.tail": [
+          0.0,
+          0.00375393,
+          -0.003748417
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "BrowRaise": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 508,
+      "max_displacement": 0.006662607120473646,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          7.749e-06
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.006662607
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "BrowFrown": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 508,
+      "max_displacement": 0.00326393598005812,
+      "delta_bounds": {
+        "min": [
+          -0.001119699,
+          0.0,
+          -0.003109217
+        ],
+        "max": [
+          0.001119699,
+          0.0,
+          -3.695e-06
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "UpperLipRaise": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 474,
+      "max_displacement": 0.0022071599670593525,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          2.38e-07
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.00220716
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.001671791
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.002155423
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "UpperInnerLip": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 511,
+      "max_displacement": 0.0030218362220387333,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          1.19e-07
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.003021836
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.001761079
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.001434684
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LowerLipRoll": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 241,
+      "max_displacement": 0.0015477751200792663,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          1.5e-08,
+          0.0
+        ],
+        "max": [
+          0.0,
+          0.000574842,
+          0.001437068
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          7.9468e-05,
+          0.000198722
+        ],
+        "oris01.tail": [
+          0.0,
+          0.000573501,
+          0.00143373
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LipFunnel": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 690,
+      "max_displacement": 0.0019587734237827854,
+      "delta_bounds": {
+        "min": [
+          -0.001751978,
+          -0.000875995,
+          0.0
+        ],
+        "max": [
+          0.001751978,
+          0.0,
+          0.0
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "BlinkL": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 329,
+      "max_displacement": 0.01039814964069031,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -0.010398149
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.005612493
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "BlinkR": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 329,
+      "max_displacement": 0.01039814964069031,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -0.010398149
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.005612493
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "CheekRaiseL": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 648,
+      "max_displacement": 0.0024605641632417905,
+      "delta_bounds": {
+        "min": [
+          1.3e-08,
+          -0.001237839,
+          0.0
+        ],
+        "max": [
+          0.000515764,
+          -3e-08,
+          0.002063036
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LidTightenL": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 329,
+      "max_displacement": 0.001224517822265625,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -0.000594139
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.001224518
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "CheekRaiseR": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 648,
+      "max_displacement": 0.0024605641632417905,
+      "delta_bounds": {
+        "min": [
+          -0.000515764,
+          -0.001237839,
+          0.0
+        ],
+        "max": [
+          -1.3e-08,
+          -3e-08,
+          0.002063036
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "LidTightenR": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 329,
+      "max_displacement": 0.001224517822265625,
+      "delta_bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -0.000594139
+        ],
+        "max": [
+          0.0,
+          0.0,
+          0.001224518
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "JawCheekCorrective": {
+      "saved_value": 0.0,
+      "slider_range": [
+        0.0,
+        1.0
+      ],
+      "relative_key": "Basis",
+      "changed_vertices": 930,
+      "max_displacement": 0.0012356033891048018,
+      "delta_bounds": {
+        "min": [
+          -0.000738427,
+          8.9e-08,
+          -0.000886083
+        ],
+        "max": [
+          0.000738427,
+          0.000443056,
+          -2.38e-07
+        ]
+      },
+      "landmark_deltas": {
+        "oris01.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris01.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oris05.tail": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jaw.tail": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "teeth": {
+    "Female_UpperTeeth": {
+      "bounds": {
+        "min": [
+          -0.029800506,
+          -0.138154492,
+          1.495405793
+        ],
+        "max": [
+          0.029800193,
+          -0.072230972,
+          1.51524961
+        ]
+      },
+      "vertices": 2002,
+      "faces": 1836,
+      "weights": {
+        "weight_sum_range": [
+          1.0,
+          1.0
+        ],
+        "unweighted_vertices": 0,
+        "max_influences": 1,
+        "groups": {
+          "head": {
+            "vertices": 2002,
+            "mean_weight_all_vertices": 1.0
+          }
+        }
+      }
+    },
+    "Female_LowerTeeth": {
+      "bounds": {
+        "min": [
+          -0.029841181,
+          -0.133473516,
+          1.467540503
+        ],
+        "max": [
+          0.029841181,
+          -0.065599494,
+          1.504879594
+        ]
+      },
+      "vertices": 1886,
+      "faces": 1724,
+      "weights": {
+        "weight_sum_range": [
+          1.0,
+          1.0
+        ],
+        "unweighted_vertices": 0,
+        "max_influences": 1,
+        "groups": {
+          "jaw": {
+            "vertices": 1886,
+            "mean_weight_all_vertices": 1.0
+          }
+        }
+      }
+    }
+  },
+  "findings": [
+    {
+      "issue": "LipSeal only changes vertical coordinates",
+      "evidence": {
+        "remaining_tail_depth_separation": 0.007000714540481567,
+        "seal_1_signed_vertical_gap": 0.0
+      },
+      "recommendation": "The central tails cross vertically at full seal but remain separated in depth. This proves no coincident contact for this pair, not a whole-mouth opening; inspect opposing lip surfaces before increasing seal amplitude."
+    },
+    {
+      "issue": "Interior omission check",
+      "evidence": {
+        "source_body_faces": 13378,
+        "built_body_faces": 13378,
+        "mouth_boundary_edges": 0,
+        "retained_depth_candidates": 932
+      },
+      "recommendation": "All source body faces are retained. Do not add helper/joint groups as cavity lining based on their exclusion alone; inspect the reported boundary and depth region before claiming missing interior faces."
+    }
+  ],
+  "closure": {
+    "definition": "Signed Z separation of oris05.tail minus oris01.tail source vertices; not a whole-lip contact test",
+    "basis_gap": 0.0069904327392578125,
+    "seal_1_gap": 0.0,
+    "gap_reduction": 0.0069904327392578125,
+    "fraction_closed": 1.0,
+    "linear_value_for_zero_z_gap": 1.0,
+    "basis_pair_distance": 0.009893237726961027,
+    "seal_1_pair_distance": 0.0,
+    "seal_1_pair_delta": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "mouth_mask": {
+    "fitted_source_tail_midpoint": [
+      0.0,
+      6.215000153,
+      1.44024992
+    ],
+    "hardcoded_source_y": 6.23,
+    "source_y_half_width": 0.16,
+    "center_offset_source_y": -0.014999847412109801,
+    "center_offset_world_z": -0.0015603235537881765,
+    "hardcoded_center_world_z": 1.4999958418557438,
+    "vertical_mask_at_fitted_center": 0.9999227585068146,
+    "tail_vertical_masks": {
+      "oris01.head": 0.2573445170749714,
+      "oris01.tail": 0.9915233493514872,
+      "oris05.head": 0.9523755546950721,
+      "oris05.tail": 0.999817386550895
+    }
+  },
+  "jaw": {
+    "samples": [
+      {
+        "radians": -0.12,
+        "jaw_tail_delta": [
+          -0.0,
+          -0.008263282,
+          0.005841017
+        ],
+        "Female_UpperTeeth": {
+          "bounds": {
+            "min": [
+              -0.029800506,
+              -0.138154492,
+              1.495405793
+            ],
+            "max": [
+              0.029800193,
+              -0.072230972,
+              1.51524961
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Female_LowerTeeth": {
+          "bounds": {
+            "min": [
+              -0.029841181,
+              -0.136990696,
+              1.468832135
+            ],
+            "max": [
+              0.029841181,
+              -0.07235086,
+              1.509097576
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            -0.003433831,
+            0.006888151
+          ]
+        }
+      },
+      {
+        "radians": 0.0,
+        "jaw_tail_delta": [
+          -0.0,
+          -1.04e-07,
+          0.0
+        ],
+        "Female_UpperTeeth": {
+          "bounds": {
+            "min": [
+              -0.029800506,
+              -0.138154492,
+              1.495405793
+            ],
+            "max": [
+              0.029800193,
+              -0.072230972,
+              1.51524961
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Female_LowerTeeth": {
+          "bounds": {
+            "min": [
+              -0.029841181,
+              -0.13347362,
+              1.467540503
+            ],
+            "max": [
+              0.029841181,
+              -0.065599598,
+              1.504879594
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            -6.7e-08,
+            0.0
+          ]
+        }
+      },
+      {
+        "radians": 0.12,
+        "jaw_tail_delta": [
+          -0.0,
+          0.0089029,
+          -0.004809737
+        ],
+        "Female_UpperTeeth": {
+          "bounds": {
+            "min": [
+              -0.029800506,
+              -0.138154492,
+              1.495405793
+            ],
+            "max": [
+              0.029800193,
+              -0.072230972,
+              1.51524961
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Female_LowerTeeth": {
+          "bounds": {
+            "min": [
+              -0.029841181,
+              -0.129082531,
+              1.467098355
+            ],
+            "max": [
+              0.029841181,
+              -0.058679156,
+              1.500974059
+            ]
+          },
+          "centroid_delta": [
+            0.0,
+            0.004233263,
+            -0.006428361
+          ]
+        }
+      }
+    ],
+    "definition": "Rigid local-X rotation about rest jaw head; no pose/action evaluation",
+    "positive_x_moves_lower_teeth": "down"
+  },
+  "tongue": {
+    "weight_sum_range": [
+      0.999999969266355,
+      1.0000000484287739
+    ],
+    "unweighted_vertices": 0,
+    "max_influences": 4,
+    "groups": {
+      "head": {
+        "vertices": 4,
+        "mean_weight_all_vertices": 0.0015153582331485452
+      },
+      "tongue01": {
+        "vertices": 69,
+        "mean_weight_all_vertices": 0.19574100220889118
+      },
+      "tongue02": {
+        "vertices": 78,
+        "mean_weight_all_vertices": 0.05095603160428262
+      },
+      "tongue03": {
+        "vertices": 82,
+        "mean_weight_all_vertices": 0.06894786402055647
+      },
+      "tongue04": {
+        "vertices": 124,
+        "mean_weight_all_vertices": 0.29464524153587035
+      },
+      "tongue05.L": {
+        "vertices": 57,
+        "mean_weight_all_vertices": 0.05555922634161976
+      },
+      "tongue05.R": {
+        "vertices": 57,
+        "mean_weight_all_vertices": 0.05555922634161976
+      },
+      "tongue06.L": {
+        "vertices": 74,
+        "mean_weight_all_vertices": 0.04166529541866096
+      },
+      "tongue06.R": {
+        "vertices": 67,
+        "mean_weight_all_vertices": 0.03943162357313064
+      },
+      "tongue07.L": {
+        "vertices": 94,
+        "mean_weight_all_vertices": 0.09798956605548088
+      },
+      "tongue07.R": {
+        "vertices": 94,
+        "mean_weight_all_vertices": 0.09798956605548088
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.019567177,
+        -0.124665581,
+        1.480970144
+      ],
+      "max": [
+        0.019567177,
+        -0.055647995,
+        1.508365035
+      ]
+    },
+    "frontmost_vertex": [
+      -0.001733017,
+      -0.124665581,
+      1.492703915
+    ],
+    "frontmost_depth_behind_lower_tail": 0.021652646362781525,
+    "proposed_3mm_tip_cues": {
+      "world_lift_direction": [
+        0,
+        0,
+        1
+      ],
+      "world_retract_direction": [
+        0,
+        1,
+        0
+      ],
+      "local_lift_delta": [
+        0.0,
+        0.0,
+        0.003
+      ],
+      "local_retract_delta": [
+        0.0,
+        0.003,
+        0.0
+      ],
+      "tip_after_lift": [
+        -0.001733017,
+        -0.124665581,
+        1.495703936
+      ],
+      "tip_after_retract": [
+        -0.001733017,
+        -0.121665582,
+        1.492703915
+      ],
+      "recommendation": "Existing tongue weights support bone cues. A front-ramped local morph is also possible; 3 mm is a proposed control amplitude, not validated clearance. Test combined jaw/pucker/seal poses against dental and lip surfaces before choosing it."
+    },
+    "bone_ancestry": {
+      "head": [
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue01": [
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue02": [
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue03": [
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue04": [
+        "tongue03",
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue05.L": [
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue05.R": [
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue06.L": [
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue06.R": [
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue07.L": [
+        "tongue03",
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ],
+      "tongue07.R": [
+        "tongue03",
+        "tongue02",
+        "tongue01",
+        "tongue00",
+        "jaw",
+        "head",
+        "neck03",
+        "neck02",
+        "neck01",
+        "spine01",
+        "spine02",
+        "spine03",
+        "spine04",
+        "spine05",
+        "root"
+      ]
+    }
+  },
+  "source_topology": {
+    "roi_center": [
+      0.0,
+      -0.149818584,
+      1.498435497
+    ],
+    "roi_half_extents": [
+      0.05,
+      0.1,
+      0.04
+    ],
+    "groups": {
+      "body": {
+        "faces": 13378,
+        "near_mouth_faces": 1254,
+        "bounds": {
+          "min": [
+            -0.509783685,
+            -0.307147592,
+            0.0
+          ],
+          "max": [
+            0.509783685,
+            0.096033692,
+            1.669999957
+          ]
+        },
+        "included_in_body": true
+      },
+      "joint-jaw": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.004077687,
+            -0.133991554,
+            1.467384815
+          ],
+          "max": [
+            0.004077687,
+            -0.125409678,
+            1.475862622
+          ]
+        },
+        "included_in_body": false
+      },
+      "joint-tongue-4": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.003869642,
+            -0.136612922,
+            1.486493707
+          ],
+          "max": [
+            0.003869642,
+            -0.12803106,
+            1.494971514
+          ]
+        },
+        "included_in_body": false
+      },
+      "joint-tongue-3": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.003869642,
+            -0.11952199,
+            1.496469498
+          ],
+          "max": [
+            0.003869642,
+            -0.111054562,
+            1.505051255
+          ]
+        },
+        "included_in_body": false
+      },
+      "joint-tongue-2": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.003869642,
+            -0.09811414,
+            1.497239232
+          ],
+          "max": [
+            0.003869642,
+            -0.089532278,
+            1.505821109
+          ]
+        },
+        "included_in_body": false
+      },
+      "joint-tongue-1": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.003869642,
+            -0.067385852,
+            1.494222641
+          ],
+          "max": [
+            0.003869642,
+            -0.05880399,
+            1.502804399
+          ]
+        },
+        "included_in_body": false
+      },
+      "joint-mouth": {
+        "faces": 6,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.004077687,
+            -0.063006498,
+            1.522412658
+          ],
+          "max": [
+            0.004077687,
+            -0.054112572,
+            1.530786514
+          ]
+        },
+        "included_in_body": false
+      },
+      "helper-hair": {
+        "faces": 198,
+        "near_mouth_faces": 6,
+        "bounds": {
+          "min": [
+            -0.132358402,
+            -0.174705997,
+            1.043502927
+          ],
+          "max": [
+            0.132358402,
+            0.080357485,
+            1.675523639
+          ]
+        },
+        "included_in_body": false
+      },
+      "helper-upper-teeth": {
+        "faces": 48,
+        "near_mouth_faces": 48,
+        "bounds": {
+          "min": [
+            -0.033204019,
+            -0.137393087,
+            1.496667147
+          ],
+          "max": [
+            0.033204019,
+            -0.089781933,
+            1.514257312
+          ]
+        },
+        "included_in_body": false
+      },
+      "helper-lower-teeth": {
+        "faces": 48,
+        "near_mouth_faces": 48,
+        "bounds": {
+          "min": [
+            -0.03323523,
+            -0.134594887,
+            1.481084585
+          ],
+          "max": [
+            0.03323523,
+            -0.088159181,
+            1.502325892
+          ]
+        },
+        "included_in_body": false
+      },
+      "helper-tongue": {
+        "faces": 224,
+        "near_mouth_faces": 224,
+        "bounds": {
+          "min": [
+            -0.023020208,
+            -0.128665581,
+            1.480970144
+          ],
+          "max": [
+            0.023020208,
+            -0.055652108,
+            1.508432031
+          ]
+        },
+        "included_in_body": false
+      }
+    },
+    "body_faces": 13378,
+    "body_boundary_edges_total": 0,
+    "mouth_boundary_edges": 0,
+    "mouth_boundary_source_vertex_ids": [],
+    "mouth_boundary_bounds": null,
+    "retained_faces_at_least_5mm_behind_lip_midpoint_in_roi": 932,
+    "interpretation": "Depth-selected faces are geometric candidates, not a semantic cavity classification. Helper groups and joint cubes are not automatically missing render surfaces."
+  },
+  "limitations": [
+    "Rest geometry audit; no anatomical-realism claims, collision solver or render visibility test.",
+    "Jaw samples assume rigid head/ jaw dental binding, recorded separately for verification.",
+    "Central landmark closure does not establish closure along the entire lip seam."
+  ],
+  "read_only_verification": {
+    "sha256_before": "cf16b206a5da0409018db02b37b3e596b73856fc33486bcfafb3a18e67bfed1f",
+    "sha256_after": "cf16b206a5da0409018db02b37b3e596b73856fc33486bcfafb3a18e67bfed1f",
+    "unchanged": true
+  }
+}
