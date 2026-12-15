@@ -1,0 +1,135 @@
+{
+  "sha256": "9d8f226f2ca1d58e7090a3de92973d8e765596da39883c0b2d6a72ddbeeb6804",
+  "weldedSeamEdges": 156,
+  "nonManifoldSeamEdges": 0,
+  "samples": [
+    {
+      "clip": "Explain",
+      "frame": 1,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Explain",
+      "frame": 31,
+      "minimumNeckPolygonArea": 3.132226211732814e-08
+    },
+    {
+      "clip": "Explain",
+      "frame": 61,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Explain",
+      "frame": 91,
+      "minimumNeckPolygonArea": 3.1307074266351265e-08
+    },
+    {
+      "clip": "Explain",
+      "frame": 121,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 1,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 31,
+      "minimumNeckPolygonArea": 3.132226211732814e-08
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 61,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 91,
+      "minimumNeckPolygonArea": 3.1307074266351265e-08
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 121,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Idle",
+      "frame": 1,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Idle",
+      "frame": 31,
+      "minimumNeckPolygonArea": 3.132226211732814e-08
+    },
+    {
+      "clip": "Idle",
+      "frame": 61,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Idle",
+      "frame": 91,
+      "minimumNeckPolygonArea": 3.1307074266351265e-08
+    },
+    {
+      "clip": "Idle",
+      "frame": 121,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Listening",
+      "frame": 1,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Listening",
+      "frame": 31,
+      "minimumNeckPolygonArea": 3.1305727787867e-08
+    },
+    {
+      "clip": "Listening",
+      "frame": 61,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Listening",
+      "frame": 91,
+      "minimumNeckPolygonArea": 3.132314674303416e-08
+    },
+    {
+      "clip": "Listening",
+      "frame": 121,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Wave",
+      "frame": 1,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Wave",
+      "frame": 31,
+      "minimumNeckPolygonArea": 3.132226211732814e-08
+    },
+    {
+      "clip": "Wave",
+      "frame": 61,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    },
+    {
+      "clip": "Wave",
+      "frame": 91,
+      "minimumNeckPolygonArea": 3.1307074266351265e-08
+    },
+    {
+      "clip": "Wave",
+      "frame": 121,
+      "minimumNeckPolygonArea": 3.134209691779688e-08
+    }
+  ],
+  "preservedFaceVertices": 16714,
+  "maximumFaceShapeErrorMeters": 1.5914447715204005e-07,
+  "scope": "Shared manifold neck vertices and skinning; sampled finite poses, not collision approval"
+}

@@ -1,0 +1,3230 @@
+{
+  "method": "Gum-only Z offset, upper positive/lower negative; crown vertices fixed; zero within 1mm of crown surface, smoothstep to full displacement at 4mm.",
+  "trials": [
+    {
+      "mode": "vertical",
+      "cap_mm": 0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 126,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 126,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 206,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 10,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 232,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 168,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 74,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 118,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 118,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 94,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 72,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 152,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 102,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 72,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 180,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 114,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 72,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 200,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 114,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 72,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 10,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 216,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 122,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 36,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 72,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "vertical",
+      "cap_mm": 2.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 74,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 74,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 19,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 130,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 194,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 122,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 54,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 98,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 56,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 114,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 10,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 122,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 74,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 166,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 10,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "vertical",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 4,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 102,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 122,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 17,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 58,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 18,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 19,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 68,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 17,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 4,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 17,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 102,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 42,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "vertical",
+      "cap_mm": 8.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 2,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 16,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "lateral",
+      "cap_mm": 2.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 146,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 43,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 41,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 45,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 90,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 41,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 120,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "lateral",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 78,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 37,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 18,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 39,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 68,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "posterior",
+      "cap_mm": 2.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 150,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 150,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 210,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 244,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 186,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 96,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 37,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 128,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 138,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 124,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 192,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 124,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 180,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 128,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 204,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 132,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 232,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 130,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 80,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "posterior",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 170,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 170,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 221,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 227,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 186,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 112,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 158,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 166,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 39,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 124,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 37,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 186,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 128,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 182,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 37,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 132,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 216,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 150,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 226,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 37,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 162,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "diagonal",
+      "cap_mm": 2.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 39,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 39,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 48,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 98,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 16,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 39,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 40,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 47,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 47,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 40,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 47,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 44,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 36,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 40,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 86,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 32,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "diagonal",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 18,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 18,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 30,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 18,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 19,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 15,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "diagonal_half",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 40,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 40,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 19,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 38,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 48,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 19,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 33,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 4,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 4,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 10,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "diagonal_double",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 26,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 34,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 14,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 21,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 22,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 20,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 11,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 8,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 0,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    },
+    {
+      "mode": "anterior",
+      "cap_mm": 4.0,
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 70,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 70,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 180,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "all_pairs": 6,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 196,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 92,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 56,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 62,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 62,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 60,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 31,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 76,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 62,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 23,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 35,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 116,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 62,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 25,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 24,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 122,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 29,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 62,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 28,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "all_pairs": 6,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 180,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "all_pairs": 12,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 66,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "all_pairs": 27,
+            "crown_pairs": 0
+          },
+          "Female_LowerTeeth": {
+            "all_pairs": 52,
+            "crown_pairs": 0
+          },
+          "nonadjacent_self_pairs": 0
+        }
+      }
+    }
+  ],
+  "blend_sha256": "cae66d41db594136f64369456478d87bbc99660c451574214a3e2315791ee3d4"
+}

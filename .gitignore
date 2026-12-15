@@ -23,6 +23,7 @@
 !/character-lab/tools/
 /character-lab/tools/*
 !/character-lab/tools/*.mjs
+!/character-lab/tools/*.cjs
 !/character-lab/tools/*.py
 !/character-lab/tools/blender.sha256
 !/character-lab/output/

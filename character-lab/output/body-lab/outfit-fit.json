@@ -1,0 +1,2178 @@
+{
+  "sha256": "7f4fe917d4e3a3d72125ee76457493c71d7dba6c150a88b6aaeceb7a516ac82c",
+  "samples": [
+    {
+      "clip": "Explain",
+      "frame": 1,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 16,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 31,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 46,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 61,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 76,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 91,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 106,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Explain",
+      "frame": 121,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 1,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 16,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 31,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 46,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 61,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 76,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 91,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 106,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "HandOpenClose",
+      "frame": 121,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 1,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 16,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 31,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 46,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 61,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 76,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 91,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 106,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Idle",
+      "frame": 121,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 1,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 16,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 31,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 46,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 61,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 76,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 91,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 106,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Listening",
+      "frame": 121,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 1,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 16,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 31,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 46,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 61,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 76,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 91,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 106,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "clip": "Wave",
+      "frame": 121,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Explain",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "HandOpenClose",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Idle",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Listening",
+      "to": "Wave",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Explain",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "HandOpenClose",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Idle",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 31,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 61,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.25,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.5,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    },
+    {
+      "from": "Wave",
+      "to": "Listening",
+      "frame": 91,
+      "blend": 0.75,
+      "exposedSkinTriangleIntersections": {
+        "TrainingTop": 0,
+        "TrainingShorts": 0
+      }
+    }
+  ],
+  "garments": [
+    {
+      "name": "TrainingTop",
+      "boundaryEdges": 0
+    },
+    {
+      "name": "TrainingShorts",
+      "boundaryEdges": 0
+    }
+  ],
+  "scope": "45 clip poses and 180 quaternion-blend poses in Blender, each garment checked independently against skin not covered by that garment; excludes self-collision, continuous motion and exact browser blending"
+}

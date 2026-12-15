@@ -1,0 +1,9 @@
+{
+  "changedVertices": 9080,
+  "maxDisplacementMm": 6.653997092069712,
+  "before": 0.05263002325819425,
+  "after": 0.03209213547868251,
+  "templateSha256": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d",
+  "outputSha256": "4ed65b47c4901c59173b4da1ca557138fcaa50716e44d47b863ed4534f6b8c9a",
+  "method": "Mean projected error over 20 symmetric landmark pairs divided by iris spacing, evaluated with the fitting detector"
+}

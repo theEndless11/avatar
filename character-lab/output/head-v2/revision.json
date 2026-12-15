@@ -1,0 +1,15 @@
+{
+  "revision": "head-v2",
+  "fitted_lid_vertices": 860,
+  "maximum_lid_offset_metres": 0.002,
+  "eye_vertices": {
+    "Eye_L": 532,
+    "Eye_R": 532
+  },
+  "limitations": [
+    "Neutral-only fitting study, not final anatomy approval.",
+    "Original base head proportions retained.",
+    "No validated blink or speech shapes.",
+    "Skin detail remains procedural in Blender and is not baked into GLB."
+  ]
+}

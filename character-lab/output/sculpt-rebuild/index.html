@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recorded sculpt · 360° inspection</title>
+<style>
+body{margin:0;background:#121618;color:#edefed;font:16px system-ui}main{max-width:950px;margin:auto;padding:14px}h1{font:30px Georgia;margin:10px 0}canvas{width:100%;height:65vh;display:block;background:radial-gradient(#484c4f,#191d21);border-radius:14px;touch-action:none}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}button,a{font:inherit;background:#252e31;color:#e7f1ef;border:1px solid #465154;border-radius:8px;padding:9px 13px;cursor:pointer}button[aria-pressed=true],button:hover{background:#bce3da;color:#122122}p{color:#bbcac8;font-size:14px}
+</style>
+<main><h1>Recorded sculpt · 360°</h1>
+<nav><button data-mode="clay">Recorded shading</button><button data-mode="plain">Geometry only</button><button data-mode="color">Color study</button><a href="audit.jpg">Silhouette checks</a><a id="download" download>Save GLB</a></nav>
+<canvas></canvas><nav><button data-angle="0">Front</button><button data-angle="-90">Left</button><button data-angle="180">Back</button><button data-angle="90">Right</button><button id="crop">Face / bust</button><button id="spin">Auto rotate</button></nav>
+<p id="status">Loading mesh…</p>
+<p>Estimated from 22 turntable silhouettes. Surface shading adds detail to the solid mesh. Color is illustrative. Teeth and hair strands are surface details. This static study has no speech rig.</p></main>
+<script type="importmap">{"imports":{"three":"/preview/vendor/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three'
+import {GLTFLoader} from '/preview/vendor/GLTFLoader.js'
+import {OrbitControls} from '/preview/vendor/OrbitControls.js'
+const canvas=document.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true})
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(19,1,.01,30),controls=new OrbitControls(cam,canvas)
+const status=document.querySelector('#status'),cache={}
+let model,mode,close=false
+const key=new T.DirectionalLight(0xfff6ee,2.3)
+key.position.set(-3,5,4)
+scene.add(key,new T.HemisphereLight(0xffffff,0xc5d1dd,1.32))
+function reset(angle=0){
+ const a=angle*Math.PI/180,r=(close?1.75:3.2)/Math.min(1,cam.aspect*1.1)
+ controls.target.set(close?-.05:0,close?.22:0,0)
+ cam.position.copy(controls.target).add(new T.Vector3(Math.sin(a)*r,.24*r,Math.cos(a)*r))
+ controls.update()
+}
+function size(){renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);cam.aspect=canvas.clientWidth/canvas.clientHeight;cam.updateProjectionMatrix()}
+size();reset();window.addEventListener('resize',size)
+async function show(name){
+ mode=name
+ const file=(name==='plain'?'clay':name)+'.glb'
+ document.querySelector('#download').href=name+'.glb'
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===name))
+ try{
+ const gltf=await(cache[file]??=new GLTFLoader().loadAsync(file))
+ if(name!==mode)return
+ if(model)scene.remove(model)
+ model=gltf.scene
+ model.traverse(m=>{if(m.isMesh){m.material.dispose();m.material=name==='plain'?new T.MeshStandardMaterial({color:0xbababa,roughness:.78,side:T.DoubleSide}):new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide})}})
+ scene.add(model)
+ status.textContent='Drag to orbit · Scroll or pinch to zoom · Right-drag to pan'
+ }catch(e){status.textContent=e.message;console.error(e)}
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>show(b.dataset.mode))
+document.querySelectorAll('[data-angle]').forEach(b=>b.onclick=()=>reset(+b.dataset.angle))
+document.querySelector('#crop').onclick=()=>{close=!close;reset()}
+document.querySelector('#spin').onclick=e=>e.target.setAttribute('aria-pressed',controls.autoRotate=!controls.autoRotate)
+controls.autoRotateSpeed=1.3
+const args=new URLSearchParams(location.search)
+reset(Number(args.get('angle')))
+show(['color','plain'].includes(args.get('mode'))?args.get('mode'):'clay')
+renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,cam)})
+</script></html>

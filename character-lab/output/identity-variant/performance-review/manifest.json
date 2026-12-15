@@ -1,0 +1,692 @@
+{
+  "identity": "variant",
+  "method": "Fixed-time pose comparisons, not real-time benchmark or visual approval",
+  "frames": [
+    {
+      "name": "0-mouth-only.png",
+      "time": 0,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0,
+        "speech": 0,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0,
+          "LipSeal": 1,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0,
+          "UpperInnerLip": 0,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "0-coordinated.png",
+      "time": 0,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0,
+        "speech": 0,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0,
+          "LipSeal": 1,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0,
+          "UpperInnerLip": 0,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "4.051-mouth-only.png",
+      "time": 4.051,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0.18,
+        "speech": 0.18,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0.6,
+          "LipSeal": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.18,
+          "UpperInnerLip": 0.18,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.021599999999999998,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0.021599999999999998,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0.0324,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0.18
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0.06499988219897959,
+          0.024999961752915453,
+          0.01499997705174927
+        ]
+      }
+    },
+    {
+      "name": "4.051-coordinated.png",
+      "time": 4.051,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0.18,
+        "speech": 0.18,
+        "shapes": {
+          "Smile": 0.49999989588424887,
+          "LipPucker": 0,
+          "LipStretch": 0.6,
+          "LipSeal": 0,
+          "BrowRaise": 0.15999996668295963,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.18,
+          "UpperInnerLip": 0.18,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.39659992191318666,
+          "LidTightenL": 0.1399999708475897,
+          "CheekRaiseR": 0.39659992191318666,
+          "LidTightenR": 0.1399999708475897,
+          "JawCheekCorrective": 0.0324,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0.18
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0.06499988219897959,
+          0.024999961752915453,
+          0.01499997705174927
+        ]
+      }
+    },
+    {
+      "name": "8.517-mouth-only.png",
+      "time": 8.517,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0.14512156273478774,
+        "speech": 0.14512156273478774,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0.24975687453042453,
+          "LipSeal": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.14512156273478774,
+          "UpperInnerLip": 0.14512156273478774,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.017414587528174527,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0.017414587528174527,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0.021060267970586934,
+          "TongueLift": 0.4756078136739387,
+          "TongueRetract": 0.07487843726521226,
+          "TongueLower": 0.07610061356555001
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          -5.410648148118646e-7,
+          1.248611111104303e-7
+        ],
+        "head": [
+          0.06499986338370504,
+          -0.025,
+          -0.015
+        ]
+      }
+    },
+    {
+      "name": "8.517-coordinated.png",
+      "time": 8.517,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0.14512156273478774,
+        "speech": 0.14512156273478774,
+        "shapes": {
+          "Smile": 0.49999989588424887,
+          "LipPucker": 0,
+          "LipStretch": 0.24975687453042453,
+          "LipSeal": 0,
+          "BrowRaise": 0.15999996668295963,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.14512156273478774,
+          "UpperInnerLip": 0.14512156273478774,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.3924145094413612,
+          "LidTightenL": 0.1399999708475897,
+          "CheekRaiseR": 0.3924145094413612,
+          "LidTightenR": 0.1399999708475897,
+          "JawCheekCorrective": 0.021060267970586934,
+          "TongueLift": 0.4756078136739387,
+          "TongueRetract": 0.07487843726521226,
+          "TongueLower": 0.07610061356555001
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          -5.410648148118646e-7,
+          1.248611111104303e-7
+        ],
+        "head": [
+          0.06499986338370504,
+          -0.025,
+          -0.015
+        ]
+      }
+    },
+    {
+      "name": "12.639-mouth-only.png",
+      "time": 12.639,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0.16,
+        "speech": 0.16,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0.15,
+          "LipSeal": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.16,
+          "UpperInnerLip": 0.16,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.0192,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0.0192,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0.0256,
+          "TongueLift": 0.75,
+          "TongueRetract": 0,
+          "TongueLower": 0.04
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.18,
+          "BrowRaise": 0.42000000000000004,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0.0000012167187499950715,
+          2.807812499988627e-7
+        ],
+        "head": [
+          0.0649996926921939,
+          0.025,
+          0.015
+        ]
+      }
+    },
+    {
+      "name": "12.639-coordinated.png",
+      "time": 12.639,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0.16,
+        "speech": 0.16,
+        "shapes": {
+          "Smile": 0.1799999625183296,
+          "LipPucker": 0,
+          "LipStretch": 0.15,
+          "LipSeal": 0,
+          "BrowRaise": 0.4199999125427691,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.16,
+          "UpperInnerLip": 0.16,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.15419997188874718,
+          "LidTightenL": 0.05039998950513229,
+          "CheekRaiseR": 0.15419997188874718,
+          "LidTightenR": 0.05039998950513229,
+          "JawCheekCorrective": 0.0256,
+          "TongueLift": 0.75,
+          "TongueRetract": 0,
+          "TongueLower": 0.04
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.18,
+          "BrowRaise": 0.42000000000000004,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0.0000012167187499950715,
+          2.807812499988627e-7
+        ],
+        "head": [
+          0.0649996926921939,
+          0.025,
+          0.015
+        ]
+      }
+    },
+    {
+      "name": "1.725-mouth-only.png",
+      "time": 1.725,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0,
+        "speech": 0,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0,
+          "LipSeal": 1,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0,
+          "UpperInnerLip": 0,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0
+        },
+        "blink": 1,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "1.725-coordinated.png",
+      "time": 1.725,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0,
+        "speech": 0,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0,
+          "LipSeal": 1,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0,
+          "UpperInnerLip": 0,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 1,
+          "BlinkR": 1,
+          "CheekRaiseL": 0,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0
+        },
+        "blink": 1,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "5-mouth-only.png",
+      "time": 5,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0.18,
+        "speech": 0.18,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0.6,
+          "LipSeal": 0,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.18,
+          "UpperInnerLip": 0.18,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.021599999999999998,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0.021599999999999998,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0.0324,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0.18
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          -0.00685409197575736,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "5-coordinated.png",
+      "time": 5,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0.18,
+        "speech": 0.18,
+        "shapes": {
+          "Smile": 0.49999989588424887,
+          "LipPucker": 0,
+          "LipStretch": 0.6,
+          "LipSeal": 0,
+          "BrowRaise": 0.15999996668295963,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.18,
+          "UpperInnerLip": 0.18,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.39659992191318666,
+          "LidTightenL": 0.1399999708475897,
+          "CheekRaiseR": 0.39659992191318666,
+          "LidTightenR": 0.1399999708475897,
+          "JawCheekCorrective": 0.0324,
+          "TongueLift": 0,
+          "TongueRetract": 0,
+          "TongueLower": 0.18
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          -0.00685409197575736,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "9-mouth-only.png",
+      "time": 9,
+      "layered": false,
+      "state": {
+        "enabled": true,
+        "jaw": 0.04263423999999419,
+        "speech": 0.04263423999999419,
+        "shapes": {
+          "Smile": 0,
+          "LipPucker": 0,
+          "LipStretch": 0.052799999999993866,
+          "LipSeal": 0.6480000000000409,
+          "BrowRaise": 0,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.04263423999999419,
+          "UpperInnerLip": 0.015007252479996212,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.0018008702975995453,
+          "LidTightenL": 0,
+          "CheekRaiseR": 0.0018008702975995453,
+          "LidTightenR": 0,
+          "JawCheekCorrective": 0.0018176784203771045,
+          "TongueLift": 0.26399999999996937,
+          "TongueRetract": 0,
+          "TongueLower": 0.011045337825277671
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          -0.011606317963195285,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "9-coordinated.png",
+      "time": 9,
+      "layered": true,
+      "state": {
+        "enabled": true,
+        "jaw": 0.04263423999999419,
+        "speech": 0.04263423999999419,
+        "shapes": {
+          "Smile": 0.32179993299109133,
+          "LipPucker": 0,
+          "LipStretch": 0.052799999999993866,
+          "LipSeal": 0.6480000000000409,
+          "BrowRaise": 0.15999996668295963,
+          "BrowFrown": 0,
+          "UpperLipRaise": 0.04263423999999419,
+          "UpperInnerLip": 0.015007252479996212,
+          "LowerLipRoll": 0,
+          "LipFunnel": 0,
+          "BlinkL": 0,
+          "BlinkR": 0,
+          "CheekRaiseL": 0.24315082004091804,
+          "LidTightenL": 0.09010398123750558,
+          "CheekRaiseR": 0.24315082004091804,
+          "LidTightenR": 0.09010398123750558,
+          "JawCheekCorrective": 0.0018176784203771045,
+          "TongueLift": 0.26399999999996937,
+          "TongueRetract": 0,
+          "TongueLower": 0.011045337825277671
+        }
+      },
+      "sample": {
+        "expression": {
+          "Smile": 0.5,
+          "BrowRaise": 0.16,
+          "BrowFrown": 0
+        },
+        "blink": 0,
+        "gaze": [
+          0,
+          0
+        ],
+        "head": [
+          -0.011606317963195285,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

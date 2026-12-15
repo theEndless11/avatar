@@ -1,0 +1,1087 @@
+{
+  "neutral": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.385,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.386,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.387,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.388,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.389,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.39,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0,
+    "fit_trials": [
+      {
+        "lower_vertical_offset_mm": 0,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -0.5,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -1.0,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -1.5,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -2.0,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -2.5,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -3.0,
+        "intersection_pairs": 0
+      },
+      {
+        "lower_vertical_offset_mm": -4.0,
+        "intersection_pairs": 0
+      }
+    ]
+  },
+  "rounded": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.385,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.386,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.387,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.393,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.394,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_1": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.385,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.386,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.387,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.388,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_2": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.385,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.386,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_3": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.385,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_4": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.383,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.384,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.385,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_5": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.381,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.382,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.383,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.384,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.385,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_6": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.38,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.381,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.382,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.383,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.384,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.385,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_7": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.379,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.38,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.381,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.382,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.383,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.384,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.385,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "jaw_8": {
+    "central_rays": [
+      {
+        "height": 0.378,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.379,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.38,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.381,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.382,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.383,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.384,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.385,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.386,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.387,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.388,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.389,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.39,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.391,
+        "surface": "Tongue"
+      },
+      {
+        "height": 0.392,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.393,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.394,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.395,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.396,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.397,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.398,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.399,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.4,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.401,
+        "surface": "Aster_Bust"
+      },
+      {
+        "height": 0.402,
+        "surface": "Aster_Bust"
+      }
+    ],
+    "dental_triangle_intersection_pairs": 0
+  },
+  "asset_sha256": "d8e4731961d3e4590ee01ad6345267f3d155fc7e546ffafcb5f1d03a2b68e0ec"
+}

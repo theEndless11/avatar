@@ -1,0 +1,169 @@
+{
+  "source": "motion1.bvh",
+  "sourceSha256": "04961909b1fcbda7f21f5b95925e36108e0b2e754f6765f7563b57571563d683",
+  "targetSha256": "9d8f226f2ca1d58e7090a3de92973d8e765596da39883c0b2d6a72ddbeeb6804",
+  "mappingSha256": "1266d634ad1d14f85f22e2c5f6614594cbcb40038c40715de6fd1916a6265cac",
+  "outputSha256": "74222f9a702ae11754a21ccda1067f1e0d1fba9341c1cce434449eedafa4835d",
+  "sourceFrames": 260,
+  "outputFrames": 260,
+  "durationSeconds": 8.633333333247,
+  "bytes": 66936,
+  "processingMilliseconds": 77.80439999999999,
+  "translationPolicy": "Discarded; pelvis/legs stay at target rest. Upper-body rotations are relative to the source reference joint.",
+  "directionAlignment": [
+    {
+      "target": "UpperArm_l",
+      "correctionDegrees": 33.81781886478424
+    },
+    {
+      "target": "Forearm_l",
+      "correctionDegrees": 63.30425350984628
+    },
+    {
+      "target": "UpperArm_r",
+      "correctionDegrees": 40.846572390736526
+    },
+    {
+      "target": "Forearm_r",
+      "correctionDegrees": 62.46248256318855
+    },
+    {
+      "target": "Hand_l",
+      "correctionDegrees": 63.30425350984628
+    },
+    {
+      "target": "Hand_r",
+      "correctionDegrees": 62.46248256318855
+    }
+  ],
+  "fullBody": false,
+  "inheritedRestAlignment": {
+    "Hand_l": "Forearm_l",
+    "Hand_r": "Forearm_r"
+  },
+  "sourceRestFrame": null,
+  "firstMotionFrame": 0,
+  "lastMotionFrame": 259,
+  "filter": {
+    "smoothingSeconds": 0,
+    "maximumAngularSpeedDegrees": 1440
+  },
+  "reviewStatus": "Experimental; visual review required before use in conversation",
+  "severeCorrections": [],
+  "tracks": [
+    {
+      "target": "Spine",
+      "maximumStepDegrees": 1.0724478182912902,
+      "maximumRawStepDegrees": 1.0724478182912902,
+      "maximumRawSpeedDegreesPerSecond": 32.17343454906044,
+      "maximumRawSpeedFrame": 42,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Chest",
+      "maximumStepDegrees": 0.48029149631072177,
+      "maximumRawStepDegrees": 0.48029149631072177,
+      "maximumRawSpeedDegreesPerSecond": 14.408744889465739,
+      "maximumRawSpeedFrame": 31,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Neck",
+      "maximumStepDegrees": 1.0130298712741255,
+      "maximumRawStepDegrees": 1.0130298712741255,
+      "maximumRawSpeedDegreesPerSecond": 30.39089613852767,
+      "maximumRawSpeedFrame": 147,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Head",
+      "maximumStepDegrees": 0.5863174868738338,
+      "maximumRawStepDegrees": 0.5863174868738338,
+      "maximumRawSpeedDegreesPerSecond": 17.58952460639091,
+      "maximumRawSpeedFrame": 36,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Clavicle_l",
+      "maximumStepDegrees": 0.6429386549110035,
+      "maximumRawStepDegrees": 0.6429386549110035,
+      "maximumRawSpeedDegreesPerSecond": 19.28815964752299,
+      "maximumRawSpeedFrame": 3,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "UpperArm_l",
+      "maximumStepDegrees": 1.3485715371221823,
+      "maximumRawStepDegrees": 1.3485715371221823,
+      "maximumRawSpeedDegreesPerSecond": 40.457146114070035,
+      "maximumRawSpeedFrame": 2,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Forearm_l",
+      "maximumStepDegrees": 0.9751640470868108,
+      "maximumRawStepDegrees": 0.9751640470898008,
+      "maximumRawSpeedDegreesPerSecond": 29.25492141298657,
+      "maximumRawSpeedFrame": 2,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0.0000017075472925031877
+    },
+    {
+      "target": "Hand_l",
+      "maximumStepDegrees": 0.9191978384012849,
+      "maximumRawStepDegrees": 0.9191978384044571,
+      "maximumRawSpeedDegreesPerSecond": 27.575935152409468,
+      "maximumRawSpeedFrame": 2,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Clavicle_r",
+      "maximumStepDegrees": 0.7071565621655107,
+      "maximumRawStepDegrees": 0.7071565621655107,
+      "maximumRawSpeedDegreesPerSecond": 21.214696865177466,
+      "maximumRawSpeedFrame": 42,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "UpperArm_r",
+      "maximumStepDegrees": 1.5532226204028061,
+      "maximumRawStepDegrees": 1.5532226204028061,
+      "maximumRawSpeedDegreesPerSecond": 46.59667861255015,
+      "maximumRawSpeedFrame": 3,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0
+    },
+    {
+      "target": "Forearm_r",
+      "maximumStepDegrees": 1.9363444190778882,
+      "maximumRawStepDegrees": 1.9363444190778882,
+      "maximumRawSpeedDegreesPerSecond": 58.09033257291755,
+      "maximumRawSpeedFrame": 3,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0.0000017075472925031877
+    },
+    {
+      "target": "Hand_r",
+      "maximumStepDegrees": 1.1398158005280747,
+      "maximumRawStepDegrees": 1.139815800533191,
+      "maximumRawSpeedDegreesPerSecond": 34.19447401633767,
+      "maximumRawSpeedFrame": 2,
+      "limitedFrames": 0,
+      "maximumCorrectionDegrees": 0.0000024148365394514667
+    }
+  ],
+  "limitations": [
+    "Experimental world-rotation delta transfer; no anatomical or collision correction",
+    "Optional rest-direction alignment does not solve twist, anatomical limits or contacts",
+    "Not a complete dance, locomotion or conversational clip; source pelvis and legs discarded",
+    "No fingers, facial expression, root motion, foot-contact solver or trained model"
+  ]
+}

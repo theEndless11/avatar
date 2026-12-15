@@ -1,0 +1,3361 @@
+{
+ "files": 82,
+ "per_file": [
+  {
+   "file": "val_2023_v0_000_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.314,
+     "null_mean": 0.122,
+     "null_p95": 0.187,
+     "z": 3.62,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.089,
+     "null_mean": 0.118,
+     "null_p95": 0.222,
+     "z": -0.55,
+     "p": 0.6578
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 2.116,
+     "z": 2.68,
+     "p": 0.0133
+    },
+    "mismatched": {
+     "observed": 0.622,
+     "z": 0.15,
+     "p": 0.4585
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.019,
+     "z": 0.81,
+     "p": 0.2126
+    },
+    "mismatched": {
+     "observed": -0.149,
+     "z": -0.26,
+     "p": 0.6346
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_001_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.277,
+     "null_mean": 0.121,
+     "null_p95": 0.22,
+     "z": 2.69,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.09,
+     "null_mean": 0.125,
+     "null_p95": 0.252,
+     "z": -0.61,
+     "p": 0.7475
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.09,
+     "z": -0.06,
+     "p": 0.485
+    },
+    "mismatched": {
+     "observed": -0.637,
+     "z": -1.45,
+     "p": 0.9136
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.042,
+     "z": -0.08,
+     "p": 0.495
+    },
+    "mismatched": {
+     "observed": -0.126,
+     "z": -0.67,
+     "p": 0.711
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_002_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.198,
+     "null_mean": 0.105,
+     "null_p95": 0.248,
+     "z": 1.43,
+     "p": 0.0731
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.048,
+     "null_mean": 0.098,
+     "null_p95": 0.232,
+     "z": -0.92,
+     "p": 0.9003
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -9.033,
+     "z": -1.45,
+     "p": 0.8937
+    },
+    "mismatched": {
+     "observed": 8.738,
+     "z": 0.42,
+     "p": 0.5116
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.03,
+     "z": 0.3,
+     "p": 0.3654
+    },
+    "mismatched": {
+     "observed": -0.226,
+     "z": -1.02,
+     "p": 0.8372
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_003_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.25,
+     "null_mean": 0.105,
+     "null_p95": 0.205,
+     "z": 2.76,
+     "p": 0.0332
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.066,
+     "null_mean": 0.118,
+     "null_p95": 0.282,
+     "z": -0.68,
+     "p": 0.6977
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -2.528,
+     "z": -2.17,
+     "p": 0.9435
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.443,
+     "z": 1.58,
+     "p": 0.0565
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_004_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.145,
+     "null_mean": 0.128,
+     "null_p95": 0.306,
+     "z": 0.19,
+     "p": 0.289
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.088,
+     "null_mean": 0.144,
+     "null_p95": 0.323,
+     "z": -0.67,
+     "p": 0.7309
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_005_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.262,
+     "null_mean": 0.103,
+     "null_p95": 0.175,
+     "z": 4.42,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.059,
+     "null_mean": 0.127,
+     "null_p95": 0.2,
+     "z": -1.61,
+     "p": 0.9701
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_006_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.108,
+     "null_mean": 0.11,
+     "null_p95": 0.232,
+     "z": -0.03,
+     "p": 0.4252
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.094,
+     "null_mean": 0.124,
+     "null_p95": 0.269,
+     "z": -0.39,
+     "p": 0.6179
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.899,
+     "z": -0.68,
+     "p": 0.7608
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.073,
+     "z": -0.44,
+     "p": 0.6645
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_007_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.024,
+     "null_mean": 0.095,
+     "null_p95": 0.195,
+     "z": -1.6,
+     "p": 0.9967
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.142,
+     "null_mean": 0.127,
+     "null_p95": 0.216,
+     "z": 0.31,
+     "p": 0.299
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.446,
+     "z": 0.68,
+     "p": 0.2591
+    },
+    "mismatched": {
+     "observed": 4.255,
+     "z": 0.4,
+     "p": 0.5116
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.001,
+     "z": 0.07,
+     "p": 0.4485
+    },
+    "mismatched": {
+     "observed": -0.026,
+     "z": -0.19,
+     "p": 0.5581
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_008_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.053,
+     "null_mean": 0.119,
+     "null_p95": 0.231,
+     "z": -1.18,
+     "p": 0.9468
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.036,
+     "null_mean": 0.118,
+     "null_p95": 0.197,
+     "z": -1.85,
+     "p": 0.99
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -1.447,
+     "z": -1.95,
+     "p": 0.907
+    },
+    "mismatched": {
+     "observed": -0.036,
+     "z": -0.46,
+     "p": 0.7375
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.207,
+     "z": -0.86,
+     "p": 0.8272
+    },
+    "mismatched": {
+     "observed": 0.057,
+     "z": 0.23,
+     "p": 0.4219
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_009_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.192,
+     "null_mean": 0.124,
+     "null_p95": 0.209,
+     "z": 1.46,
+     "p": 0.0963
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.061,
+     "null_mean": 0.127,
+     "null_p95": 0.313,
+     "z": -0.83,
+     "p": 0.8837
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -0.71,
+     "z": -0.99,
+     "p": 0.8472
+    },
+    "mismatched": {
+     "observed": 2.917,
+     "z": 0.64,
+     "p": 0.3422
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.429,
+     "z": -2.07,
+     "p": 0.9701
+    },
+    "mismatched": {
+     "observed": 0.181,
+     "z": 0.4,
+     "p": 0.2444
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_010_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.076,
+     "null_mean": 0.127,
+     "null_p95": 0.269,
+     "z": -0.9,
+     "p": 0.8439
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.124,
+     "null_mean": 0.113,
+     "null_p95": 0.238,
+     "z": 0.24,
+     "p": 0.3588
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 2.113,
+     "z": 0.54,
+     "p": 0.4252
+    },
+    "mismatched": {
+     "observed": 2.415,
+     "z": 1.08,
+     "p": 0.1096
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.657,
+     "z": 0.92,
+     "p": 0.1931
+    },
+    "mismatched": {
+     "observed": 0.015,
+     "z": 0.08,
+     "p": 0.4817
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_011_interloctr.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.145,
+     "null_mean": 0.124,
+     "null_p95": 0.208,
+     "z": 0.42,
+     "p": 0.3355
+    },
+    "mismatched": {
+     "seconds": 62.0,
+     "observed": 0.074,
+     "null_mean": 0.099,
+     "null_p95": 0.182,
+     "z": -0.6,
+     "p": 0.6412
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.062,
+     "z": -0.28,
+     "p": 0.6478
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.4,
+     "z": 2.18,
+     "p": 0.0166
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_012_interloctr.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.099,
+     "null_mean": 0.108,
+     "null_p95": 0.257,
+     "z": -0.13,
+     "p": 0.3821
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.389,
+     "null_mean": 0.139,
+     "null_p95": 0.246,
+     "z": 4.45,
+     "p": 0.0033
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -2.054,
+     "z": -2.55,
+     "p": 0.99
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.277,
+     "z": 1.0,
+     "p": 0.1362
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_013_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.228,
+     "null_mean": 0.135,
+     "null_p95": 0.291,
+     "z": 1.23,
+     "p": 0.1462
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.108,
+     "null_mean": 0.146,
+     "null_p95": 0.335,
+     "z": -0.42,
+     "p": 0.5781
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.396,
+     "z": 1.29,
+     "p": 0.0432
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.175,
+     "z": 0.61,
+     "p": 0.2492
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_014_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.136,
+     "null_mean": 0.122,
+     "null_p95": 0.38,
+     "z": 0.12,
+     "p": 0.3256
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.047,
+     "null_mean": 0.127,
+     "null_p95": 0.297,
+     "z": -0.93,
+     "p": 0.9003
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.339,
+     "z": 0.65,
+     "p": 0.193
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_015_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.12,
+     "null_mean": 0.121,
+     "null_p95": 0.254,
+     "z": -0.02,
+     "p": 0.3688
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.161,
+     "null_mean": 0.102,
+     "null_p95": 0.179,
+     "z": 1.21,
+     "p": 0.1096
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.572,
+     "z": -1.33,
+     "p": 0.8947
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_016_interloctr.bvh",
+   "seconds": 68.0,
+   "correlation": {
+    "matched": {
+     "seconds": 68.0,
+     "observed": 0.062,
+     "null_mean": 0.087,
+     "null_p95": 0.146,
+     "z": -0.73,
+     "p": 0.6844
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.13,
+     "null_mean": 0.122,
+     "null_p95": 0.278,
+     "z": 0.12,
+     "p": 0.4186
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_017_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.171,
+     "null_mean": 0.114,
+     "null_p95": 0.316,
+     "z": 0.49,
+     "p": 0.1528
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.066,
+     "null_mean": 0.091,
+     "null_p95": 0.205,
+     "z": -0.36,
+     "p": 0.608
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_018_interloctr.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.263,
+     "null_mean": 0.114,
+     "null_p95": 0.234,
+     "z": 2.24,
+     "p": 0.0299
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.158,
+     "null_mean": 0.122,
+     "null_p95": 0.229,
+     "z": 0.63,
+     "p": 0.2126
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 1.908,
+     "z": 0.47,
+     "p": 0.4452
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 1.085,
+     "z": 2.68,
+     "p": 0.0199
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_019_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.091,
+     "null_mean": 0.137,
+     "null_p95": 0.224,
+     "z": -0.68,
+     "p": 0.7276
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.104,
+     "null_mean": 0.115,
+     "null_p95": 0.202,
+     "z": -0.22,
+     "p": 0.5083
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.14,
+     "z": 0.14,
+     "p": 0.4452
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.308,
+     "z": -1.1,
+     "p": 0.8738
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_020_interloctr.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.205,
+     "null_mean": 0.105,
+     "null_p95": 0.308,
+     "z": 1.33,
+     "p": 0.103
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.141,
+     "null_mean": 0.107,
+     "null_p95": 0.296,
+     "z": 0.46,
+     "p": 0.2824
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.779,
+     "z": 1.73,
+     "p": 0.065
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_021_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.067,
+     "null_mean": 0.1,
+     "null_p95": 0.192,
+     "z": -0.77,
+     "p": 0.7276
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.086,
+     "null_mean": 0.146,
+     "null_p95": 0.243,
+     "z": -1.24,
+     "p": 0.887
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.055,
+     "z": 0.22,
+     "p": 0.4751
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.684,
+     "z": 1.84,
+     "p": 0.0469
+    },
+    "mismatched": {
+     "observed": 0.01,
+     "z": 0.15,
+     "p": 0.4385
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_022_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.314,
+     "null_mean": 0.11,
+     "null_p95": 0.166,
+     "z": 5.26,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.111,
+     "null_mean": 0.106,
+     "null_p95": 0.18,
+     "z": 0.12,
+     "p": 0.4452
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.119,
+     "z": 1.05,
+     "p": 0.196
+    },
+    "mismatched": {
+     "observed": -1.793,
+     "z": -1.97,
+     "p": 0.9203
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.016,
+     "z": 0.22,
+     "p": 0.3688
+    },
+    "mismatched": {
+     "observed": -0.473,
+     "z": -1.73,
+     "p": 0.9734
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_023_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.119,
+     "null_mean": 0.136,
+     "null_p95": 0.228,
+     "z": -0.34,
+     "p": 0.6179
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.25,
+     "null_mean": 0.121,
+     "null_p95": 0.227,
+     "z": 2.29,
+     "p": 0.0033
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -0.713,
+     "z": -1.07,
+     "p": 0.8173
+    },
+    "mismatched": {
+     "observed": 1.435,
+     "z": 0.99,
+     "p": 0.1096
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.227,
+     "z": -0.91,
+     "p": 0.8106
+    },
+    "mismatched": {
+     "observed": -0.134,
+     "z": -0.47,
+     "p": 0.7243
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_024_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.155,
+     "null_mean": 0.148,
+     "null_p95": 0.336,
+     "z": 0.09,
+     "p": 0.4219
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.164,
+     "null_mean": 0.115,
+     "null_p95": 0.227,
+     "z": 0.9,
+     "p": 0.1894
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 2.629,
+     "z": 0.65,
+     "p": 0.2824
+    },
+    "mismatched": {
+     "observed": 2.335,
+     "z": 0.92,
+     "p": 0.1728
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.053,
+     "z": -0.31,
+     "p": 0.6711
+    },
+    "mismatched": {
+     "observed": -0.127,
+     "z": -0.55,
+     "p": 0.7209
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_025_interloctr.bvh",
+   "seconds": 65.0,
+   "correlation": {
+    "matched": {
+     "seconds": 65.0,
+     "observed": 0.094,
+     "null_mean": 0.129,
+     "null_p95": 0.224,
+     "z": -0.59,
+     "p": 0.7309
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.334,
+     "null_mean": 0.108,
+     "null_p95": 0.243,
+     "z": 4.17,
+     "p": 0.0033
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 3.142,
+     "z": 0.58,
+     "p": 0.3688
+    },
+    "mismatched": {
+     "observed": 3.403,
+     "z": 1.22,
+     "p": 0.1794
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.055,
+     "z": -0.2,
+     "p": 0.5681
+    },
+    "mismatched": {
+     "observed": -0.098,
+     "z": -0.57,
+     "p": 0.7309
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_026_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.163,
+     "null_mean": 0.133,
+     "null_p95": 0.263,
+     "z": 0.45,
+     "p": 0.2558
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.143,
+     "null_mean": 0.129,
+     "null_p95": 0.232,
+     "z": 0.27,
+     "p": 0.3854
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.489,
+     "z": 0.88,
+     "p": 0.186
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.273,
+     "z": 1.15,
+     "p": 0.1163
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_027_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.114,
+     "null_mean": 0.123,
+     "null_p95": 0.298,
+     "z": -0.11,
+     "p": 0.3522
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.062,
+     "null_mean": 0.125,
+     "null_p95": 0.282,
+     "z": -0.89,
+     "p": 0.814
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 1.8,
+     "z": 0.97,
+     "p": 0.0897
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.137,
+     "z": 0.46,
+     "p": 0.3023
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_028_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.313,
+     "null_mean": 0.116,
+     "null_p95": 0.206,
+     "z": 4.11,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.103,
+     "null_mean": 0.108,
+     "null_p95": 0.179,
+     "z": -0.12,
+     "p": 0.4718
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.664,
+     "z": 0.47,
+     "p": 0.309
+    },
+    "mismatched": {
+     "observed": 0.821,
+     "z": 0.68,
+     "p": 0.2525
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.278,
+     "z": -0.81,
+     "p": 0.8306
+    },
+    "mismatched": {
+     "observed": 0.297,
+     "z": 1.33,
+     "p": 0.093
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_029_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.073,
+     "null_mean": 0.103,
+     "null_p95": 0.155,
+     "z": -0.97,
+     "p": 0.7841
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.063,
+     "null_mean": 0.133,
+     "null_p95": 0.178,
+     "z": -1.97,
+     "p": 0.9336
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.769,
+     "z": 0.88,
+     "p": 0.2259
+    },
+    "mismatched": {
+     "observed": 0.349,
+     "z": 0.79,
+     "p": 0.2027
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.096,
+     "z": -0.62,
+     "p": 0.6711
+    },
+    "mismatched": {
+     "observed": 0.168,
+     "z": 1.16,
+     "p": 0.1395
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_030_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.227,
+     "null_mean": 0.127,
+     "null_p95": 0.239,
+     "z": 1.79,
+     "p": 0.0997
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.072,
+     "null_mean": 0.104,
+     "null_p95": 0.24,
+     "z": -0.5,
+     "p": 0.6512
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.282,
+     "z": 2.66,
+     "p": 0.0033
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.245,
+     "z": 1.7,
+     "p": 0.0266
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_031_interloctr.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.132,
+     "null_mean": 0.13,
+     "null_p95": 0.306,
+     "z": 0.02,
+     "p": 0.309
+    },
+    "mismatched": {
+     "seconds": 62.0,
+     "observed": 0.076,
+     "null_mean": 0.107,
+     "null_p95": 0.203,
+     "z": -0.6,
+     "p": 0.691
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.514,
+     "z": 0.63,
+     "p": 0.2957
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.039,
+     "z": -0.44,
+     "p": 0.6844
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_032_interloctr.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.16,
+     "null_mean": 0.115,
+     "null_p95": 0.228,
+     "z": 0.85,
+     "p": 0.1395
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.059,
+     "null_mean": 0.141,
+     "null_p95": 0.263,
+     "z": -1.38,
+     "p": 0.9635
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.798,
+     "z": 1.57,
+     "p": 0.0664
+    },
+    "mismatched": {
+     "observed": 0.1,
+     "z": -0.15,
+     "p": 0.5615
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.081,
+     "z": 0.62,
+     "p": 0.2492
+    },
+    "mismatched": {
+     "observed": 0.476,
+     "z": 1.78,
+     "p": 0.0498
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_033_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.108,
+     "null_mean": 0.117,
+     "null_p95": 0.215,
+     "z": -0.19,
+     "p": 0.4684
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.104,
+     "null_mean": 0.116,
+     "null_p95": 0.208,
+     "z": -0.23,
+     "p": 0.5249
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.154,
+     "z": 0.34,
+     "p": 0.3721
+    },
+    "mismatched": {
+     "observed": 0.373,
+     "z": 1.19,
+     "p": 0.1827
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.087,
+     "z": 0.17,
+     "p": 0.4186
+    },
+    "mismatched": {
+     "observed": -0.087,
+     "z": -0.63,
+     "p": 0.7542
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_034_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.379,
+     "null_mean": 0.114,
+     "null_p95": 0.202,
+     "z": 6.19,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.187,
+     "null_mean": 0.125,
+     "null_p95": 0.215,
+     "z": 1.24,
+     "p": 0.1196
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.326,
+     "z": 2.21,
+     "p": 0.0033
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.29,
+     "z": 1.85,
+     "p": 0.0465
+    },
+    "mismatched": {
+     "observed": -1.206,
+     "z": -2.36,
+     "p": 1.0
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_035_interloctr.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.179,
+     "null_mean": 0.103,
+     "null_p95": 0.299,
+     "z": 1.06,
+     "p": 0.1694
+    },
+    "mismatched": {
+     "seconds": 63.0,
+     "observed": 0.12,
+     "null_mean": 0.122,
+     "null_p95": 0.225,
+     "z": -0.04,
+     "p": 0.4219
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 2.628,
+     "z": 1.1,
+     "p": 0.0233
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.041,
+     "z": 0.18,
+     "p": 0.4362
+    },
+    "mismatched": {
+     "observed": 0.323,
+     "z": 1.17,
+     "p": 0.1163
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_036_interloctr.bvh",
+   "seconds": 65.0,
+   "correlation": {
+    "matched": {
+     "seconds": 65.0,
+     "observed": 0.135,
+     "null_mean": 0.127,
+     "null_p95": 0.242,
+     "z": 0.13,
+     "p": 0.4618
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.115,
+     "null_mean": 0.096,
+     "null_p95": 0.226,
+     "z": 0.24,
+     "p": 0.3023
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 2.355,
+     "z": 0.85,
+     "p": 0.2724
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.108,
+     "z": -0.24,
+     "p": 0.6711
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_037_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.081,
+     "null_mean": 0.103,
+     "null_p95": 0.208,
+     "z": -0.47,
+     "p": 0.6179
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.138,
+     "null_mean": 0.111,
+     "null_p95": 0.173,
+     "z": 0.74,
+     "p": 0.2392
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.406,
+     "z": 1.45,
+     "p": 0.093
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.152,
+     "z": 1.19,
+     "p": 0.1262
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_038_interloctr.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.127,
+     "null_mean": 0.112,
+     "null_p95": 0.202,
+     "z": 0.34,
+     "p": 0.3588
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.207,
+     "null_mean": 0.103,
+     "null_p95": 0.181,
+     "z": 2.19,
+     "p": 0.0299
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.716,
+     "z": 1.73,
+     "p": 0.0332
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.047,
+     "z": 0.33,
+     "p": 0.3189
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_039_interloctr.bvh",
+   "seconds": 64.0,
+   "correlation": {
+    "matched": {
+     "seconds": 64.0,
+     "observed": 0.1,
+     "null_mean": 0.103,
+     "null_p95": 0.169,
+     "z": -0.07,
+     "p": 0.5216
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.12,
+     "null_mean": 0.124,
+     "null_p95": 0.197,
+     "z": -0.07,
+     "p": 0.5648
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.517,
+     "z": -0.62,
+     "p": 0.711
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.088,
+     "z": -0.53,
+     "p": 0.711
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_040_interloctr.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.282,
+     "null_mean": 0.134,
+     "null_p95": 0.212,
+     "z": 3.03,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.075,
+     "null_mean": 0.137,
+     "null_p95": 0.241,
+     "z": -0.97,
+     "p": 0.8306
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.549,
+     "z": 1.51,
+     "p": 0.0797
+    },
+    "mismatched": {
+     "observed": 0.443,
+     "z": 0.88,
+     "p": 0.2591
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.173,
+     "z": 1.75,
+     "p": 0.0664
+    },
+    "mismatched": {
+     "observed": 0.102,
+     "z": 0.73,
+     "p": 0.2492
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_000_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.211,
+     "null_mean": 0.123,
+     "null_p95": 0.236,
+     "z": 1.4,
+     "p": 0.1827
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.156,
+     "null_mean": 0.119,
+     "null_p95": 0.199,
+     "z": 0.7,
+     "p": 0.2359
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -0.318,
+     "z": -0.69,
+     "p": 0.7176
+    },
+    "mismatched": {
+     "observed": 0.613,
+     "z": 1.11,
+     "p": 0.1495
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.138,
+     "z": -0.92,
+     "p": 0.8007
+    },
+    "mismatched": {
+     "observed": 0.371,
+     "z": 1.79,
+     "p": 0.0465
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_001_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.164,
+     "null_mean": 0.134,
+     "null_p95": 0.243,
+     "z": 0.44,
+     "p": 0.3422
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.149,
+     "null_mean": 0.116,
+     "null_p95": 0.223,
+     "z": 0.61,
+     "p": 0.1827
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.673,
+     "z": 0.34,
+     "p": 0.4884
+    },
+    "mismatched": {
+     "observed": -1.254,
+     "z": -2.29,
+     "p": 0.99
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.233,
+     "z": 0.96,
+     "p": 0.1728
+    },
+    "mismatched": {
+     "observed": -0.081,
+     "z": -0.44,
+     "p": 0.6578
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_002_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.162,
+     "null_mean": 0.113,
+     "null_p95": 0.186,
+     "z": 1.17,
+     "p": 0.1528
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.05,
+     "null_mean": 0.136,
+     "null_p95": 0.319,
+     "z": -1.09,
+     "p": 0.9535
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.129,
+     "z": 0.41,
+     "p": 0.3522
+    },
+    "mismatched": {
+     "observed": -0.04,
+     "z": -0.32,
+     "p": 0.6645
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.047,
+     "z": 0.7,
+     "p": 0.2591
+    },
+    "mismatched": {
+     "observed": -0.445,
+     "z": -1.6,
+     "p": 0.9435
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_003_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.056,
+     "null_mean": 0.146,
+     "null_p95": 0.247,
+     "z": -1.58,
+     "p": 0.9535
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.144,
+     "null_mean": 0.109,
+     "null_p95": 0.21,
+     "z": 0.59,
+     "p": 0.2658
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.356,
+     "z": 0.25,
+     "p": 0.402
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.058,
+     "z": 0.27,
+     "p": 0.3023
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_004_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.078,
+     "null_mean": 0.102,
+     "null_p95": 0.164,
+     "z": -0.63,
+     "p": 0.7143
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.177,
+     "null_mean": 0.118,
+     "null_p95": 0.194,
+     "z": 1.09,
+     "p": 0.1827
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_005_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.023,
+     "null_mean": 0.132,
+     "null_p95": 0.308,
+     "z": -1.27,
+     "p": 0.9701
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.238,
+     "null_mean": 0.111,
+     "null_p95": 0.217,
+     "z": 2.58,
+     "p": 0.0299
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_006_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.187,
+     "null_mean": 0.124,
+     "null_p95": 0.284,
+     "z": 0.87,
+     "p": 0.2027
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.152,
+     "null_mean": 0.145,
+     "null_p95": 0.247,
+     "z": 0.14,
+     "p": 0.3887
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -1.322,
+     "z": -0.93,
+     "p": 0.6811
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.124,
+     "z": 0.66,
+     "p": 0.2525
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_007_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.208,
+     "null_mean": 0.129,
+     "null_p95": 0.226,
+     "z": 1.74,
+     "p": 0.0764
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.114,
+     "null_mean": 0.129,
+     "null_p95": 0.222,
+     "z": -0.28,
+     "p": 0.5183
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.693,
+     "z": 2.65,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "observed": 0.786,
+     "z": 1.39,
+     "p": 0.0764
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.112,
+     "z": 0.69,
+     "p": 0.2027
+    },
+    "mismatched": {
+     "observed": 0.311,
+     "z": 1.18,
+     "p": 0.1628
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_008_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.136,
+     "null_mean": 0.135,
+     "null_p95": 0.241,
+     "z": 0.03,
+     "p": 0.5249
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.122,
+     "null_mean": 0.138,
+     "null_p95": 0.252,
+     "z": -0.26,
+     "p": 0.5449
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.994,
+     "z": 1.14,
+     "p": 0.1296
+    },
+    "mismatched": {
+     "observed": 0.262,
+     "z": 0.06,
+     "p": 0.5116
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.29,
+     "z": -1.23,
+     "p": 0.9037
+    },
+    "mismatched": {
+     "observed": 0.232,
+     "z": 1.27,
+     "p": 0.0963
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_009_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.168,
+     "null_mean": 0.121,
+     "null_p95": 0.197,
+     "z": 1.03,
+     "p": 0.2525
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.082,
+     "null_mean": 0.136,
+     "null_p95": 0.248,
+     "z": -0.98,
+     "p": 0.907
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.407,
+     "z": 0.54,
+     "p": 0.3455
+    },
+    "mismatched": {
+     "observed": -0.358,
+     "z": -0.81,
+     "p": 0.7608
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.028,
+     "z": 0.16,
+     "p": 0.4086
+    },
+    "mismatched": {
+     "observed": 0.033,
+     "z": -0.02,
+     "p": 0.5017
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_010_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.075,
+     "null_mean": 0.127,
+     "null_p95": 0.219,
+     "z": -0.81,
+     "p": 0.7442
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.194,
+     "null_mean": 0.143,
+     "null_p95": 0.295,
+     "z": 0.77,
+     "p": 0.1761
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.756,
+     "z": 0.73,
+     "p": 0.2458
+    },
+    "mismatched": {
+     "observed": 0.165,
+     "z": 0.06,
+     "p": 0.4884
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.744,
+     "z": 2.67,
+     "p": 0.0067
+    },
+    "mismatched": {
+     "observed": -0.056,
+     "z": -0.56,
+     "p": 0.6977
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_011_main-agent.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.154,
+     "null_mean": 0.133,
+     "null_p95": 0.27,
+     "z": 0.27,
+     "p": 0.3123
+    },
+    "mismatched": {
+     "seconds": 62.0,
+     "observed": 0.131,
+     "null_mean": 0.127,
+     "null_p95": 0.255,
+     "z": 0.07,
+     "p": 0.3355
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -0.67,
+     "z": -1.28,
+     "p": 0.897
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.007,
+     "z": -0.01,
+     "p": 0.4651
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_012_main-agent.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.044,
+     "null_mean": 0.125,
+     "null_p95": 0.266,
+     "z": -1.14,
+     "p": 0.9169
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.232,
+     "null_mean": 0.147,
+     "null_p95": 0.327,
+     "z": 1.09,
+     "p": 0.1628
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 1.378,
+     "z": 1.86,
+     "p": 0.0033
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.415,
+     "z": 2.06,
+     "p": 0.0266
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_013_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.246,
+     "null_mean": 0.136,
+     "null_p95": 0.237,
+     "z": 1.96,
+     "p": 0.0432
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.183,
+     "null_mean": 0.115,
+     "null_p95": 0.219,
+     "z": 1.41,
+     "p": 0.0664
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.266,
+     "z": 1.99,
+     "p": 0.0033
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.542,
+     "z": 1.52,
+     "p": 0.0797
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_014_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.271,
+     "null_mean": 0.118,
+     "null_p95": 0.28,
+     "z": 2.72,
+     "p": 0.0664
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.053,
+     "null_mean": 0.142,
+     "null_p95": 0.27,
+     "z": -1.24,
+     "p": 0.9169
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.038,
+     "z": 0.01,
+     "p": 0.493
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_015_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.061,
+     "null_mean": 0.136,
+     "null_p95": 0.239,
+     "z": -1.39,
+     "p": 0.907
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.16,
+     "null_mean": 0.115,
+     "null_p95": 0.263,
+     "z": 0.69,
+     "p": 0.2226
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.344,
+     "z": -0.91,
+     "p": 0.8063
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_016_main-agent.bvh",
+   "seconds": 68.0,
+   "correlation": {
+    "matched": {
+     "seconds": 68.0,
+     "observed": 0.052,
+     "null_mean": 0.102,
+     "null_p95": 0.438,
+     "z": -0.38,
+     "p": 0.3389
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.194,
+     "null_mean": 0.113,
+     "null_p95": 0.226,
+     "z": 1.44,
+     "p": 0.0963
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_017_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.181,
+     "null_mean": 0.105,
+     "null_p95": 0.193,
+     "z": 1.73,
+     "p": 0.0664
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.125,
+     "null_mean": 0.114,
+     "null_p95": 0.186,
+     "z": 0.23,
+     "p": 0.4053
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_018_main-agent.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.084,
+     "null_mean": 0.117,
+     "null_p95": 0.198,
+     "z": -0.63,
+     "p": 0.6412
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.124,
+     "null_mean": 0.114,
+     "null_p95": 0.199,
+     "z": 0.21,
+     "p": 0.3953
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.016,
+     "z": -0.23,
+     "p": 0.7143
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.19,
+     "z": 0.44,
+     "p": 0.299
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_019_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.233,
+     "null_mean": 0.116,
+     "null_p95": 0.261,
+     "z": 2.05,
+     "p": 0.0764
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.341,
+     "null_mean": 0.112,
+     "null_p95": 0.2,
+     "z": 4.63,
+     "p": 0.0033
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 2.1,
+     "z": 1.23,
+     "p": 0.0332
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.085,
+     "z": 0.19,
+     "p": 0.3754
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_020_main-agent.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.224,
+     "null_mean": 0.12,
+     "null_p95": 0.196,
+     "z": 2.15,
+     "p": 0.0199
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.181,
+     "null_mean": 0.128,
+     "null_p95": 0.188,
+     "z": 1.09,
+     "p": 0.0997
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.276,
+     "z": 0.47,
+     "p": 0.3177
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_021_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.078,
+     "null_mean": 0.109,
+     "null_p95": 0.241,
+     "z": -0.5,
+     "p": 0.5781
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.257,
+     "null_mean": 0.104,
+     "null_p95": 0.183,
+     "z": 3.25,
+     "p": 0.0033
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -1.961,
+     "z": -3.05,
+     "p": 0.9867
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.65,
+     "z": 2.11,
+     "p": 0.0253
+    },
+    "mismatched": {
+     "observed": 0.053,
+     "z": 0.17,
+     "p": 0.4651
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_022_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.151,
+     "null_mean": 0.141,
+     "null_p95": 0.307,
+     "z": 0.15,
+     "p": 0.4385
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.238,
+     "null_mean": 0.1,
+     "null_p95": 0.228,
+     "z": 2.76,
+     "p": 0.0399
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -0.797,
+     "z": -1.45,
+     "p": 0.8671
+    },
+    "mismatched": {
+     "observed": -0.701,
+     "z": -1.25,
+     "p": 0.8106
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.057,
+     "z": 0.19,
+     "p": 0.412
+    },
+    "mismatched": {
+     "observed": -0.161,
+     "z": -1.02,
+     "p": 0.8206
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_023_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.257,
+     "null_mean": 0.129,
+     "null_p95": 0.256,
+     "z": 2.08,
+     "p": 0.0532
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.122,
+     "null_mean": 0.122,
+     "null_p95": 0.242,
+     "z": 0.0,
+     "p": 0.3721
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.004,
+     "z": 0.96,
+     "p": 0.1694
+    },
+    "mismatched": {
+     "observed": -1.353,
+     "z": -2.17,
+     "p": 0.9502
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.224,
+     "z": -1.12,
+     "p": 0.8439
+    },
+    "mismatched": {
+     "observed": 0.004,
+     "z": 0.07,
+     "p": 0.4585
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_024_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.218,
+     "null_mean": 0.13,
+     "null_p95": 0.305,
+     "z": 1.29,
+     "p": 0.0897
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.171,
+     "null_mean": 0.133,
+     "null_p95": 0.254,
+     "z": 0.59,
+     "p": 0.2193
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.463,
+     "z": -0.35,
+     "p": 0.6844
+    },
+    "mismatched": {
+     "observed": 1.774,
+     "z": 1.29,
+     "p": 0.103
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.559,
+     "z": -1.74,
+     "p": 0.9668
+    },
+    "mismatched": {
+     "observed": 0.018,
+     "z": 0.18,
+     "p": 0.402
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_025_main-agent.bvh",
+   "seconds": 65.0,
+   "correlation": {
+    "matched": {
+     "seconds": 65.0,
+     "observed": 0.153,
+     "null_mean": 0.104,
+     "null_p95": 0.175,
+     "z": 1.29,
+     "p": 0.1528
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.375,
+     "null_mean": 0.32,
+     "null_p95": 0.497,
+     "z": 0.37,
+     "p": 0.5282
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.637,
+     "z": 1.44,
+     "p": 0.0897
+    },
+    "mismatched": {
+     "observed": 0.616,
+     "z": 0.75,
+     "p": 0.2957
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.033,
+     "z": 0.08,
+     "p": 0.485
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_026_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.27,
+     "null_mean": 0.197,
+     "null_p95": 0.372,
+     "z": 0.76,
+     "p": 0.3123
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.104,
+     "null_mean": 0.113,
+     "null_p95": 0.218,
+     "z": -0.18,
+     "p": 0.4917
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.904,
+     "z": 1.09,
+     "p": 0.0797
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_027_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.084,
+     "null_mean": 0.103,
+     "null_p95": 0.169,
+     "z": -0.55,
+     "p": 0.6977
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.111,
+     "null_mean": 0.111,
+     "null_p95": 0.197,
+     "z": -0.0,
+     "p": 0.4485
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.856,
+     "z": 1.28,
+     "p": 0.0997
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.223,
+     "z": 0.65,
+     "p": 0.3023
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_028_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.08,
+     "null_mean": 0.122,
+     "null_p95": 0.182,
+     "z": -0.92,
+     "p": 0.8239
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.159,
+     "null_mean": 0.102,
+     "null_p95": 0.176,
+     "z": 1.24,
+     "p": 0.1395
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.962,
+     "z": 1.2,
+     "p": 0.1329
+    },
+    "mismatched": {
+     "observed": 0.732,
+     "z": 0.5,
+     "p": 0.3389
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.112,
+     "z": 0.37,
+     "p": 0.4086
+    },
+    "mismatched": {
+     "observed": -0.34,
+     "z": -1.42,
+     "p": 0.9103
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_029_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.072,
+     "null_mean": 0.137,
+     "null_p95": 0.287,
+     "z": -0.95,
+     "p": 0.7973
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.139,
+     "null_mean": 0.124,
+     "null_p95": 0.215,
+     "z": 0.31,
+     "p": 0.3621
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.675,
+     "z": 0.69,
+     "p": 0.2824
+    },
+    "mismatched": {
+     "observed": 0.767,
+     "z": 1.24,
+     "p": 0.1429
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.272,
+     "z": -0.68,
+     "p": 0.7375
+    },
+    "mismatched": {
+     "observed": 0.422,
+     "z": 1.76,
+     "p": 0.0565
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_030_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.161,
+     "null_mean": 0.124,
+     "null_p95": 0.231,
+     "z": 0.65,
+     "p": 0.2292
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.077,
+     "null_mean": 0.106,
+     "null_p95": 0.185,
+     "z": -0.63,
+     "p": 0.6711
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.295,
+     "z": 1.84,
+     "p": 0.0432
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.658,
+     "z": 3.35,
+     "p": 0.0033
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_031_main-agent.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.078,
+     "null_mean": 0.124,
+     "null_p95": 0.228,
+     "z": -0.84,
+     "p": 0.7874
+    },
+    "mismatched": {
+     "seconds": 62.0,
+     "observed": 0.115,
+     "null_mean": 0.122,
+     "null_p95": 0.203,
+     "z": -0.17,
+     "p": 0.5847
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.233,
+     "z": 0.9,
+     "p": 0.196
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.089,
+     "z": 0.58,
+     "p": 0.2824
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_032_main-agent.bvh",
+   "seconds": 62.0,
+   "correlation": {
+    "matched": {
+     "seconds": 62.0,
+     "observed": 0.098,
+     "null_mean": 0.113,
+     "null_p95": 0.198,
+     "z": -0.37,
+     "p": 0.6678
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.092,
+     "null_mean": 0.123,
+     "null_p95": 0.206,
+     "z": -0.71,
+     "p": 0.7708
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.574,
+     "z": 1.8,
+     "p": 0.0465
+    },
+    "mismatched": {
+     "observed": 0.504,
+     "z": 1.17,
+     "p": 0.1262
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.127,
+     "z": 0.97,
+     "p": 0.1661
+    },
+    "mismatched": {
+     "observed": 0.173,
+     "z": 0.8,
+     "p": 0.2027
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_033_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.168,
+     "null_mean": 0.177,
+     "null_p95": 0.336,
+     "z": -0.11,
+     "p": 0.5282
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.11,
+     "null_mean": 0.118,
+     "null_p95": 0.195,
+     "z": -0.15,
+     "p": 0.4551
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.522,
+     "z": 1.14,
+     "p": 0.1528
+    },
+    "mismatched": {
+     "observed": -0.659,
+     "z": -0.6,
+     "p": 0.6977
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.125,
+     "z": -0.4,
+     "p": 0.6578
+    },
+    "mismatched": {
+     "observed": 0.083,
+     "z": 0.54,
+     "p": 0.2757
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_034_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.363,
+     "null_mean": 0.116,
+     "null_p95": 0.213,
+     "z": 4.22,
+     "p": 0.0033
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.102,
+     "null_mean": 0.091,
+     "null_p95": 0.147,
+     "z": 0.24,
+     "p": 0.4518
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 1.396,
+     "z": 3.21,
+     "p": 0.0033
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.089,
+     "z": 0.99,
+     "p": 0.1628
+    },
+    "mismatched": {
+     "observed": -0.165,
+     "z": -0.35,
+     "p": 0.6585
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_035_main-agent.bvh",
+   "seconds": 63.0,
+   "correlation": {
+    "matched": {
+     "seconds": 63.0,
+     "observed": 0.06,
+     "null_mean": 0.082,
+     "null_p95": 0.199,
+     "z": -0.45,
+     "p": 0.6578
+    },
+    "mismatched": {
+     "seconds": 63.0,
+     "observed": 0.153,
+     "null_mean": 0.149,
+     "null_p95": 0.197,
+     "z": 0.1,
+     "p": 0.4219
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.127,
+     "z": -0.63,
+     "p": 0.7575
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": -0.242,
+     "z": -0.73,
+     "p": 0.7518
+    },
+    "mismatched": {
+     "observed": -0.242,
+     "z": -1.07,
+     "p": 0.8439
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_036_main-agent.bvh",
+   "seconds": 65.0,
+   "correlation": {
+    "matched": {
+     "seconds": 65.0,
+     "observed": 0.092,
+     "null_mean": 0.107,
+     "null_p95": 0.232,
+     "z": -0.28,
+     "p": 0.5449
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.078,
+     "null_mean": 0.116,
+     "null_p95": 0.347,
+     "z": -0.48,
+     "p": 0.6246
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": -1.265,
+     "z": -1.93,
+     "p": 0.9601
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.377,
+     "z": 1.25,
+     "p": 0.0963
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_037_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.108,
+     "null_mean": 0.117,
+     "null_p95": 0.317,
+     "z": -0.1,
+     "p": 0.4186
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.125,
+     "null_mean": 0.116,
+     "null_p95": 0.274,
+     "z": 0.16,
+     "p": 0.3555
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.583,
+     "z": 0.25,
+     "p": 0.505
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": -0.235,
+     "z": -0.63,
+     "p": 0.847
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_038_main-agent.bvh",
+   "seconds": 60.0,
+   "correlation": {
+    "matched": {
+     "seconds": 60.0,
+     "observed": 0.154,
+     "null_mean": 0.137,
+     "null_p95": 0.233,
+     "z": 0.27,
+     "p": 0.4153
+    },
+    "mismatched": {
+     "seconds": 60.0,
+     "observed": 0.054,
+     "null_mean": 0.088,
+     "null_p95": 0.155,
+     "z": -0.96,
+     "p": 0.8239
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.82,
+     "z": 0.63,
+     "p": 0.2791
+    },
+    "mismatched": null
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.232,
+     "z": 0.85,
+     "p": 0.1708
+    },
+    "mismatched": null
+   }
+  },
+  {
+   "file": "val_2023_v0_039_main-agent.bvh",
+   "seconds": 64.0,
+   "correlation": {
+    "matched": {
+     "seconds": 64.0,
+     "observed": 0.063,
+     "null_mean": 0.093,
+     "null_p95": 0.156,
+     "z": -0.82,
+     "p": 0.8106
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.127,
+     "null_mean": 0.132,
+     "null_p95": 0.287,
+     "z": -0.07,
+     "p": 0.4651
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.372,
+     "z": 0.0,
+     "p": 0.5515
+    }
+   },
+   "speech_onset": {
+    "matched": null,
+    "mismatched": {
+     "observed": 0.344,
+     "z": 1.08,
+     "p": 0.1395
+    }
+   }
+  },
+  {
+   "file": "val_2023_v0_040_main-agent.bvh",
+   "seconds": 61.0,
+   "correlation": {
+    "matched": {
+     "seconds": 61.0,
+     "observed": 0.164,
+     "null_mean": 0.121,
+     "null_p95": 0.22,
+     "z": 0.84,
+     "p": 0.1794
+    },
+    "mismatched": {
+     "seconds": 61.0,
+     "observed": 0.132,
+     "null_mean": 0.145,
+     "null_p95": 0.276,
+     "z": -0.2,
+     "p": 0.5515
+    }
+   },
+   "speaking_vs_silent": {
+    "matched": {
+     "observed": 0.608,
+     "z": 0.03,
+     "p": 0.588
+    },
+    "mismatched": {
+     "observed": 0.761,
+     "z": 1.79,
+     "p": 0.0199
+    }
+   },
+   "speech_onset": {
+    "matched": {
+     "observed": 0.07,
+     "z": 0.15,
+     "p": 0.3987
+    },
+    "mismatched": {
+     "observed": -0.014,
+     "z": -0.14,
+     "p": 0.5914
+    }
+   }
+  }
+ ],
+ "summary": {
+  "correlation": {
+   "n": 82,
+   "matched": {
+    "fraction_p_below_.05": 0.146,
+    "mean_z": 0.64
+   },
+   "mismatched": {
+    "fraction_p_below_.05": 0.098,
+    "mean_z": 0.24
+   },
+   "mean_z_gain_matched_minus_mismatched": {
+    "value": 0.4,
+    "ci95": [
+     -0.05,
+     0.85
+    ]
+   }
+  },
+  "speaking_vs_silent": {
+   "n": 32,
+   "matched": {
+    "fraction_p_below_.05": 0.094,
+    "mean_z": 0.5
+   },
+   "mismatched": {
+    "fraction_p_below_.05": 0.031,
+    "mean_z": 0.23
+   },
+   "mean_z_gain_matched_minus_mismatched": {
+    "value": 0.27,
+    "ci95": [
+     -0.22,
+     0.81
+    ]
+   }
+  },
+  "speech_onset": {
+   "n": 37,
+   "matched": {
+    "fraction_p_below_.05": 0.108,
+    "mean_z": 0.16
+   },
+   "mismatched": {
+    "fraction_p_below_.05": 0.054,
+    "mean_z": -0.01
+   },
+   "mean_z_gain_matched_minus_mismatched": {
+    "value": 0.17,
+    "ci95": [
+     -0.37,
+     0.69
+    ]
+   }
+  }
+ }
+}

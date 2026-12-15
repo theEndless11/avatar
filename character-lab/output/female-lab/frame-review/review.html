@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking clip — frame review</title>
+<style>body{background:#151e28;color:#e7edf4;font:17px system-ui;margin:24px auto;max-width:1300px;padding:16px}p,li{line-height:1.6}img{width:100%;height:auto}video{width:min(100%,640px)}a{color:#8ed9f4}</style>
+<h1>Speaking clip: frame review</h1>
+<p>The first recording is not a valid smooth-motion demonstration. Its 15.41-second container has only 41 decoded video frames; the final video timestamp is 12.447 seconds. The largest gap between frames is 1.152 seconds. Audio continues beyond the final video frame.</p>
+<h2>Animation problems visible independently of capture stutter</h2>
+<ul><li>The lower teeth dominate many open poses; upper-lip shape changes are limited.</li><li>The mouth often reads as a horizontal opening rather than distinct, coordinated speech shapes.</li><li>The cheeks, eyes and head remain largely fixed. This capture reset the performance and did not enable blinking or body motion.</li><li>Intersection tests establish a narrow safety check, not anatomical accuracy or appealing animation.</li></ul>
+<h2>All 41 native frames, mouth crops</h2>
+<p>Left to right, then top to bottom. These are decoded frames, not evenly spaced in time. The last black tile is empty.</p>
+<img src="native-mouth-sheet.png" alt="Mouth crops from all 41 decoded frames">
+<h2>Original recording</h2>
+<video controls src="../progress-speaking.webm"></video>
+<h2>Fixed-time render</h2>
+<p>The separate offline render contains 351 decoded frames at 24 frames per second (14.63 seconds). It samples the same speech controller without recording skips—not a real-time rendering benchmark or a claim that facial animation is fixed. The crops below still show excessive lower-tooth exposure and similar horizontal mouth openings across different sounds.</p>
+<video controls src="../progress-speaking-offline.mp4"></video>
+<img src="offline-mouth-sheet.png" alt="Half-second mouth samples from the fixed-time render, left to right then top to bottom">
+</html>

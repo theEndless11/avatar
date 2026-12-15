@@ -1,0 +1,15 @@
+[
+  {
+    "name": "tmpa9w4xr69.ply",
+    "source_sha256": "824559fa313dda700996c50962dda5f32bc59446f49ac97ded5af56f841a861c",
+    "vertices": 9484,
+    "faces": 20000,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "shape_keys": [],
+    "vertex_groups": [],
+    "uv_sets": 0,
+    "materials": 0,
+    "armature": false
+  }
+]

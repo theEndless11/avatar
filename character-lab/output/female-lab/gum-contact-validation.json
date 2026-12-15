@@ -1,0 +1,12 @@
+{
+  "blend_sha256": "cf16b206a5da0409018db02b37b3e596b73856fc33486bcfafb3a18e67bfed1f",
+  "model_sha256": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d",
+  "frames": 440,
+  "max_existing_body_pairs": 40,
+  "max_new_body_pairs": 0,
+  "max_new_self_pairs": 0,
+  "max_tongue_pairs": 0,
+  "max_displacement_metres": 0.004000043650458,
+  "failed_frames": [],
+  "unchanged": true
+}

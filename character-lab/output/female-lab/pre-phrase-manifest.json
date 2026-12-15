@@ -1,0 +1,20 @@
+{
+  "fps": 24,
+  "count": 351,
+  "duration": 14.61,
+  "source_sha256": {
+    "preview/character-performance-layer.js": "b830d5698476ae03140b4a3cb05a577c4a8c9a6e7c02fc0bc193c5be170356c7",
+    "preview/character-performance-track.js": "9d9f8d15f161d3babf591449e2449c5620f2e84920a840a713c7c9f22002e282",
+    "preview/skin-lighting.js": "1dc5e2474397f5a7aa6474dea076e8c71c7e83ffbd678b34a9e52bdf902bf57a",
+    "preview/female-stage.js": "50b67da8879a6dc767d73459fe789c9101676c1e6381ced783254285b087f069",
+    "preview/female-lab.js": "0401212c71833035f5a6db7938a07bc3211f297795d7a1c92a11550643b6f75e",
+    "preview/female-performance.js": "4827f0ed2495a201a6874da1747f3cf893fab3ee4f716ddb7c97ae296e9df4b5",
+    "preview/female-articulation-speech.js": "cc6f6903327085cdafe19ceeb09b7f1ecf20f4d4cd18ea7f3a39b41aa389b192",
+    "preview/articulation-speech.js": "46a5dd024c86b94c195f804e90fc7b9b3fa845e962f644740ff0662436e24be6",
+    "preview/facial-coupling.js": "6d4623490278f4e66962fdfade22200c3eba967bcc6e1c5faf786323cdc2d803",
+    "output/speech-sample.json": "25200acf615072bc99084432844bc8e62bedae34a393d4b65bf6bab80f7dcbb8",
+    "output/speech-sample.wav": "dc3770d3d7437d1a5caff8da4b7eb66d6b322f289007b7c83988df7885d48652",
+    "output/female-lab/female-lab.glb": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d"
+  },
+  "method": "Offline fixed-time screenshots with authored performance; NOT a real-time performance benchmark or collision approval"
+}

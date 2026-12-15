@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>360° portrait inspection</title>
+<script type="importmap">{"imports":{"three":"/preview/vendor/three.module.js"}}</script>
+<style>
+*{box-sizing:border-box}
+body{background:#141718;color:#faf6ef;font:15px/1.5 system-ui;margin:2vh auto;width:min(96%,1050px)}
+a{color:#bce6d8}
+header,nav,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+header,footer{justify-content:space-between}
+h1{font:normal clamp(24px,4vw,36px) Georgia;letter-spacing:-.035em;margin:0}
+main{position:relative;background:radial-gradient(#494846,#242626);height:clamp(320px,65dvh,850px);border-radius:14px;overflow:hidden}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+output,#status{position:absolute;top:12px;left:12px;background:#141718d9;border-radius:8px;padding:6px 12px;pointer-events:none}
+#status{left:50%;top:50%;transform:translate(-50%,-50%)}
+button{font:inherit;cursor:pointer;border:1px solid #52605e;border-radius:8px;color:inherit;background:#283130;padding:8px 13px}
+button[aria-pressed=true],#spin{background:#bce6d8;color:#102520}
+label{display:flex;gap:8px;align-items:center}
+input{accent-color:#bce6d8}
+p,footer{color:#c4cdca;font-size:14px}
+</style>
+<header><a href="./">← Front comparison</a><h1>360° portrait</h1><a id="download" href="profile.glb" download>Download GLB</a></header>
+<main><canvas aria-label="Interactive 3D bust"></canvas><output id="angle">0°</output><span id="status">Loading mesh…</span></main>
+<nav>
+<button id="spin" aria-pressed="false">Auto rotate</button>
+<button data-angle="0">Front</button><button data-angle="-90">−90°</button><button data-angle="180">Back</button><button data-angle="90">+90°</button>
+<button data-angle="298">298°</button><button data-angle="82">82°</button>
+<button id="reset">Reset view</button>
+<label><input type="checkbox" id="clay">Geometry only</label>
+<label id="detailLabel"><input type="checkbox" checked id="detail">Front detail</label>
+</nav>
+<footer>Drag to orbit · Scroll or pinch to zoom · Right-drag to pan</footer>
+<p id="note">The viewer blends in extra portrait detail near the front. Switch it off to inspect the exported mesh. The eyes and smile are static.</p>
+<a id="compare" href="?original">Compare with the original projection</a>
+<a id="trial" href="?sculpt=1"> · Inspect screenshot fit</a>
+<script type="module">
+import * as THREE from 'three'
+import {OrbitControls} from '/preview/vendor/OrbitControls.js'
+import {GLTFLoader} from '/preview/vendor/GLTFLoader.js'
+const el=id=>document.getElementById(id)
+async function start(){
+ const canvas=document.querySelector('canvas')
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})
+ renderer.setPixelRatio(Math.min(2,devicePixelRatio))
+ const scene=new THREE.Scene()
+ const camera=new THREE.OrthographicCamera(-1,1,1,-1,.01,40)
+ camera.position.z=5
+ const controls=new OrbitControls(camera,canvas)
+ controls.minZoom=.4
+ controls.maxZoom=7
+ controls.autoRotateSpeed=3
+ const params=new URLSearchParams(location.search)
+ const trial=params.has('sculpt')
+ const fitted=trial&&params.get('sculpt')==='1'
+ const original=!trial&&params.has('original')
+ const colored=fitted&&params.has('color')
+ const url=original?'registered.glb':colored?'sculpt-color.glb':fitted?'sculpt-fit.glb':'profile.glb'
+ if(trial){
+   document.querySelector('h1').textContent=fitted?'Screenshot fit':'Before fitting'
+   el('note').textContent='Static geometry study from six manually marked views. Texture mode uses the earlier materials. The sculpt screenshots provide no new color data.'
+   el('detailLabel').style.display='none'
+   el('detail').checked=false
+   el('clay').checked=params.get('clay')!=='0'
+   el('compare').textContent=fitted?'Show previous mesh at this angle':'Show fitted mesh at this angle'
+   el('trial').textContent=' · Exit geometry study'
+   el('trial').href='orbit.html'
+   if(colored){
+     document.querySelector('h1').textContent='Portrait in color'
+     el('note').textContent='Static fitted bust with portrait-based colors. The original recording shows the gray source sculpt.'
+     el('clay').checked=params.get('clay')==='1'
+     el('trial').textContent=' · Recording frames'
+     el('trial').href='/output/rotation-review/'
+     el('compare').textContent='Compare with the previous colors'
+   }
+ }
+ el('download').href=url
+ if(original){
+   el('detailLabel').hidden=true
+   el('detailLabel').style.display='none'
+   el('note').textContent='Original front projection. The texture stretches across the side and rear surfaces.'
+   el('compare').textContent='Return to the revised bust'
+ }
+ const model=await new GLTFLoader().loadAsync(url)
+ scene.add(model.scene)
+ const bounds=new THREE.Box3().setFromObject(model.scene)
+ const center=bounds.getCenter(new THREE.Vector3())
+ const size=bounds.getSize(new THREE.Vector3())
+ const radius=Math.max(size.y,Math.hypot(size.x,size.z))*.53
+ const light=new THREE.DirectionalLight(0xfff5e8,2.1)
+ light.position.set(3,5,4)
+ camera.add(light)
+ scene.add(camera,new THREE.HemisphereLight(0xf3f7ff,0xb4a593,1.45))
+ const meshes=new Map()
+ model.scene.traverse(m=>{if(m.isMesh)meshes.set(m,m.material)})
+ const amount={value:0}
+ if(!original&&!trial){
+   const portrait=[...meshes.values()].find(m=>m.name==='Frontal portrait').map
+   for(const material of new Set(meshes.values())){
+     if(!['Frontal portrait','Temple cheeks and ears','Individual hairs','Swept hair'].includes(material.name))continue
+     material.onBeforeCompile=shader=>{
+       shader.uniforms.photo={value:portrait}
+       shader.uniforms.amount=amount
+       shader.vertexShader='varying vec3 source;\n'+shader.vertexShader.replace('#include <begin_vertex>',
+         '#include <begin_vertex>\nsource=(modelMatrix*vec4(position,1.)).xyz;')
+       shader.fragmentShader='varying vec3 source;uniform sampler2D photo;uniform float amount;\n'+
+         shader.fragmentShader.replace('#include <opaque_fragment>',`
+           vec3 p=source*340.8;
+           float y=393.305-p.y+.03*p.z;
+           float x=397.378+p.x;
+           float v=y<263.?375.+(y-263.)*2.14:375.+(y-263.)*2.0625;
+           if(y>343.) v=540.+(y-343.)*2.7142857;
+           if(y>385.) v=654.+(y-385.)*2.52174;
+           if(y>408.) v=712.+(y-408.)*2.;
+           float u=672.+(x-357.)*1.99;
+           u+=13.87*clamp((y-263.)/80.,0.,1.)-1.95*clamp((y-343.)/42.,0.,1.);
+           float mask=smoothstep(5.,90.,p.z)*smoothstep(0.,60.,v)*(1.-smoothstep(734.,821.,v));
+           mask*=smoothstep(375.,438.,u)*(1.-smoothstep(960.,1026.,u));
+           float sideLimit=293.-58.*smoothstep(360.,555.,v)-109.*smoothstep(560.,785.,v);
+           mask*=1.-smoothstep(sideLimit-78.,sideLimit,abs(u-670.));
+           mask*=1.-.36*smoothstep(810.,947.,u)*smoothstep(100.,260.,v);
+           mask*=smoothstep(32.,56.,distance(vec2(u,v),vec2(425.,285.)));
+           vec3 detail=texture2D(photo,vec2(u,v)/1440.).rgb;
+           outgoingLight=mix(outgoingLight,detail,mask*amount);
+           #include <opaque_fragment>
+         `)
+     }
+   }
+ }
+ const clay=new THREE.MeshStandardMaterial({color:0xc6b6a5,roughness:.83,side:THREE.DoubleSide})
+ function draw(){
+   const facing=camera.position.clone().sub(controls.target).normalize().z
+   amount.value=el('detail').checked?THREE.MathUtils.smoothstep(facing,.78,.997):0
+   renderer.render(scene,camera)
+   const degrees=(Math.round(controls.getAzimuthalAngle()*180/Math.PI)+360)%360
+   el('angle').value=degrees+'°'
+   if(colored){
+     el('compare').href='?sculpt=1&clay=0&angle='+degrees+'&zoom='+camera.zoom
+     return
+   }
+   el('compare').href=trial?'?sculpt='+Number(!fitted)+'&clay='+Number(el('clay').checked)+'&angle='+degrees+'&pitch='+Math.round(90-controls.getPolarAngle()*180/Math.PI)+'&zoom='+camera.zoom:'?'+(original?'':'original&')+'angle='+degrees
+ }
+ controls.addEventListener('change',draw)
+ function resize(){
+   const w=canvas.clientWidth,h=canvas.clientHeight
+   renderer.setSize(w,h,false)
+   camera.right=radius*Math.max(1,w/h)
+   camera.top=radius*Math.max(1,h/w)
+   camera.left=-camera.right
+   camera.bottom=-camera.top
+   camera.updateProjectionMatrix()
+   draw()
+ }
+ function spin(on){
+   controls.autoRotate=on
+   el('spin').textContent=on?'Pause':'Auto rotate'
+   el('spin').setAttribute('aria-pressed',String(on))
+   let previous=performance.now()
+   renderer.setAnimationLoop(on?time=>{
+     controls.update(Math.max(0,Math.min(.06,(time-previous)/1000)))
+     previous=time
+   }:null)
+ }
+ function view(angle,reset=false,pitch=0){
+   spin(false)
+   if(reset){camera.zoom=1;camera.updateProjectionMatrix()}
+   controls.target.copy(center)
+   camera.position.set(5*Math.sin(angle)*Math.cos(pitch),5*Math.sin(pitch),5*Math.cos(angle)*Math.cos(pitch)).add(center)
+   controls.update()
+   draw()
+ }
+ controls.addEventListener('start',()=>spin(false))
+ el('spin').onclick=()=>spin(!controls.autoRotate)
+ el('reset').onclick=()=>view(0,true)
+ el('detail').onchange=draw
+ document.querySelectorAll('[data-angle]').forEach(b=>b.onclick=()=>view(Number(b.dataset.angle)*Math.PI/180))
+ el('clay').onchange=()=>{
+   for(const [m,original] of meshes)m.material=el('clay').checked?clay:original
+   draw()
+ }
+ new ResizeObserver(resize).observe(canvas)
+ resize()
+ if(trial){
+   el('clay').onchange()
+   camera.zoom=THREE.MathUtils.clamp(Number(params.get('zoom'))||1,.4,7)
+   camera.updateProjectionMatrix()
+ }
+ view((Number(params.get('angle'))||0)*Math.PI/180,!trial,(Number(params.get('pitch'))||0)*Math.PI/180)
+ el('status').hidden=true
+}
+start().catch(error=>{el('status').textContent='Viewer unavailable · '+error.message;console.error(error)})
+</script>
+</html>

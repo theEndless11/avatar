@@ -8,6 +8,8 @@ Run two animated characters in a browser. Walk across a deck, sit on a bench, pl
 
 ## Run locally
 
+Joining the project? See the [team handoff](TEAM_HANDOFF.md) for Blender setup, editable scenes, motion sources and archived experiments.
+
 Use **Node.js 22.11 or newer** and a desktop browser with WebGL 2. Chrome is the tested browser. No npm install, API keys, Blender or Python are required to run the preview.
 
 ```sh
@@ -84,4 +86,4 @@ The GLBs in `output/female-lab/` and `output/combined-lab/` are the base rigs. C
 
 [Apartment guide](character-lab/APARTMENT.md) · [Detailed build notes and credits](character-lab/README.md) · [MakeHuman asset terms](character-lab/source/LICENSE.ASSETS.md) · [Three.js license](character-lab/preview/vendor/LICENSE) · [Motion provenance](character-lab/source/motion/provenance.json)
 
-The build notes cover earlier experiments as well as the current demo. Blender working files, raw capture videos, external training datasets, restricted body models, model checkpoints, machine-specific tools and historical review outputs are excluded. Some older experimental pages and download links require those additional local files. The optional build scripts are separate from the browser quick start. Check the relevant asset terms before redistributing derived work.
+The repository includes [12 editable Blender scenes](character-lab/editable), selected review outputs and development tools. Raw capture videos, external training datasets, account-restricted body models, checkpoints and installed software are excluded. Some older experiments require these additional inputs. Check the relevant asset terms before redistributing derived work.

@@ -1,10 +1,24 @@
 """Run with Blender in background mode. Does not save any project."""
 import hashlib
 import json
+import shutil
+import sys
 from pathlib import Path
 import bpy
 
 root = Path(__file__).resolve().parents[1] / 'editable'
+# Older scenes link Blender's stock Grease Pencil brush by relative path.
+# Restore it locally from the installed distribution without editing the scenes.
+if '--prepare-brushes' in sys.argv:
+    brush = Path('4.5/datafiles/assets/brushes/essentials_brushes-gp_draw.blend')
+    source = Path(bpy.utils.resource_path('LOCAL')).parent / brush
+    for platform in ('linux', 'windows'):
+        target = root.parent / 'tools' / f'blender-4.5.9-{platform}-x64' / brush
+        if not target.exists():
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with source.open('rb') as src, target.open('xb') as dst:
+                shutil.copyfileobj(src, dst)
+            print('Prepared', target)
 manifest = json.loads((root / 'scenes.json').read_text(encoding='utf8'))
 for name, entry in manifest.items():
     path = root / name

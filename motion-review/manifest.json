@@ -1,0 +1,36 @@
+{
+  "status": "extracted; requires visual review and avatar retargeting",
+  "source_sha256": "9fb3c7170b4b1afcf1750e5b6506d97745a16841f855a7cfb3ec869601cc5447",
+  "source_kind": "official GVHMR tennis smoke test, not conversational data",
+  "checkpoint_source": "https://drive.google.com/drive/folders/1eebJ13FUEXrKBawHpJroW0sNSxLjh9xD",
+  "normalized_sha256": "acbc3b5120126156e006f52b8cd80088ec4b8b5370d4c372caa74def45126081",
+  "source_start_seconds": 0,
+  "requested_seconds": 10,
+  "fps": 30,
+  "static_camera": true,
+  "upstream_commit": "ee960bb6e2ea2d381aa97f08e9b71ef320b624b1",
+  "checkpoint_sha256": {
+    "body_models/smplx/SMPLX_NEUTRAL.npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "body_models/smpl/SMPL_NEUTRAL.pkl": "98e65c74ad9b998783132f00880d1025a8d64b158e040e6ef13a557e5098bc42",
+    "gvhmr/gvhmr_siga24_release.ckpt": "4fae7da2de388d5da3514cb27a2d003f364dacb280e9cf88972b710e589c6b91",
+    "hmr2/epoch=10-step=25000.ckpt": "2dcf79638109781d1ae5f5c44fee5f55bc83291c210653feead9b7f04fa6f20e",
+    "vitpose/vitpose-h-multi-coco.pth": "50e33f4077ef2a6bcfd7110c58742b24c5859b7798fb0eedd6d2215e0a8980bc",
+    "yolo/yolov8x.pt": "c4d5a3f000d771762f03fc8b57ebd0aae324aeaefdd6e68492a9c4470f2d1e8b"
+  },
+  "limitations": [
+    "Pretrained body inference, not training or speech-conditioned generation",
+    "No reliable fingers, facial expression, contacts or wrist-twist recovery",
+    "Local avatar importer currently discards root and lower-body motion"
+  ],
+  "outputs": {
+    "0_input_video.mp4": "4817996ce36e4b8685c50b5c5f9cb76f3c1f325ed2a0fa5e26a2876673f6ec4a",
+    "2_global.mp4": "cb8278a6630610461be254dd65c325175a62272cbe22ab944f5571240553d826",
+    "tracked-2d-skeleton.mp4": "b4b77b8b6abdb3fffc8cbd0ae86ca614a5a20f0cba54b0b7a6733b76d7d82d4e",
+    "motion.bvh": "6dcd25ce8328f6f80402ee1bd1f039230acbbc631d75d591dc22bca22118fdeb",
+    "skeleton.json": "e1d5bd18ad79b7cc1a60596f72a06d536ce1b93e0c9e302ccfca38324e5b7420",
+    "motion.npz": "0371014c148faccd9b0b60c83287eaeab7b9bfee1fdd14eb7c9af12cbb269b40",
+    "1_incam.mp4": "a38395399325eb3512aa70b3fa8d5418ddc3c8b10adb4b9a897961fa7d64e47c",
+    "environment.txt": "69eb5c26d517538484cbcbddd8b9ff42dddb30e9bc71b9342e9e55ca53790388",
+    "capture_3_incam_global_horiz.mp4": "333b30dfb4c6dff7d54659e642d4a5128565b9c77717639292b3bfa21597e18b"
+  }
+}

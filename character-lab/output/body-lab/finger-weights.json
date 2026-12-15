@@ -1,0 +1,18 @@
+{
+  "sha256": "7f4fe917d4e3a3d72125ee76457493c71d7dba6c150a88b6aaeceb7a516ac82c",
+  "hands": [
+    {
+      "side": "l",
+      "crossFingerVerticesOver2Percent": 173,
+      "maximumSecondaryWeight": 0.681633323431015,
+      "distalVerticesWithForeignFingerWeights": 0
+    },
+    {
+      "side": "r",
+      "crossFingerVerticesOver2Percent": 173,
+      "maximumSecondaryWeight": 0.6816333085298538,
+      "distalVerticesWithForeignFingerWeights": 0
+    }
+  ],
+  "scope": "Distal weight isolation only; not collision or anatomical deformation approval"
+}

@@ -1,0 +1,69 @@
+{
+  "source": "pirouette.bvh",
+  "sourceSha256": "bed46806d1c1e03d5165f9bfecadff0a57409522d5d3096b863484b5aef15eaa",
+  "targetSha256": "9d8f226f2ca1d58e7090a3de92973d8e765596da39883c0b2d6a72ddbeeb6804",
+  "mappingSha256": "d18db7052812261d302145658167413ed55ee4a8af6d1da533d566307a2f5665",
+  "outputSha256": "3437d9b956fc8b07e0b5c858dc7d5a8f2ee9c9841d573e8a038b9619e82fc8ea",
+  "sourceFrames": 592,
+  "outputFrames": 149,
+  "durationSeconds": 4.92499803,
+  "bytes": 45176,
+  "processingMilliseconds": 114.4033,
+  "translationPolicy": "Discarded; pelvis/legs stay at target rest. Upper-body rotations are relative to the source reference joint.",
+  "tracks": [
+    {
+      "target": "Spine",
+      "maximumStepDegrees": 18.717831206241808
+    },
+    {
+      "target": "Chest",
+      "maximumStepDegrees": 5.946212224984096
+    },
+    {
+      "target": "Neck",
+      "maximumStepDegrees": 10.631324297216855
+    },
+    {
+      "target": "Head",
+      "maximumStepDegrees": 18.085410529026255
+    },
+    {
+      "target": "Clavicle_l",
+      "maximumStepDegrees": 0.0000024148365394514667
+    },
+    {
+      "target": "UpperArm_l",
+      "maximumStepDegrees": 28.491548115337924
+    },
+    {
+      "target": "Forearm_l",
+      "maximumStepDegrees": 17.78037580056781
+    },
+    {
+      "target": "Hand_l",
+      "maximumStepDegrees": 52.996245832953626
+    },
+    {
+      "target": "Clavicle_r",
+      "maximumStepDegrees": 0.0000024148365394514667
+    },
+    {
+      "target": "UpperArm_r",
+      "maximumStepDegrees": 120.46251405490271
+    },
+    {
+      "target": "Forearm_r",
+      "maximumStepDegrees": 15.494871705427444
+    },
+    {
+      "target": "Hand_r",
+      "maximumStepDegrees": 106.96708589619287
+    }
+  ],
+  "limitations": [
+    "Experimental world-rotation delta transfer; no anatomical or collision correction",
+    "Rest-pose differences retained, not solved with automatic pose alignment",
+    "Not a complete dance, locomotion or conversational clip; source pelvis and legs discarded",
+    "No fingers, facial expression, root motion, foot-contact solver or trained model"
+  ]
+}

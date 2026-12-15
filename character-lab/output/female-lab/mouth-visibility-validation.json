@@ -1,0 +1,2143 @@
+{
+  "method": "Triangle edge crossings and midpoints; two-sided opaque mesh ray occlusion, 0.1 mm tolerance",
+  "limitations": [
+    "Sampled visibility, not rendered pixels or penetration depth",
+    "Coplanar overlap and containment are not detected",
+    "Only fixed mouth/face camera positions; not arbitrary orbit views",
+    "Speech sampled every 15 frames plus final frame; not all-frame visibility"
+  ],
+  "coordinates": "Blender world millimetres; -Y anterior, Z up",
+  "blend_sha256": "cf16b206a5da0409018db02b37b3e596b73856fc33486bcfafb3a18e67bfed1f",
+  "model_sha256": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d",
+  "input_sha256": {
+    "preview/female-performance.js": "4d4b6e56c79ba91c4785eb9a2f59979ab715ef239782c2c659b101957b227456",
+    "preview/facial-coupling.js": "6d4623490278f4e66962fdfade22200c3eba967bcc6e1c5faf786323cdc2d803",
+    "preview/articulation-speech.js": "46a5dd024c86b94c195f804e90fc7b9b3fa845e962f644740ff0662436e24be6",
+    "preview/female-articulation-speech.js": "cc6f6903327085cdafe19ceeb09b7f1ecf20f4d4cd18ea7f3a39b41aa389b192",
+    "output/speech-sample.json": "25200acf615072bc99084432844bc8e62bedae34a393d4b65bf6bab80f7dcbb8"
+  },
+  "unchanged": true,
+  "results": [
+    {
+      "pose": "rest",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "closed",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "vowel",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 112,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 112
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 112
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "open",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 38,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 35,
+                "Female_UpperTeeth": 3
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 38
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "rounded",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 119,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 119
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 119
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "tip",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 105,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 105
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 105
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "retracted",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 111,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_0_0",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 98,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 98
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 98
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_0_0.5",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 85,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 85
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 85
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_0_1",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_1_0",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 115,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 115
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 115
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_1_0.5",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 111,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_1_1",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 85,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 85
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 85
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_2_0",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 111,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 111
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_2_0.5",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 128,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 128
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 128
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_2_1",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 110,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_3_0",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 98,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 98
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 98
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_3_0.5",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 133,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 133
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 133
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_3_1",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 135,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 135
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 135
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_4_0",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 38,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 38
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 38
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_4_0.5",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 114,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 114
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 114
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "combination_4_1",
+      "time": null,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 133,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 133
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 133
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_0",
+      "time": 0,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_15",
+      "time": 0.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_30",
+      "time": 1,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_45",
+      "time": 1.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 109,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_60",
+      "time": 2,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_75",
+      "time": 2.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_90",
+      "time": 3,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 109,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_105",
+      "time": 3.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 109,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_120",
+      "time": 4,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_135",
+      "time": 4.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 87,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 87
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 87
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_150",
+      "time": 5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 110,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_165",
+      "time": 5.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 110,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_180",
+      "time": 6,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_195",
+      "time": 6.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_210",
+      "time": 7,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 86,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_225",
+      "time": 7.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 86,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_240",
+      "time": 8,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 86,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_255",
+      "time": 8.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 86,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_270",
+      "time": 9,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 88,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 88
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 88
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_285",
+      "time": 9.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 109,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 109
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_300",
+      "time": 10,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_315",
+      "time": 10.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 86,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 86
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_330",
+      "time": 11,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_345",
+      "time": 11.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_360",
+      "time": 12,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_375",
+      "time": 12.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 102,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 102
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 102
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_390",
+      "time": 13,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 97,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 97
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 97
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_405",
+      "time": 13.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 110,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 110
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_420",
+      "time": 14,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_435",
+      "time": 14.5,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "pose": "speech_439",
+      "time": 14.61,
+      "contacts": {
+        "Female_UpperTeeth": {
+          "crossing_samples": 95,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {
+                "Female_Surface": 95
+              }
+            }
+          }
+        },
+        "Female_LowerTeeth": {
+          "crossing_samples": 0,
+          "views": {
+            "mouth": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            },
+            "face": {
+              "unoccluded_samples": 0,
+              "points_world_mm": [],
+              "occluders": {}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

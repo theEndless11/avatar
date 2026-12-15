@@ -11,10 +11,25 @@ assert.equal(buffer.toString('utf8', 0, 4), 'glTF');
 const jsonLength = buffer.readUInt32LE(12);
 const document = JSON.parse(buffer.toString('utf8', 20, 20 + jsonLength));
 const binary = buffer.subarray(28 + jsonLength);
+// Historical reports identify the original .blend. Portable scenes only
+// differ in their path fields. Require an exact match to the shipped copy
+// before using its recorded source identity for the archived reports.
+let auditSourceHash;
+if (!process.argv.includes('--viewer-only')) {
+  const file = path.join(output, 'female-lab.blend');
+  if (!fs.existsSync(file)) throw Error('Run node character-lab/tools/prepare_workspace.cjs first, or pass --viewer-only.');
+  auditSourceHash = crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+  if (process.argv.includes('--archived-audit')) {
+    const entry = require('./editable/scenes.json')['female-lab/female-lab.blend'];
+    assert.equal(auditSourceHash, entry.portable_sha256, 'Working scene differs from the published portable copy');
+    auditSourceHash = entry.original_sha256;
+    console.log('Checking archived reports against the original source hash mapped from the verified portable scene.');
+  }
+}
 if (!process.argv.includes('--viewer-only')) {
   const conversation = JSON.parse(fs.readFileSync(path.join(output, 'conversational-mouth-validation.json')));
   assert.equal(conversation.model_sha256, crypto.createHash('sha256').update(buffer).digest('hex'));
-  assert.equal(conversation.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'));
+  assert.equal(conversation.blend_sha256, auditSourceHash);
   assert.equal(conversation.frames, 440);
   assert.equal(conversation.unchanged, true);
   assert.deepEqual(conversation.failed_frames, []);
@@ -24,7 +39,7 @@ if (!process.argv.includes('--viewer-only')) {
   }
   const upperLip = JSON.parse(fs.readFileSync(path.join(output, 'upper-lip-validation.json')));
   assert.equal(upperLip.model_sha256, crypto.createHash('sha256').update(buffer).digest('hex'), 'Upper-lip audit is stale');
-  assert.equal(upperLip.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'));
+  assert.equal(upperLip.blend_sha256, auditSourceHash);
   assert.equal(upperLip.unchanged, true);
   assert.ok(upperLip.changed_vertices > 0 && upperLip.frames >= 457);
   assert.deepEqual(upperLip.failed_frames, []);
@@ -33,7 +48,7 @@ if (!process.argv.includes('--viewer-only')) {
   }
   const exposure = JSON.parse(fs.readFileSync(path.join(output, 'labiodental-exposure.json')));
   assert.equal(exposure.model_sha256, crypto.createHash('sha256').update(buffer).digest('hex'));
-  assert.equal(exposure.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'));
+  assert.equal(exposure.blend_sha256, auditSourceHash);
   assert.equal(exposure.unchanged, true);
   assert.ok(exposure.views.coupled.mouth > exposure.views.baseline.mouth, 'F/V upper tooth exposure regressed');
   for (const [name, hash] of Object.entries(exposure.input_sha256)) {
@@ -41,7 +56,7 @@ if (!process.argv.includes('--viewer-only')) {
   }
   const lipCorrectives = JSON.parse(fs.readFileSync(path.join(output, 'lip-corrective-validation.json')));
   assert.equal(lipCorrectives.model_sha256, crypto.createHash('sha256').update(buffer).digest('hex'));
-  assert.equal(lipCorrectives.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'));
+  assert.equal(lipCorrectives.blend_sha256, auditSourceHash);
   assert.equal(lipCorrectives.frames, 440);
   assert.equal(lipCorrectives.unchanged, true);
   assert.deepEqual(lipCorrectives.failed_frames, []);
@@ -63,7 +78,7 @@ if (!process.argv.includes('--viewer-only')) {
   const mouthAudit = JSON.parse(fs.readFileSync(path.join(output, 'mouth-audit.json')));
   const tongueFit = JSON.parse(fs.readFileSync(path.join(output, 'tongue-fit-validation.json')));
   const gumFit = JSON.parse(fs.readFileSync(path.join(output, 'gum-contact-validation.json')));
-  assert.equal(gumFit.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'));
+  assert.equal(gumFit.blend_sha256, auditSourceHash);
   assert.equal(gumFit.model_sha256, crypto.createHash('sha256').update(buffer).digest('hex'));
   assert.equal(gumFit.frames, 440);
   assert.equal(gumFit.unchanged, true);
@@ -72,7 +87,7 @@ if (!process.argv.includes('--viewer-only')) {
   assert.equal(gumFit.max_new_self_pairs, 0);
   assert.equal(gumFit.max_tongue_pairs, 0);
   assert.ok(gumFit.max_displacement_metres > .003 && gumFit.max_displacement_metres <= .004001);
-  assert.equal(tongueFit.blend_sha256, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'), 'Tongue-fit validation is stale');
+  assert.equal(tongueFit.blend_sha256, auditSourceHash, 'Tongue-fit validation is stale');
   assert.equal(tongueFit.built_fit.fit_width_scale, .85);
   assert.equal(tongueFit.built_fit.fit_retraction_metres, .004);
   assert.equal(tongueFit.built_fit.surface_groove_metres, .0008);
@@ -92,7 +107,7 @@ if (!process.argv.includes('--viewer-only')) {
     assert.equal(pose.nonadjacent_self_pairs, 0);
   }
   assert.ok(mouthAudit.closure.seal_1_pair_distance < .0001, 'Center lip closure has a depth/height gap');
-  assert.equal(mouthAudit.read_only_verification.sha256_after, crypto.createHash('sha256').update(fs.readFileSync(path.join(output, 'female-lab.blend'))).digest('hex'), 'Mouth audit is stale');
+  assert.equal(mouthAudit.read_only_verification.sha256_after, auditSourceHash, 'Mouth audit is stale');
 }
 assert.ok(surface.extras.targetNames.includes('BlinkL'));
 assert.ok(surface.extras.targetNames.includes('Smile'));

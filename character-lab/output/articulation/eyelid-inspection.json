@@ -1,0 +1,59 @@
+{
+  "asset_sha256": "d8e4731961d3e4590ee01ad6345267f3d155fc7e546ffafcb5f1d03a2b68e0ec",
+  "eyes": {
+    "Eye_L": {
+      "neutral_visible_rays": 266,
+      "uncovered_at_closure": 0,
+      "visible_rays_at_sixteenth_steps": [
+        266,
+        248,
+        225,
+        215,
+        197,
+        185,
+        163,
+        150,
+        120,
+        113,
+        95,
+        85,
+        69,
+        50,
+        38,
+        0,
+        0
+      ],
+      "maximum_edge_gap_mm": 0.11865831991035392,
+      "mean_edge_gap_mm": 0.028131803875542885,
+      "samples": 200
+    },
+    "Eye_R": {
+      "neutral_visible_rays": 266,
+      "uncovered_at_closure": 0,
+      "visible_rays_at_sixteenth_steps": [
+        266,
+        248,
+        225,
+        215,
+        197,
+        185,
+        163,
+        150,
+        120,
+        113,
+        95,
+        85,
+        69,
+        50,
+        38,
+        0,
+        0
+      ],
+      "maximum_edge_gap_mm": 0.11862465055401719,
+      "mean_edge_gap_mm": 0.02811524175944089,
+      "samples": 200
+    }
+  },
+  "limitations": "Front-view ray coverage and rim samples only; not self-collision, tissue mechanics or gaze clearance certification.",
+  "maximum_lower_face_motion_mm": 0.0
+}

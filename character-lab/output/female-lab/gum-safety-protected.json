@@ -1,0 +1,3396 @@
+{
+  "blend_sha256": "cae66d41db594136f64369456478d87bbc99660c451574214a3e2315791ee3d4",
+  "candidates": {
+    "protected_2to6": {
+      "lower_cap_mm": 4.0,
+      "upper_cap_mm": 0,
+      "upper_direction": [
+        0,
+        0,
+        1
+      ],
+      "maxima": {
+        "Female_UpperTeeth": {
+          "tongue_pairs": 36,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 0,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        },
+        "Female_LowerTeeth": {
+          "tongue_pairs": 0,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 41,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        }
+      },
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 33,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 37,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 28,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 21,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 20,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 31,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 36,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        }
+      }
+    },
+    "protected_3to7": {
+      "lower_cap_mm": 4.0,
+      "upper_cap_mm": 0,
+      "upper_direction": [
+        0,
+        0,
+        1
+      ],
+      "maxima": {
+        "Female_UpperTeeth": {
+          "tongue_pairs": 36,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 0,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        },
+        "Female_LowerTeeth": {
+          "tongue_pairs": 0,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 41,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        }
+      },
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 33,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 37,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 28,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 21,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 20,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 31,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 36,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 0,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        }
+      }
+    },
+    "down2_3to7": {
+      "lower_cap_mm": 2.0,
+      "upper_cap_mm": 0,
+      "upper_direction": [
+        0,
+        0,
+        1
+      ],
+      "maxima": {
+        "Female_UpperTeeth": {
+          "tongue_pairs": 36,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 0,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        },
+        "Female_LowerTeeth": {
+          "tongue_pairs": 194,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 41,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 2
+        }
+      },
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 74,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 74,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 130,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 194,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 33,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 122,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 37,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 38,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 28,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 80,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 78,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 21,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 54,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 98,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 56,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 20,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 31,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 114,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 78,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 122,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 74,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 166,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 78,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 36,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 2,
+            "removed_crown_pairs": 2,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        }
+      }
+    },
+    "down3_3to7": {
+      "lower_cap_mm": 3.0,
+      "upper_cap_mm": 0,
+      "upper_direction": [
+        0,
+        0,
+        1
+      ],
+      "maxima": {
+        "Female_UpperTeeth": {
+          "tongue_pairs": 36,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 0,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 0
+        },
+        "Female_LowerTeeth": {
+          "tongue_pairs": 130,
+          "tongue_crown_pairs": 0,
+          "self_pairs": 0,
+          "new_self_pairs": 0,
+          "body_pairs": 41,
+          "new_body_pairs": 0,
+          "new_lip_pairs": 0,
+          "new_crown_pairs": 4
+        }
+      },
+      "poses": {
+        "rest": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 34,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "closed": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 34,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "vowel": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 122,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "open": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 130,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "rounded": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 33,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 92,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 37,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "tip": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 27,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 22,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "retracted": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 28,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 46,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 38,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 21,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 22,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 18,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 26,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 82,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 26,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.3_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 20,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 18,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 31,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 98,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 42,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.5_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 18,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 36,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 29,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 102,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 46,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw0.7_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 35,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 18,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 40,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 10,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 122,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift0.5": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 30,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 74,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        },
+        "jaw1_lift1": {
+          "Female_UpperTeeth": {
+            "tongue_pairs": 36,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 0,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 434,
+            "new_crown_pairs": 0,
+            "removed_crown_pairs": 0,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          },
+          "Female_LowerTeeth": {
+            "tongue_pairs": 18,
+            "tongue_crown_pairs": 0,
+            "body_pairs": 41,
+            "new_body_pairs": 0,
+            "removed_body_pairs": 0,
+            "self_pairs": 0,
+            "new_self_pairs": 0,
+            "removed_self_pairs": 0,
+            "crown_pairs": 386,
+            "new_crown_pairs": 4,
+            "removed_crown_pairs": 4,
+            "new_lip_pairs": 0,
+            "new_body_pair_ids": [],
+            "new_self_pair_ids": []
+          }
+        }
+      }
+    }
+  },
+  "baseline": {
+    "rest": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 26,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "closed": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 26,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "vowel": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 40,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "open": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 41,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "rounded": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 37,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "tip": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "retracted": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.1_lift0": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 26,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.1_lift0.5": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 26,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.1_lift1": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 26,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.3_lift0": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.3_lift0.5": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.3_lift1": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.5_lift0": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.5_lift0.5": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.5_lift1": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 36,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.7_lift0": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 40,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.7_lift0.5": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 40,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw0.7_lift1": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 40,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw1_lift0": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 41,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw1_lift0.5": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 41,
+        "self": 0,
+        "crown": 386
+      }
+    },
+    "jaw1_lift1": {
+      "Female_UpperTeeth": {
+        "body": 0,
+        "self": 0,
+        "crown": 434
+      },
+      "Female_LowerTeeth": {
+        "body": 41,
+        "self": 0,
+        "crown": 386
+      }
+    }
+  },
+  "blend_unchanged": true
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portrait study · Aster</title>
+<style>
+*{box-sizing:border-box}
+body{background:#151819;color:#f6f0e6;font:16px/1.55 system-ui,sans-serif;margin:0}
+main{width:min(1190px,94%);margin:3vh auto}
+header,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1{margin:0;font:normal clamp(30px,4vw,48px) Georgia,serif;letter-spacing:-.04em}
+a{color:#bce6d8;text-underline-offset:4px}
+button,nav a{color:inherit;background:#303738;border:1px solid #485051;padding:10px 16px;border-radius:8px;text-decoration:none;font:inherit;cursor:pointer}
+button[aria-pressed=true],nav a:first-child{color:#102d26;background:#bce6d8}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0 12px}
+figure{margin:0}
+figcaption{font-size:14px;margin-bottom:8px;color:#d7d2c9}
+img,video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;vertical-align:middle}
+p{color:#bbbcb7;max-width:84ch}
+@media(max-width:640px){section{gap:7px}button,nav a{font-size:14px;padding:8px}figcaption{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Portrait study</h1><nav>
+<a href="../../preview/female-lab.html?fit=reference">Open live avatar</a>
+<a href="../../preview/fit.html">Fit another portrait</a>
+</nav></header>
+<section>
+<figure><figcaption>Supplied reference</figcaption><img src="../../preview/fit-reference.png" alt="Supplied character portrait"></figure>
+<figure><figcaption id="caption">Fitted avatar · reference smile</figcaption>
+<img id="still" src="portrait-match.png" alt="Rendered 3D portrait">
+<video id="clip" controls playsinline preload="metadata" hidden src="fitted.mp4"></video>
+</figure>
+</section>
+<div>
+<button aria-pressed="true" data-mode="smile">Smile</button>
+<button aria-pressed="false" data-mode="clip">Play speech</button>
+<button aria-pressed="false" data-mode="base">Earlier fit</button>
+</div>
+<p>The face uses a fitted mesh and a skin texture sampled from the reference. Side views retain template depth. Some shadows from the source remain visible. The 30 fps clip uses prerecorded speech.</p>
+<a href="hair-angles/index.html">View the updated ponytail from six angles</a> · <a href="portrait-textured.glb" download>Download textured GLB</a>
+<p>The viewer adds the ponytail, navy clothing, eye shading and room at runtime. The GLB includes the base hair and outfit.</p>
+</main>
+<script>
+const video = document.getElementById('clip');
+const still = document.getElementById('still');
+const buttons = document.querySelectorAll('[data-mode]');
+for (const button of buttons) button.onclick = () => {
+  const mode = button.dataset.mode;
+  for (const item of buttons) item.setAttribute('aria-pressed', String(button === item));
+  video.hidden = mode !== 'clip';
+  still.hidden = !video.hidden;
+  if (video.hidden) video.pause();
+  else video.play().catch(() => {});
+  still.src = mode === 'base' ? 'fit-fitted.png' : 'portrait-match.png';
+  document.getElementById('caption').textContent = {smile:'Fitted avatar · reference smile',clip:'Fitted avatar · speech',base:'Earlier fit · neutral'}[mode];
+};
+</script>
+</body>
+</html>

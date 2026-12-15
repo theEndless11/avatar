@@ -1,0 +1,1493 @@
+{
+  "asset_sha256": "d8e4731961d3e4590ee01ad6345267f3d155fc7e546ffafcb5f1d03a2b68e0ec",
+  "method": "World-space evaluated triangle BVH overlap; counts are triangle pairs, not penetration depths.",
+  "limitations": "Surface crossings only: does not detect enclosed volumes, self-intersections, near contact or certify anatomy. Tongue/root contacts require inspection.",
+  "poses": {
+    "open_0": {
+      "controls": {
+        "jaw": 0.0
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      },
+      "crossing_triangle_bounds": {}
+    },
+    "sealed_0": {
+      "controls": {
+        "jaw": 0.0,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_0": {
+      "controls": {
+        "jaw": 0.0,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_0": {
+      "controls": {
+        "jaw": 0.0,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_0": {
+      "controls": {
+        "jaw": 0.0,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_0": {
+      "controls": {
+        "jaw": 0.0,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_0": {
+      "controls": {
+        "jaw": 0.0,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_1": {
+      "controls": {
+        "jaw": 0.125
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_1": {
+      "controls": {
+        "jaw": 0.125,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_1": {
+      "controls": {
+        "jaw": 0.125,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_1": {
+      "controls": {
+        "jaw": 0.125,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_1": {
+      "controls": {
+        "jaw": 0.125,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_1": {
+      "controls": {
+        "jaw": 0.125,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_1": {
+      "controls": {
+        "jaw": 0.125,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_2": {
+      "controls": {
+        "jaw": 0.25
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_2": {
+      "controls": {
+        "jaw": 0.25,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_2": {
+      "controls": {
+        "jaw": 0.25,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_2": {
+      "controls": {
+        "jaw": 0.25,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_2": {
+      "controls": {
+        "jaw": 0.25,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_2": {
+      "controls": {
+        "jaw": 0.25,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_2": {
+      "controls": {
+        "jaw": 0.25,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_3": {
+      "controls": {
+        "jaw": 0.375
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_3": {
+      "controls": {
+        "jaw": 0.375,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_3": {
+      "controls": {
+        "jaw": 0.375,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_3": {
+      "controls": {
+        "jaw": 0.375,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_3": {
+      "controls": {
+        "jaw": 0.375,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_3": {
+      "controls": {
+        "jaw": 0.375,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_3": {
+      "controls": {
+        "jaw": 0.375,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_4": {
+      "controls": {
+        "jaw": 0.5
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_4": {
+      "controls": {
+        "jaw": 0.5,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_4": {
+      "controls": {
+        "jaw": 0.5,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_4": {
+      "controls": {
+        "jaw": 0.5,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_4": {
+      "controls": {
+        "jaw": 0.5,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_4": {
+      "controls": {
+        "jaw": 0.5,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_4": {
+      "controls": {
+        "jaw": 0.5,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_5": {
+      "controls": {
+        "jaw": 0.625
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_5": {
+      "controls": {
+        "jaw": 0.625,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_5": {
+      "controls": {
+        "jaw": 0.625,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_5": {
+      "controls": {
+        "jaw": 0.625,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_5": {
+      "controls": {
+        "jaw": 0.625,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_5": {
+      "controls": {
+        "jaw": 0.625,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_5": {
+      "controls": {
+        "jaw": 0.625,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_6": {
+      "controls": {
+        "jaw": 0.75
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_6": {
+      "controls": {
+        "jaw": 0.75,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_6": {
+      "controls": {
+        "jaw": 0.75,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_6": {
+      "controls": {
+        "jaw": 0.75,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_6": {
+      "controls": {
+        "jaw": 0.75,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_6": {
+      "controls": {
+        "jaw": 0.75,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_6": {
+      "controls": {
+        "jaw": 0.75,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_7": {
+      "controls": {
+        "jaw": 0.875
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_7": {
+      "controls": {
+        "jaw": 0.875,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "rounded_7": {
+      "controls": {
+        "jaw": 0.875,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "closed_smile_7": {
+      "controls": {
+        "jaw": 0.875,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_7": {
+      "controls": {
+        "jaw": 0.875,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_7": {
+      "controls": {
+        "jaw": 0.875,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_7": {
+      "controls": {
+        "jaw": 0.875,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "open_8": {
+      "controls": {
+        "jaw": 1.0
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "sealed_8": {
+      "controls": {
+        "jaw": 1.0,
+        "seal": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      },
+      "crossing_triangle_bounds": {}
+    },
+    "rounded_8": {
+      "controls": {
+        "jaw": 1.0,
+        "pucker": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      },
+      "crossing_triangle_bounds": {}
+    },
+    "closed_smile_8": {
+      "controls": {
+        "jaw": 1.0,
+        "seal": 1,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_lift_8": {
+      "controls": {
+        "jaw": 1.0,
+        "tongueLift": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_retract_8": {
+      "controls": {
+        "jaw": 1.0,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "tongue_combined_8": {
+      "controls": {
+        "jaw": 1.0,
+        "tongueLift": 1,
+        "tongueRetract": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "wide": {
+      "controls": {
+        "jaw": 0.25,
+        "stretch": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "smile": {
+      "controls": {
+        "jaw": 0.5,
+        "smile": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "raised": {
+      "controls": {
+        "upper": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    },
+    "lowered": {
+      "controls": {
+        "lower": 1
+      },
+      "triangle_intersection_pairs": {
+        "Aster_Bust/UpperDentalArch": 0,
+        "Aster_Bust/LowerDentalArch": 0,
+        "Aster_Bust/Tongue": 0,
+        "UpperDentalArch/LowerDentalArch": 0,
+        "UpperDentalArch/Tongue": 0,
+        "LowerDentalArch/Tongue": 0
+      },
+      "crossings_by_material": {
+        "Aster_Bust/UpperDentalArch": {},
+        "Aster_Bust/LowerDentalArch": {},
+        "Aster_Bust/Tongue": {},
+        "UpperDentalArch/LowerDentalArch": {},
+        "UpperDentalArch/Tongue": {},
+        "LowerDentalArch/Tongue": {}
+      }
+    }
+  },
+  "no_surface_crossings": true,
+  "no_enamel_crossings": true
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hair fit review</title>
+<style>
+body{background:#141718;color:#f4f1ec;margin:4vh auto;width:min(96%,1300px);font:16px/1.5 system-ui}
+a{color:#bce6d8}
+h1{font:normal 38px Georgia;margin:.5em 0}
+main{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+figure{margin:0;min-width:0}
+figcaption{margin:6px 0}
+.frame{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:1}
+img,svg{display:block;width:100%}
+svg{position:absolute;inset:0}
+#zoom:checked~main img{transform:scale(1.8);transform-origin:44% 7%}
+select{background:#272f31;color:inherit;padding:6px;font:inherit}
+label{margin-right:14px}
+#guide:checked~main polyline{display:block}
+polyline{display:none}
+@media(max-width:600px){body{font-size:14px}label{display:inline-block;margin-bottom:8px}}
+</style>
+<a href="../">← Face comparison</a>
+<h1>Hair fit review</h1>
+<label>Angle <select id="view"><option value="0">Front</option><option value="-35">Three-quarter right</option><option value="35">Three-quarter left</option><option value="-80">Profile right</option><option value="80">Profile left</option><option value="160">Back</option></select></label>
+<input id="zoom" type="checkbox" checked><label for="zoom">Enlarge crown</label>
+<input id="guide" type="checkbox"><label for="guide">Show detected hairline</label>
+<main>
+<figure><figcaption>Previous</figcaption><div class="frame"><img id="old" alt="Previous crown"></div></figure>
+<figure><figcaption>Fitted from references</figcaption><div class="frame"><img id="result" alt="Fitted crown"></div></figure>
+<figure><figcaption>Frontal reference</figcaption><div class="frame"><svg viewBox="320 0 760 760"><image href="../../../../preview/fit-reference.png" width="1440" height="1440"/><polyline stroke="#71ffe1" stroke-width="3" fill="none"/></svg></div></figure>
+<figure><figcaption>Generated angle used for height</figcaption><div class="frame"><svg viewBox="190 0 830 830"><image href="../../../../preview/bust-hair-source.png" width="1264" height="1264"/></svg></div></figure>
+</main>
+<p>The front image crops the crown. The fit uses a generated view to estimate its height. Rear shape and ponytail placement use the existing model.</p>
+<a href="clean-bust.glb" download>Download GLB</a> · <a href="fit.json">Fit data</a>
+<script>
+const view = document.querySelector('#view')
+function update(){
+ const file = 'clean'+view.value+'.png'
+ document.querySelector('#old').src='../contour/'+file
+ document.querySelector('#result').src=file
+}
+view.onchange=update
+update()
+fetch('fit.json').then(r=>r.json()).then(f=>document.querySelector('polyline').setAttribute('points',f.roots.map(p=>p.join(',')).join(' ')))
+</script>
+</html>

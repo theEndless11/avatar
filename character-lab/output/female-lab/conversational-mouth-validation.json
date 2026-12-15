@@ -1,0 +1,22 @@
+{
+  "method": "Actual expression-layer morphs against mouth-only speech at identical jaw angles; common rigid head/gaze motion excluded; triangle crossings, not contact depth or realism",
+  "frames": 440,
+  "model_sha256": "91978e406b0459cea54a6b7370c6250e1d3b24f10d2b024e97e81f76d5982d8d",
+  "blend_sha256": "cf16b206a5da0409018db02b37b3e596b73856fc33486bcfafb3a18e67bfed1f",
+  "input_sha256": {
+    "preview/female-performance.js": "4d4b6e56c79ba91c4785eb9a2f59979ab715ef239782c2c659b101957b227456",
+    "preview/facial-coupling.js": "6d4623490278f4e66962fdfade22200c3eba967bcc6e1c5faf786323cdc2d803",
+    "preview/articulation-speech.js": "46a5dd024c86b94c195f804e90fc7b9b3fa845e962f644740ff0662436e24be6",
+    "preview/female-articulation-speech.js": "cc6f6903327085cdafe19ceeb09b7f1ecf20f4d4cd18ea7f3a39b41aa389b192",
+    "output/speech-sample.json": "25200acf615072bc99084432844bc8e62bedae34a393d4b65bf6bab80f7dcbb8",
+    "preview/conversational-performance.js": "045278645dbc3bf1603684fb9bb930275e02bcde67074fa22fbc06e474c10978",
+    "preview/character-performance-track.js": "274568d21fd89cead9b471c03397e665232b52d0f0e191301c9aede0be7ea1dc",
+    "preview/character-performance-layer.js": "276496d19093f8b6da0d2535d34c26c4ec32574d2a96415e51effe1aa63212be"
+  },
+  "maximum_added_pairs": {
+    "Female_UpperTeeth": 0,
+    "Female_LowerTeeth": 0
+  },
+  "failed_frames": [],
+  "unchanged": true
+}

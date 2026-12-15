@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Front portrait registration</title>
+<style>
+*{box-sizing:border-box}
+body{background:#141718;color:#f4f1ec;font:16px/1.45 system-ui;width:min(96%,1200px);margin:2vh auto}
+a{color:#bce6d8}
+h1{font:normal clamp(26px,4vw,40px) Georgia;letter-spacing:-.03em;margin:14px 0}
+section,nav{display:flex;gap:12px}
+nav{flex-wrap:wrap;align-items:center;margin:12px 0}
+figure{margin:0;flex:1;min-width:0}
+div{position:relative;overflow:hidden;aspect-ratio:1;background:#393939;border-radius:9px;margin-top:5px}
+img,svg{position:absolute;width:100%;top:0;left:0}
+body.zoom img,body.zoom svg{transform:scale(1.64);transform-origin:45% 0}
+#stack{display:none;max-width:740px;margin:auto}
+body.overlay #pair{display:none}
+body.overlay #stack{display:block}
+button,select{background:#273432;border:1px solid #536961;padding:8px 12px;border-radius:6px;color:white;font:inherit}
+button{cursor:pointer}
+input{accent-color:#afe6d2}
+#fade{flex:1;min-width:110px}
+svg{display:none}
+body.lines svg{display:block}
+small{color:#b9c7c4}
+</style>
+<a href="../">All versions</a>
+<h1>Front portrait registration</h1>
+<nav>
+<a href="orbit.html" style="padding:8px 12px;background:#bce6d8;color:#102520;border-radius:6px">Open 360° viewer</a>
+<select id="mode" aria-label="Model view"><option value="front">Mapped GLB</option><option value="clay">Geometry only</option><option value="clay-angle">Geometry at 36°</option></select>
+<button id="toggle">Overlay</button>
+<label><input type="checkbox" id="zoom" checked> Face crop</label>
+<label><input type="checkbox" id="lines"> Target outline</label>
+</nav>
+<section id="pair">
+<figure><figcaption>Reference</figcaption><div><img src="../../../../preview/fit-reference.png" alt="Original portrait"><svg viewBox="0 0 1440 1440"></svg></div></figure>
+<figure><figcaption id="title">Mapped GLB</figcaption><div><img class="model" src="front.png" alt="Rendered mesh"><svg viewBox="0 0 1440 1440"></svg></div></figure>
+</section>
+<article id="stack"><nav>Reference<input aria-label="Mesh opacity" type="range" id="fade" value="50">Model</nav>
+<div><img src="../../../../preview/fit-reference.png" alt="Original portrait"><img class="model" id="topImage" src="front.png" alt="Rendered mesh"><svg viewBox="0 0 1440 1440"></svg></div></article>
+<p><a href="registered.glb" download>Download GLB</a> · <a href="front.png">Full render</a> · <a href="outline.json">Contour measurements</a></p>
+<small>Both front views use the same 1440 × 1440 camera frame. The original portrait supplies the visible hair, eyes, mouth and light. The clay views show the underlying geometry. The target outline applies only to the front camera.</small>
+<script>
+const byId = id=>document.getElementById(id)
+function sync(){
+ const view=byId('mode')
+ document.querySelectorAll('.model').forEach(el=>el.src=view.value+'.png')
+ byId('title').textContent=view.selectedOptions[0].text
+ byId('topImage').style.opacity=byId('fade').value/100
+ byId('lines').disabled=view.value==='clay-angle'
+ document.body.classList.toggle('lines',byId('lines').checked&&!byId('lines').disabled)
+ document.body.classList.toggle('zoom',byId('zoom').checked)
+}
+byId('toggle').onclick=()=>{byId('toggle').textContent=document.body.classList.toggle('overlay')?'Side by side':'Overlay'}
+byId('fade').oninput=()=>{byId('topImage').style.opacity=byId('fade').value/100}
+document.querySelectorAll('select,input[type=checkbox]').forEach(el=>el.onchange=sync)
+sync()
+fetch('outline.json').then(r=>r.json()).then(data=>{
+ for(const svg of document.querySelectorAll('svg'))for(const key of ['goal_left','goal_right']){
+ const line=document.createElementNS('http://www.w3.org/2000/svg','polyline')
+ line.setAttribute('points',data.map(p=>[p[key],p.y].join(',')).join(' '))
+ line.setAttribute('fill','none')
+ line.setAttribute('stroke','#4bffe6')
+ line.setAttribute('stroke-width','3')
+ svg.appendChild(line)
+ }
+})
+</script></html>
